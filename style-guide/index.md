@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://conception.canada.ca/guide-redaction"
 date: 2017-10-05
-dateModified:  2026-03-09
+dateModified:  2026-11-30
 description: "The Canada.ca Content Style Guide provides the rules to create web content that can be easily found, understood and used."
 image:
   filename: sg-preview-img.png
@@ -22,7 +22,6 @@ title: "Canada.ca Content Style Guide"
   <div class="col-md-8">
      <h2 class="mrgn-tp-sm">On this page</h2>
      <ul>
-      <li><a href="#toc1">Recent updates</a></li>
       <li><a href="#toc2">Purpose</a></li>
       <li><a href="#toc3">Use of the style guide</a></li>
       <li><a href="#toc4">Related policies, standards and procedures</a></li>
@@ -38,21 +37,6 @@ title: "Canada.ca Content Style Guide"
      </ul>
   </div>
  </div>
-</section>
-<section id="toc1">
- <h2>Recent updates</h2>
- <p>We recently updated the following in the guide:</p>
- <ul class="mrgn-tp-lg">
-  <li>subsection <a href="#wp4-1-1">Titles, headings and subheadings</a> to make it clear to not add punctuation at the end of table captions and headers in English
-  </li>
-  <li>section <a href="#wp4-6">4.6 Numbers</a> to provide guidance on when to spell out numbers versus using digits</li>
-  <li>subsection <a href="#wp4-1-5">Hyphens and dashes</a> to allow for the use of en dashes in a span of fiscal or calendar years
-    <ul>
-      <li>we also added a new corresponding subsection, <a lang="fr" href="{{ site.urlconception }}/guide-redaction/#wp4-1-4">Traits d’union et tirets</a>, in French</li>
-    </ul>
-  </li>
- </ul>
- <p>See the <a href="update-history.html">update history for more details</a> (this list begins with changes on May 25, 2023).</p>
 </section>
 <section id="toc2">
  <h2>Purpose</h2>
@@ -1374,6 +1358,7 @@ title: "Canada.ca Content Style Guide"
           <li><a href="#wp4-1-3">Links</a></li>
           <li><a href="#wp4-1-4">Commas</a></li>
           <li><a href="#wp4-1-5">Hyphens and dashes</a></li>
+          <li><a href="#wp4-1-6">Indigenous Peoples</a></li>
          </ul>
         </li>
         <li><a href="#wp4-2">4.2 Underlining, bold and italics</a></li>
@@ -1546,6 +1531,20 @@ title: "Canada.ca Content Style Guide"
       </li>
       <li>use a comma (,) to emphasize or frame an idea instead of an <b>em</b> dash (&mdash;)</li>
       <li>simplify your sentence instead of using <b>em</b> dashes</li>
+     </ul>
+    </section>
+    <section id="wp4-1-6">
+     <h4>Indigenous Peoples</h4>
+     <p>Indigenous Peoples is a collective name for the original peoples of North America and their descendants.</p>
+     <ul>
+      <li>Always capitalize “Indigenous”</li>
+      <li>Capitalize “Peoples” in “Indigenous Peoples” when referring to the proper noun of a people</li>
+      <li>Lowercase “people” in “Indigenous people” when referring to individuals who identify as Indigenous</li>
+     </ul>
+     <h5>Examples of correct use</h5>
+     <ul>
+      <li>The Canadian Constitution recognizes three groups of Indigenous Peoples</li>
+      <li>Many Indigenous people in Canada live in urban areas</li>
      </ul>
     </section>
     <h4>See how rule 4.1 applies in French:</h4>
