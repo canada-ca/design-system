@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://conception.canada.ca/guide-redaction/historique-modifications.html"
 date: 2023-12-21
-dateModified: 2026-12-03
+dateModified:  2025-12-17
 description: "Update history for the Canada.ca Content Style Guide"
 title: "Update history for the Canada.ca Content Style Guide"
 ---
@@ -14,10 +14,6 @@ title: "Update history for the Canada.ca Content Style Guide"
 
 <div id="expand-collapse">
   <details open="open">
-    <summary><time datetime="2026-12-03">December 3, 2026</time></summary>
-    <p>We added <a href="/style-guide/#wp7-5">section 7.5 Links that open in a new window</a> to explain when a link should open in a new window and how to tell users before they select it.</p>
-  </details>
-  <details>
     <summary><time datetime="2025-12-17">December 17, 2025</time></summary>
     <p>We updated the subsection <a href="/style-guide/#wp4-1-1">Titles, headings and subheadings</a> to clarify that punctuation should not be added at the end of table captions and headers. This is already noted in the French guidance.</p>
     <p>We also updated <a href="/style-guide/#wp4-6">section 4.6 Numbers</a> to provide guidance on when to spell out numbers versus using digits, and included specific examples.</p>
