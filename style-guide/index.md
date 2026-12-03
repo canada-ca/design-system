@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://conception.canada.ca/guide-redaction"
 date: 2017-10-05
-dateModified:  2026-11-30
+dateModified: 2026-12-03
 description: "The Canada.ca Content Style Guide provides the rules to create web content that can be easily found, understood and used."
 image:
   filename: sg-preview-img.png
@@ -3435,6 +3435,7 @@ title: "Canada.ca Content Style Guide"
         </li>
         <li><a href="#wp7-3">7.3 Make sure that links work</a></li>
         <li><a href="#wp7-4">7.4 Linking to internal-to-government content</a></li>
+        <li><a href="#wp7-5">7.5 Links that open in a new window</a></li>
        </ul>
     </div>
    </div>
@@ -3708,6 +3709,46 @@ title: "Canada.ca Content Style Guide"
     <div
      class="wb-share btn btn-default"
      data-wb-share='{"custType": " the rule for internal-to-government content", "title": "7.4 Linking to internal-to-government content", "url": "https://design.canada.ca/style-guide/#wp7-4", "filter": ["email", "facebook", "linkedin", "twitter"], "pnlId": "wp7-4"}'
+    ></div>
+   </div>
+  </section>
+  <section id="wp7-5">
+   <h3>7.5 Links that open in a new window</h3>
+   <p>
+    Only have a link open in a new window when <strong>necessary</strong>, for example, when leaving the page would
+    interrupt a form, application, or task in progress.
+   </p>
+   <p>
+    When a link opens in a new window, tell users before they select it. Include "(opens in new window)" in the link
+    text or use the <a href="https://bootstrapdocs.com/v3.3.1/docs/components/#glyphicons">standard new-window icon</a> with a text alternative that screen readers announce.
+   </p>
+   <p>Examples:</p>
+   <ul>
+    <li id="exmp-nw-1"><a href="#exmp-nw-1">Form instructions (opens in new window)</a></li>
+    <li id="exmp-nw-2">
+     <a href="#exmp-nw-2"
+      >Check your eligibility <span class="glyphicon glyphicon-new-window" aria-hidden="true"></span
+      ><span class="wb-inv"> (opens in new window)</span></a
+     >
+    </li>
+   </ul>
+   <p>See WCAG techniques:</p>
+   <ul>
+    <li><a href="https://www.w3.org/TR/WCAG20-TECHS/G200.html">G200: Opening new windows and tabs from a link only when necessary</a></li>
+    <li><a href="https://www.w3.org/WAI/WCAG21/Techniques/general/G201">G201: Giving users advanced warning when opening a new window</a></li>
+   </ul>
+   <h4>See how this rule applies in French:</h4>
+   <ul>
+    <li>
+     <span lang="fr"
+      ><a href="{{ site.urlconception }}/guide-redaction/#wp7-5">7.5 Liens qui s’ouvrent dans une nouvelle fenêtre</a></span
+     >
+    </li>
+   </ul>
+   <div class="mrgn-tp-lg">
+    <div
+     class="wb-share btn btn-default"
+     data-wb-share='{"custType": " the rule for links that open in a new window", "title": "7.5 Links that open in a new window", "url": "https://design.canada.ca/style-guide/#wp7-5", "filter": ["email", "facebook", "linkedin", "twitter"], "pnlId": "wp7-5"}'
     ></div>
    </div>
   </section>
