@@ -1888,6 +1888,16 @@ title: "Canada.ca Content Style Guide"
    </p>
    <p><b>Use:</b> Two metres or 2 m</p>
    <p><b>Instead of:</b> 2 metres or two m</p>
+   <h5>Temperature</h5>
+   <p>
+    Use numbers and the degree symbol (°). Add a non-breaking space between the number and the degree symbol, but not
+    between the degree symbol and the letter "C" or "F". Use a capital "C" for Celsius and a capital "F" for Fahrenheit.
+   </p>
+   <p>Examples:</p>
+   <ul>
+    <li>32&nbsp;°C (not 32°C)</li>
+    <li>50&nbsp;°F (not 50°F)</li>
+   </ul>
    <p>
     For more information, see the
     <a href="https://www.noslangues-ourlanguages.gc.ca/en/writing-tips-plus/numbers-quantities-and-measures"
