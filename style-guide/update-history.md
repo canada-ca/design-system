@@ -13,7 +13,13 @@ title: "Update history for the Canada.ca Content Style Guide"
 </div>
 
 <div id="expand-collapse">
-  <details open="open">
+    <details open="open">
+    <summary><time datetime="2026-12-08">December 8, 2026</time></summary>
+    <p>We added the <a href="/style-guide/#wp7-5">subsection Links that open in a new window</a> to clarify how and when to have a link open in a new window.</p>
+    <p>We also added the <a href="/style-guide/#wp4-6">subsection Temperature</a> under section 4.6 Numbers to provide guidance on how to write temperatures in Celsius and Fahrenheit.</p>
+    <p>We also added the <a href="/style-guide/#wp4-1-6">subsection Indigenous Peoples</a> under section 4.1 Capitalization and punctuation to clarify when to capitalize these terms. </p>
+  </details>
+  <details>
     <summary><time datetime="2025-12-17">December 17, 2025</time></summary>
     <p>We updated the subsection <a href="/style-guide/#wp4-1-1">Titles, headings and subheadings</a> to clarify that punctuation should not be added at the end of table captions and headers. This is already noted in the French guidance.</p>
     <p>We also updated <a href="/style-guide/#wp4-6">section 4.6 Numbers</a> to provide guidance on when to spell out numbers versus using digits, and included specific examples.</p>
