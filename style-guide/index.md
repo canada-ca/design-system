@@ -39,7 +39,7 @@ title: "Canada.ca Content Style Guide"
  </div>
 </section>
 <section id="toc2">
- <h2>Purpose</h2>
+ <h2>Purpose and recent updates</h2>
  <p>
   This guide establishes the rules you must use to develop and edit English web content that will be published on a
   Government of Canada website. The rules are different from practices adapted to print to support principles related to
@@ -56,7 +56,8 @@ title: "Canada.ca Content Style Guide"
   writing conventions. If there are conflicts between this guide, <cite>Writing Tips Plus</cite> or any other resource,
   this guide takes priority for content published online.
  </p>
- <p>As web and language trends evolve, we'll update this guide to meet the changing needs of our audiences.</p>
+ <p>As web and language trends evolve, we'll update this guide to meet the changing needs of our audiences. </p>
+ <p><a href="{{ site.url }}/update-history.html"> Consult the Style Guide’s update history</a> to see the latest changes to the guidance.</p>
 </section>
 <section id="toc3">
  <h2>Use of the style guide</h2>
