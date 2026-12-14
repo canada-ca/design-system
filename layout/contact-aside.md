@@ -61,7 +61,7 @@ title: Contact aside
  </h2>
  <ul>
   <li>
-   <a href="#spec">
+   <a href="#specifications">
     Design specifications
    </a>
   </li>
@@ -79,7 +79,7 @@ title: Contact aside
 </section>
 
 <section>
- <h2 id="specs">
+ <h2 id="specifications">
   Design specifications
  </h2>
  <div class="row">

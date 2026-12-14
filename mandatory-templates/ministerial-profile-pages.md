@@ -66,7 +66,7 @@ title: Ministerial profile pages
 
 </section>
 <section>
-  <h2 id="changes">Latest changes</h2>
+  <h2 id="latest">Latest changes</h2>
   <dl class="dl-horizontal">
      <dt>
       <time>2025-12-22</time>
