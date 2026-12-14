@@ -183,7 +183,7 @@ A small dataset may only need a few tags to make sense of the feedback. A large 
       </tr>
     </tbody>
   </table>
-  <a class="btn btn-primary" href="images/feedback-tagging-template.xlsx" role="button"><span class="fa fa-download" aria-hidden="true"></span> Download a tagging strategy template (Excel, 61KB)</a>
+  <a class="btn btn-primary" href="images/feedback-tagging-template.xlsx"><span class="fa fa-download" aria-hidden="true"></span> Download a tagging strategy template (Excel, 61KB)</a>
 </details>
 
 <h3>What to avoid when tagging feedback</h3>
