@@ -57,7 +57,7 @@ title: "Canada.ca Content Style Guide"
   this guide takes priority for content published online.
  </p>
  <p>As web and language trends evolve, we'll update this guide to meet the changing needs of our audiences. </p>
- <p><a href="{{ site.url }}/update-history.html"> Consult the Style Guide’s update history</a> to see the latest changes to the guidance.</p>
+ <p><a href="{{ '/style-guide/update-history.html' | absolute_url }}"> Consult the Style Guide’s update history</a> to see the latest changes to the guidance.</p>
 </section>
 <section id="toc3">
  <h2>Use of the style guide</h2>
