@@ -22,7 +22,7 @@ title: "Canada.ca Content Style Guide"
   <div class="col-md-8">
      <h2 class="mrgn-tp-sm">On this page</h2>
      <ul>
-      <li><a href="#toc2">Purpose</a></li>
+      <li><a href="#toc2">Purpose and recent updates</a></li>
       <li><a href="#toc3">Use of the style guide</a></li>
       <li><a href="#toc4">Related policies, standards and procedures</a></li>
       <li><a href="#toc5">1.0 Writing principles for web content</a></li>
@@ -57,7 +57,7 @@ title: "Canada.ca Content Style Guide"
   this guide takes priority for content published online.
  </p>
  <p>As web and language trends evolve, we'll update this guide to meet the changing needs of our audiences. </p>
- <p><a href="{{ site.url }}/update-history.html"> Consult the Style Guide’s update history</a> to see the latest changes to the guidance.</p>
+ <p><a href="{{ '/style-guide/update-history.html' | absolute_url }}"> Consult the Style Guide’s update history</a> to see the latest changes to the guidance.</p>
 </section>
 <section id="toc3">
  <h2>Use of the style guide</h2>
