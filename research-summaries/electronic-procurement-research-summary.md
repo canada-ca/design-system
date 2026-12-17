@@ -6,7 +6,7 @@ description: "We focused on the needs of businesses new to government procuremen
 language: en
 title: "Electronic Procurement Solution (EPS) portal"
 ---
-<p class="post-meta">November 20th, 2020</p>
+<p class="post-meta">November 20, 2020</p>
 <p>The Government of Canada purchases upward of $23 billion in goods and services annually. They currently use a procurement process that is labour-intensive for all participants. It is still in large part paper-based.</p>
 <p>Public Services and Procurement Canada (PSPC) is implementing an electronic procurement solution (EPS). This will transform the purchasing process for both government buyers and for the businesses from Canada and around the world who supply goods and services.</p>
 <p>The project is a multi-year initiative. It will see existing processes modernized through the implementation of a single platform based on two commercial solutions (SAP’s Ariba and Fieldglass applications).</p>

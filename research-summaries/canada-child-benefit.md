@@ -65,7 +65,7 @@ title: "Canada Child Benefit"
           </tr>
           <tr>
             <td>Direct deposit change within a month</td>
-            <td>Is it safe to close your old bank account before your June 20th Child Benefit payment? You changed your direct deposit to a new bank account number on June 5th.</td>
+            <td>Is it safe to close your old bank account before your June 20 Child Benefit payment? You changed your direct deposit to a new bank account number on June 5.</td>
           </tr>
         </tbody>
       </table>
