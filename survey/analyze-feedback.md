@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/commentaires.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "How to analyze GC Task Success Survey comments: who should do it, how many comments to read and how to tag them."
 title: How to analyze comments
 ---
 
@@ -92,7 +92,7 @@ A small dataset may only need a few tags to make sense of the comments. A large 
         </tbody>
     </table>
     <p class="mrgn-tp-xl"><strong>Issue-based tags</strong> may be a better strategy when analyzing comments on a single page, single topic, or where a single task dominates your feedback.</p>
-    <table class="provisional gc-table table table-striped" id="myTable1">
+    <table class="provisional gc-table table table-striped" id="myTable2">
         <caption class="wb-inv">Example tagging model by issue </caption>
         <thead>
             <tr>
