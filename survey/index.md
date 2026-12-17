@@ -7,7 +7,7 @@ breadcrumbs:
     link: https://www.canada.ca/en/analytics.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "The GC Task Success Survey measures task success, ease and satisfaction on Government of Canada websites. Learn how to use it."
 title: GC Task Success Survey
 ---
 
