@@ -120,12 +120,12 @@ src="/research-summaries/images/Find-the-way.png" width="700"> </figure>
             <td>Tender search (proofreading)</td>
             <td>41%</td>
             <td>89%</td>
+          </tr>
           <tr>
             <td>Remote work</td>
             <td>0%</td>
             <td>95%</td>
           </tr>
-            </tr>
 
           <tr>
             <td>Dates + standing offer</td>
