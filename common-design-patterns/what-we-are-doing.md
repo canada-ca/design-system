@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/ce-que-nous-faisons.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "No longer supported: the \"What we are doing\" pattern, which linked to background on GC activities, is being decommissioned."
 title: What we are doing design pattern
 ---
 

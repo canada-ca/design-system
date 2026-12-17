@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-recommandes/pages-lois-reglements.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Template for laws and regulations pages, which help people find and filter Government of Canada acts and regulations."
 title: 'Laws and regulations pages template'
 ---
 

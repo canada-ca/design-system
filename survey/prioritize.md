@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/decider.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "How to decide what to improve on Canada.ca by prioritizing tasks that matter most to your users and your mandate."
 title: Deciding what to improve
 ---
 

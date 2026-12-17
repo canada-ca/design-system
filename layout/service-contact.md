@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/alertes-contextuelles.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Design guidelines for the service contact layout, which presents contact options and an online sign-in alternative for a service."
 section-title: Design guidelines
 title: Service contact
 ---

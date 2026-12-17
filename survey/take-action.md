@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/amelioration-continue.html
 date: null
 dateModified: '2021-07-25'
-description: null
+description: "How to make evidence-based decisions by sharing survey results and insights and corroborating them with other data."
 title: Making evidence-based decisions
 ---
 

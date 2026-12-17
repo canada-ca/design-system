@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/alertes-contextuelles.html
 date: null
 dateModified: '2022-08-24'
-description: null
+description: "How to use contextual alerts on Canada.ca: short, prominent notices that draw attention to an important or time-sensitive message."
 title: Contextual alerts
 ---
 

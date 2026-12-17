@@ -3,7 +3,7 @@ altLangPage: https://conception.canada.ca/alertes/alertes.html
 breadcrumbs: []
 date: null
 dateModified: '2019-04-01'
-description: null
+description: "Examples of COVID-19 service alerts for Canada.ca pages, with the wording and styles to use for limited service availability."
 title: Alerts
 ---
 

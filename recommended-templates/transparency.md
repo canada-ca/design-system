@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-recommandes/transparence.html
 date: null
 dateModified: '2020-01-24'
-description: null
+description: "Recommended template for transparency and corporate reporting pages, where institutions proactively disclose corporate information."
 title: Transparency and corporate reporting recommended template
 ---
 
