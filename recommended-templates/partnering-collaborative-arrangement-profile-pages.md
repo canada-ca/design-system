@@ -38,7 +38,7 @@ titleH1: 'Partnering and collaborative arrangement profile pages template'
     <h2 id="use">When to use this template</h2>
     <p>Use the partnering/collaborative arrangement profile page template under the following conditions:</p>
     <ul>
-      <li>at least one of the partners in the partnering/collaborative arrangement is in the <a href="http://laws-lois.justice.gc.ca/eng/acts/f-11/">Listing of Government of Canada Organizations under the Financial Administration Act (FAA)</a>, or in the <a href="https://www.tbs-sct.gc.ca/hgw-cgf/oversight-surveillance/communications/fip-pcim/reg-eng.asp">Registry of Applied Titles</a></li>
+      <li>at least one of the partners in the partnering/collaborative arrangement is in the <a href="https://laws-lois.justice.gc.ca/eng/acts/f-11/">Listing of Government of Canada Organizations under the Financial Administration Act (FAA)</a>, or in the <a href="https://www.tbs-sct.gc.ca/hgw-cgf/oversight-surveillance/communications/fip-pcim/reg-eng.asp">Registry of Applied Titles</a></li>
       <li>at least one other partner involved in the arrangement is a non-<abbr title="Government of Canada">GC</abbr> entity</li>
     </ul>
     <p>Use the <a href="/specifications/usage-canadaca-design/institutions-list.html">Canada.ca institutions list</a> to find out which profile to apply.</p>
@@ -248,7 +248,7 @@ titleH1: 'Partnering and collaborative arrangement profile pages template'
                         <dt><strong>List of Partners</strong></dt>
                         <dd>
                           <ul>
-                            <li>links to a page providing the partnering/collaborative arrangement entity’s partners (i.e. federal/provincial/territorial, international or non-governmental organizations)
+                            <li>links to a page providing the partnering/collaborative arrangement entity’s partners (that is, federal/provincial/territorial, international or non-governmental organizations)
                             </li>
                           </ul>
                         </dd>
