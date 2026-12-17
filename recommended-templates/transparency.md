@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-recommandes/transparence.html
 date: null
 dateModified: '2020-01-24'
-description: null
+description: "Recommended template for transparency and corporate reporting pages, where institutions proactively disclose corporate information."
 title: Transparency and corporate reporting recommended template
 ---
 
@@ -234,7 +234,7 @@ title: Transparency and corporate reporting recommended template
      2020-01-24:
     </strong>
    </date>
-   corrected capitalization of certain items in the template (short form of pulications).
+   corrected capitalization of certain items in the template (short form of publications).
   </p>
  </section>
 
