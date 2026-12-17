@@ -127,7 +127,7 @@ title: "Canada.ca design"
                 <th>Category</th>
                 <th>Type</th>
                 <th>Mandatory</th>
-                <th>Tempalates and patterns</th>
+                <th>Templates and patterns</th>
               </tr>
             </thead>
           </table>
