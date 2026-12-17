@@ -2,13 +2,13 @@
 altLangPage: https://conception.canada.ca/sondage/soutien.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "When to contact the Canada.ca Experience Office or Principal Publisher for help with the GC Task Success Survey."
 title: Contact and support for the GC Task Success Survey
 ---
 
 ## On this page
 
-* [When to contact the Canada.ca Experience Office](#when-to-contact-the-digital-transformation-office)
+* [When to contact the Canada.ca Experience Office](#when-to-contact-the-canadaca-experience-office)
 * [When to contact Principal Publisher](#when-to-contact-principal-publisher)
 
 The survey is a collaboration between Principal Publisher and the Canada.ca Experience Office.
