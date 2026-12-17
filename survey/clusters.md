@@ -70,6 +70,7 @@ title: Clustering content test
    <a aria-controls="centred-popup" class="wb-lbx" href="#centred-popup" role="button">
     <span aria-hidden="true" class="glyphicon glyphicon-info-sign">
     </span>
+    <span class="wb-inv">About insufficient data</span>
    </a>
    <section class="mfp-hide modal-dialog modal-content overlay-def" id="centred-popup">
     <header class="modal-header">
@@ -315,7 +316,7 @@ title: Clustering content test
  </li>
 </ul>
 
-<h2 id="comments.from.survey.respondents">
+<h2 id="comment-analysis-details">
  Automated comment analysis
 </h2>
 

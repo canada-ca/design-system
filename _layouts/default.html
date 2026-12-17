@@ -13,10 +13,15 @@ layout: core
 {%- endcapture -%}
 	<main class="container" property="mainContentOfPage" resource="#wb-main" typeof="{% if page.layout == 'post' %}Blog{% else %}WebPageElement{% endif %}">
 		<!-- Custom code starts here -->
-		{%- if page.section-title or site.title -%}
+		{%- if page.section-title == "" -%}
+			{%- assign section-label = "" -%}
+		{%- else -%}
+			{%- assign section-label = page.section-title | default: site.title -%}
+		{%- endif -%}
+		{%- if section-label and section-label != "" -%}
 		<h1 id="wb-cont" property="name headline" dir="ltr">
 			<span class="stacked">
-				<span>{{ page-title }}</span>: <span>{%- if page.section-title -%}{{ page.section-title }}{%- else -%}{{ site.title }}{%- endif -%}</span>
+				<span>{{ page-title }}</span>: <span>{{ section-label }}</span>
 			</span>
 		</h1>
 		{%- else -%}
