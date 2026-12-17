@@ -66,7 +66,7 @@ Place the social media channels after task and navigation content.
 
 #### Optional link
 
-You can add a link with the label “More ways to connect” if you want to link to additional social media accounts or other departmental communications platforms (e.g., podcasts, external magazine, etc.). The link should point to a page that lists all your social media accounts and additional ways to connect with/follow the department.
+You can add a link with the label “More ways to connect” if you want to link to additional social media accounts or other departmental communications platforms (for example, podcasts or an external magazine). The link should point to a page that lists all your social media accounts and additional ways to connect with/follow the department.
 
 ### Design specifications
 
