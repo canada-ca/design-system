@@ -59,27 +59,27 @@ title: "Global header"
               <tbody>
                 <tr>
                   <td><a href="signature.html">Government of Canada signature (linked to Canada.ca home)</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="language-toggle.html">Language toggle</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="search-box.html">Site search box</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td>Divider line</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="site-menu.html">Theme and topic menu</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span> <span class="small">(<a href="#smenu-note" id="smenu">Note</a>)</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span> <span class="small">(<a href="#smenu-note" id="smenu">Note</a>)</span></td>
                 </tr>
                 <tr>
                   <td><a href="breadcrumb-trail.html">Breadcrumb trail</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="sign-in.html">Sign in button</a></td>
@@ -87,7 +87,7 @@ title: "Global header"
                 </tr>
                 <tr>
                   <td>Background colour (white)</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
               </tbody>
               <tfoot>
@@ -118,11 +118,11 @@ title: "Global header"
               <tbody>
                 <tr>
                   <td><a href="signature.html">Government of Canada signature (linked to Canada.ca home)</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span> <span class="small">(Link to Canada.ca home page is optional)</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span> <span class="small">(Link to Canada.ca home page is optional)</span></td>
                 </tr>
                 <tr>
                   <td><a href="language-toggle.html">Language toggle</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span> <span class="small">(<a href="#lt-note" id="lt">Note</a>)</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span> <span class="small">(<a href="#lt-note" id="lt">Note</a>)</span></td>
                 </tr>
                 <tr>
                   <td><a href="search-box.html">Site search box</a></td>
@@ -134,7 +134,7 @@ title: "Global header"
                 </tr>
                 <tr>
                   <td>Divider line</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="site-menu.html">Theme and topic menu</a></td>
@@ -146,7 +146,7 @@ title: "Global header"
                 </tr>
                 <tr>
                   <td>Background colour (white)</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
               </tbody>
               <tfoot>
@@ -177,15 +177,15 @@ title: "Global header"
               <tbody>
                 <tr>
                   <td><a href="signature.html">Government of Canada signature (linked to Canada.ca home)</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="language-toggle.html">Language toggle</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="search-box.html">Site search box</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="sign-in.html">Sign in button</a></td>
@@ -193,7 +193,7 @@ title: "Global header"
                 </tr>
                 <tr>
                   <td>Divider line</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="site-menu.html">Theme and topic menu</a></td>
@@ -201,11 +201,11 @@ title: "Global header"
                 </tr>
                 <tr>
                   <td><a href="breadcrumb-trail.html">Breadcrumb trail</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td>Background colour (white)</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
               </tbody>
             </table>

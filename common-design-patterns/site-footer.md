@@ -61,13 +61,13 @@ title: "Global footer"
                 </tr>
                 <tr>
                   <td>2. <a href="site-footer-main.html">Main band</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td>3. <a href="site-footer-sub.html">Sub-footer band with Canada wordmark
                     <p></p>
                     </a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
               </tbody>
             </table>
@@ -103,7 +103,7 @@ title: "Global footer"
                 </tr>
                 <tr>
                   <td>3. <a href="site-footer-sub.html">Sub-footer band with Canada wordmark</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
               </tbody>
             </table>
@@ -140,7 +140,7 @@ title: "Global footer"
                 </tr>
                 <tr>
                   <td>3. <a href="site-footer-sub.html">Sub-footer band with Canada wordmark</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
               </tbody>
             </table>
