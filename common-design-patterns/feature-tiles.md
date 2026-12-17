@@ -232,7 +232,7 @@ title: Context-specific features
     <ul>
         <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
         <li><a href="https://design.canada.ca/mandatory-templates/topic.html">Topic page</a></li>
-        <li><a href="https://design.canada.ca/mandatory-templates/ministerial-profile-pages">Ministerial pages</a></li>
+        <li><a href="{{ '/mandatory-templates/ministerial-profile-pages.html' | absolute_url }}">Ministerial pages</a></li>
     </ul>
 </section>
 <section>

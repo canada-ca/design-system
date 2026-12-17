@@ -201,10 +201,10 @@ title: Tables
 	<p>We tested the use of responsive tables successfully during optimization projects with Health Canada for recalls and safety, with <abbr title="Canada Revenue Agency">CRA</abbr>for organizing contact information, and across various COVID-19 content. Responsive tables are easier for users on small screens to use without having to scroll sideways to see all the content.</p>
 	<ul>
 	 <li>
-		<a href="{{ site.url }}/research-summaries/cra-contact-us-research-summary">Research summary: Contact the CRA</a>
+		<a href="{{ '/research-summaries/cra-contact-us-research-summary.html' | absolute_url }}">Research summary: Contact the CRA</a>
 	 </li>
 	 <li>
-		<a href="{{ site.url }}/research-summaries/recalls-research-summary">Project summary: Recalls and safety alerts</a>
+		<a href="{{ '/research-summaries/recalls-research-summary.html' | absolute_url }}">Project summary: Recalls and safety alerts</a>
 	 </li>
 	</ul>
  </section>
