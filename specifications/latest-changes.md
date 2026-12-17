@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://conception.canada.ca/specifications/derniers-changements.html"
 date: 2017-10-05
-dateModified: 2026-12-07
+dateModified: 2026-12-15
 description: "Latest changes to the Canada.ca design"
 title: "Latest changes to the Canada.ca design"
 ---
@@ -11,6 +11,10 @@ title: "Latest changes to the Canada.ca design"
 </div>
 <div id="expand-collapse">
   <details open="open">
+    <summary><time datetime="2026-12-15">December 15, 2026</time></summary>
+    <p>Updated the subdomains guidance to clarify existing information and add guidance on <a href="{{ '/specifications/mandatory-elements/domains-urls.html#du2c' | absolute_url }}">bilingual binomial names</a>.</p>
+  </details>
+  <details>
     <summary><time datetime="2026-12-07">December 7, 2026</time></summary>
     <p>We added the subsection <a href="{{ '/style-guide/#wp7-5' | absolute_url }}">7.5 Links that open in a new window</a> to clarify how and when to have a link open in a new window.</p>
     <p>We also added the subsection <a href="{{ '/style-guide/#wp4-6' | absolute_url }}">Temperature</a> under section 4.6 Numbers to provide guidance on how to write temperatures in Celsius and Fahrenheit.</p>
