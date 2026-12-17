@@ -48,7 +48,7 @@ title: Services and information
   <h3>Content specifications</h3>
   <p>Style is very important when implementing the services and information pattern. Please see the Canada.ca Content Style Guide for more information on how to write content for this pattern.</p>
   <ul>
-    <li><a href="https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html">Canada.ca Content Style Guide</a></li>
+    <li><a href="https://design.canada.ca/style-guide/">Canada.ca Content Style Guide</a></li>
   </ul>
   <p>Each doormat consists of a heading and a description. The heading is a link.</p>
   <p>The optimal limit of doormats on a page is 9.</p>
@@ -99,14 +99,14 @@ title: Services and information
     <li>Section heading:
       <ul>
         <li>Colour: <a href="https://design.canada.ca/styles/colours.html">Standard colour</a> for text</li>
-        <li>Font size: 29px (desktop & mobile)</li>
+        <li>Font size: 29px (desktop and mobile)</li>
         <li>Font type: Lato Sans</li>
       </ul>
     </li>
     <li>Headings:
       <ul>
         <li>Colour: <a href="https://design.canada.ca/styles/colours.html">Standard colour</a> for links</li>
-        <li>Font size: 20px (desktop & mobile)</li>
+        <li>Font size: 20px (desktop and mobile)</li>
         <li>Font type: Lato Sans</li>
       </ul>
     </li>
@@ -115,7 +115,7 @@ title: Services and information
         <li>Colour: <a href="https://design.canada.ca/styles/colours.html">Standard colour</a> for text</li>
         <li>Font size:
           <ul>
-            <li>18px (desktop & mobile)</li>
+            <li>18px (desktop and mobile)</li>
           </ul>
         </li>
         <li>Font type: Noto Sans</li>
