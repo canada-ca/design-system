@@ -21,7 +21,7 @@ title: "Business account maintenance"
   <div class="col-md-8">
     <div class="panel panel-success">
       <header class="panel-heading">
-        <h4 class="panel-title text-center">Task success</h4>
+        <h3 class="panel-title text-center">Task success</h3>
       </header>
       <table class="table">
         <thead>
