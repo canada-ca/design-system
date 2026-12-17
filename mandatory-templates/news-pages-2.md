@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-obligatoire/pages-nouvelles.html
 date: null
 dateModified: '2018-09-19'
-description: null
+description: "Mandatory template for Canada.ca news pages, which give a consistent, timely overview of institutions' news products."
 title: 'News pages mandatory template'
 ---
 
@@ -77,7 +77,7 @@ title: 'News pages mandatory template'
    </h2>
    <p>
     All institutions listed under the schedules of the
-    <a href="http://laws-lois.justice.gc.ca/eng/acts/f-11/">
+    <a href="https://laws-lois.justice.gc.ca/eng/acts/f-11/">
      Financial Administration Act
     </a>
     (FAA) and in scope for Canada.ca  must publish the following items through News:
@@ -1248,7 +1248,7 @@ title: 'News pages mandatory template'
               </li>
               <li>
                theme (subset of the
-               <a href="https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-information-architecture-specification/topic-tree.html">
+               <a href="https://www.canada.ca/en/government/about/design-system/topic-tree-content-types.html">
                 Canada.ca topic tree controlled vocabulary)
                </a>
               </li>
