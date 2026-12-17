@@ -45,6 +45,7 @@ title: Colours style
   </p>
   <p>
    Always use the following colours for links:
+  </p>
    <ul>
     <li>
      default link: #284162
@@ -56,7 +57,6 @@ title: Colours style
      visited link: #7834bc
     </li>
    </ul>
-  </p>
   <h2>
    Additional colours
   </h2>

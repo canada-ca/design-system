@@ -103,6 +103,7 @@ title: Making evidence-based decisions
  <ul>
   <li>
    What pages of the task are most visited?
+  </li>
    <li>
     What paths did people follow to complete the task?
    </li>
@@ -118,7 +119,6 @@ title: Making evidence-based decisions
    <li>
     Are the majority of users using a mobile device?
    </li>
-  </li>
  </ul>
  <p>
   Contact your

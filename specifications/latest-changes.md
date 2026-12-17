@@ -368,13 +368,14 @@ title: "Latest changes to the Canada.ca design"
     <summary><time datetime="2019-01-31">January 31, 2019</time></summary>
     <p>We’ve made major updates to the Canada.ca design system:</p>
     <ul>
-      <li>the <a href="{{ '/architecture/canada-content-information-architecture-specification.html' | absolute_url }}">Canada.ca Specifications</a> now contains only core requirements:</li>
+      <li>the <a href="{{ '/architecture/canada-content-information-architecture-specification.html' | absolute_url }}">Canada.ca Specifications</a> now contains only core requirements:
         <ul>
           <li>who must follow the Canada.ca design system</li>
           <li>what elements are mandatory</li>
           <li>how to organize content</li>
           <li>how to design content</li>
         </ul>
+      </li>
       <li>the <a href="{{ '/specifications/mandatory-elements.html' | absolute_url }}">mandatory elements</a> specify what departments must do to reflect the trusted digital brand of the Government of Canada</li>
       <li>the <a href="{{ site.urlcanadaca }}/en/government/about/design-system/pattern-library.html">template and design pattern library</a> contains all detailed information about specific templates and patterns</li>
       <li>a new <a href="{{ site.urlcanadaca }}/en/government/about/design-system/pattern-library/find-right-template-design-pattern-web-content.html">interactive pattern selector</a> makes it easier to find the right template or design pattern</li>
