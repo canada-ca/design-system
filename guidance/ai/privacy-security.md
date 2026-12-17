@@ -44,7 +44,7 @@ Personal information is defined in the [*Privacy Act*](https://laws-lois.justice
 - contact information
 - any identifying numbers
 
-It can also include information that's de-identified (e.g., where names or identifying numbers have been removed) if there is a serious possibility that an individual could be identified alone or in combination with other available information. Refer to the Treasury Board Secretariat's privacy implementation notice:
+It can also include information that's de-identified (for example, where names or identifying numbers have been removed) if there is a serious possibility that an individual could be identified alone or in combination with other available information. Refer to the Treasury Board Secretariat's privacy implementation notice:
 
 - [Privacy Implementation Notice 2023-01: De-identification](https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy/access-information-privacy-notices/2023-01-de-identification.html)
 

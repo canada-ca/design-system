@@ -34,7 +34,7 @@ You may consider a custom task list if:
 * your institution requires more data
 * the Canada.ca Task List (default) doesn’t meet your reporting needs
 
-A Custom Task List includes the ability for branching (i.e. creating sub-tasks) to help organize your task list
+A Custom Task List includes the ability for branching (that is, creating sub-tasks) to help organize your task list
 
 ## How to request a custom task list
 

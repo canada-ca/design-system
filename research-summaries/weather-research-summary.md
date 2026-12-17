@@ -114,7 +114,7 @@ title: "Weather optimization"
             <td>100%</td>
           </tr>
           <tr>
-            <td>2. Understand &amp; find precipitation likelihood</td>
+            <td>2. Understand and find precipitation likelihood</td>
             <td>19%</td>
             <td>94%</td>
           </tr>
