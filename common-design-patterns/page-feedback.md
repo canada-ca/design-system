@@ -32,7 +32,7 @@ title: "GC Feedback"
 <section id="what-to-avoid">
   <h2>What to avoid</h2>
   <p>Avoid using GC Feedback on pages where there is no plan to monitor comments or take action. We also don’t recommend using the tool within secure spaces or pages with sensitive subject material.</p>
-  <p><a href="/feedback/when.html#how-not-to-use-the-tool">Additional behaviours to avoid when analyzing feedback</a></p>
+  <p><a href="/feedback/when.html#how-not-to-use-the-feedback-tool">Additional behaviours to avoid when analyzing feedback</a></p>
 </section>
 <section id="content-and-design">
   <h2>Content and design</h2>
