@@ -96,7 +96,7 @@ title: Alerts - stable Insitutional profile template
   <div class="col-md-8">
    <div class="row">
     <div class="col-md-6">
-     <a href="https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection.html">
+     <a href="https://www.canada.ca/en/public-health/services/diseases/coronavirus-disease-covid-19.html">
       <img alt="Coronavirus disease (COVID-19)" class="img-responsive thumbnail" src="https://www.inspection.gc.ca//DAM/DAM-aboutcfia-sujetacia/STAGING/images-images/2019_cronavirus_360x203_1580237161056_eng.jpg"/>
       Coronavirus disease (COVID-19)
      </a>

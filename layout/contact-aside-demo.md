@@ -188,7 +188,7 @@ title: Contact aside
       Doesn't exist yet. Want to contribute?
      </p>
      <p>
-      <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+      <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
        Contribute to the design system
       </a>
      </p>
@@ -201,7 +201,7 @@ title: Contact aside
       Doesn't exist yet. Want to contribute?
      </p>
      <p>
-      <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+      <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
        Contribute to the design system
       </a>
      </p>
@@ -220,7 +220,7 @@ title: Contact aside
       Doesn't exist yet. Want to contribute?
      </p>
      <p>
-      <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+      <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
        Contribute to the design system
       </a>
      </p>
@@ -233,7 +233,7 @@ title: Contact aside
       Doesn't exist yet. Want to contribute?
      </p>
      <p>
-      <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+      <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
        Contribute to the design system
       </a>
      </p>
@@ -252,7 +252,7 @@ title: Contact aside
       Doesn't exist yet. Want to contribute?
      </p>
      <p>
-      <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+      <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
        Contribute to the design system
       </a>
      </p>
@@ -265,7 +265,7 @@ title: Contact aside
       Doesn't exist yet. Want to contribute?
      </p>
      <p>
-      <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+      <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
        Contribute to the design system
       </a>
      </p>
@@ -284,7 +284,7 @@ title: Contact aside
       Doesn't exist yet. Want to contribute?
      </p>
      <p>
-      <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+      <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
        Contribute to the design system
       </a>
      </p>
@@ -297,7 +297,7 @@ title: Contact aside
       Doesn't exist yet. Want to contribute?
      </p>
      <p>
-      <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+      <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
        Contribute to the design system
       </a>
      </p>
@@ -317,7 +317,7 @@ title: Contact aside
      Doesn't exist yet. Want to contribute?
     </p>
     <p>
-     <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+     <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
       Contribute to the design system
      </a>
     </p>
@@ -330,7 +330,7 @@ title: Contact aside
      Doesn't exist yet. Want to contribute?
     </p>
     <p>
-     <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+     <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
       Contribute to the design system
      </a>
     </p>
@@ -349,7 +349,7 @@ title: Contact aside
      Doesn't exist yet. Want to contribute?
     </p>
     <p>
-     <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+     <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
       Contribute to the design system
      </a>
     </p>
@@ -362,7 +362,7 @@ title: Contact aside
      Doesn't exist yet. Want to contribute?
     </p>
     <p>
-     <a class="btn btn-default" href="https://canada-ca.github.io/design-system-systeme-conception/backlog/contribution-process.html">
+     <a class="btn btn-default" href="{{ '/community/contribution-process.html' | absolute_url }}">
       Contribute to the design system
      </a>
     </p>

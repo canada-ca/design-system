@@ -21,7 +21,6 @@ title: How to access survey results and reports
 ## On this page
 
 * [Download raw survey data](#download-raw-survey-data)
-* [Current quarterly results](#current-quarterly-results)
 * [Annual survey reports](#survey-reports)
 
 ## Download raw survey data

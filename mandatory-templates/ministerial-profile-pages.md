@@ -31,7 +31,7 @@ title: Ministerial profile pages
     <a href="#how">How to implement</a>
     </li>
     <li>
-    <a href="#latest">Latest changes</a>
+    <a href="#changes">Latest changes</a>
     </li>
   </ul>
 </section>

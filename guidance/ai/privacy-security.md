@@ -64,7 +64,7 @@ Remember that even with redaction it is still possible that some personal inform
 
 For guidance on how to make sure your generative AI technology is responsible, trustworthy and privacy-protective, refer to:
 
-- [Treasury Board Secretariat's Guide on the use of generative artificial intelligence](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-use-generative-ai.html)
+- [Treasury Board Secretariat's Guide on the use of generative artificial intelligence](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html)
 - [Office of the Privacy Commissioner's Principles for responsible, trustworthy and privacy-protective generative AI technologies](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/)
 
 You may also contact your department's Access to Information and Privacy Office for more guidance on your responsibilities for protecting personal information.

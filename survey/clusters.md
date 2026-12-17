@@ -85,7 +85,7 @@ title: Clustering content test
       You can review responses from a larger timeframe using Adobe Analytics or by downloading raw data from the Feedback viewer.
      </p>
      <p>
-      <a href="support.html#pp">
+      <a href="{{ '/survey/support.html#when-to-contact-principal-publisher' | absolute_url }}">
        Contact Principal Publisher to discuss how to gather additional data.
       </a>
      </p>
@@ -345,7 +345,7 @@ title: Clustering content test
   <td>
    Insufficient data to perform grouping
    <br>
-    <a href="support.html#pp">
+    <a href="{{ '/survey/support.html#when-to-contact-principal-publisher' | absolute_url }}">
      Contact Principal Publisher to improve your survey data
     </a>
    </br>

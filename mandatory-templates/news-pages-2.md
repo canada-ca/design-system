@@ -1248,7 +1248,7 @@ title: 'News pages mandatory template'
               </li>
               <li>
                theme (subset of the
-               <a href="https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-information-architecture-specification/topic-tree.html">
+               <a href="https://www.canada.ca/en/government/about/design-system/topic-tree-content-types.html">
                 Canada.ca topic tree controlled vocabulary)
                </a>
               </li>

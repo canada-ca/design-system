@@ -176,7 +176,7 @@ title: Contribution process
 
 <p>
  Beta updates are available through the main
- <a href="https://www.canada.ca/en/government/about/design-system/pattern-library.html">
+ <a href="{{ '/pattern-library.html' | absolute_url }}">
   design system library
  </a>
  , and departments can use them, as long as they consider it an experiment and are willing to report back on findings.

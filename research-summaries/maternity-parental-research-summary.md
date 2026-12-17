@@ -147,7 +147,7 @@ title: "Employment insurance maternity and parental benefits"
 <p>Tweet using the hashtag #Canadadotca.</p>
 <h2>Explore further </h2>
 <ul>
-  <li>See the <a href="https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html">updated EI maternity and parental benefits pages</a></li>
+  <li>See the <a href="https://www.canada.ca/en/services/benefits/ei/ei-maternity-adoption-parental.html">updated EI maternity and parental benefits pages</a></li>
   <li>Read our blog post: <a href="https://blog.canada.ca/2019/08/26/content-design-tips.html">Six content design tips from our Student loans and Parental benefits optimization projects</a></li>
   <li>Read overviews of other <a href="https://blog.canada.ca/pages/project-overview.html#projects">projects with our partners</a></li>
 </ul>

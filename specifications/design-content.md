@@ -39,7 +39,7 @@ breadcrumbs: [{
     <section class="wb-eqht gc-drmt">
       <div class="col-md-4">
         <section>
-          <h3 class="h5"><a href="https://www.canada.ca/en/government/about/design-system/pattern-library.html">Template and pattern library for Canada.ca</a></h3>
+          <h3 class="h5"><a href="{{ '/pattern-library.html' | absolute_url }}">Template and pattern library for Canada.ca</a></h3>
           <p>Find the template or pattern you need for your content</p>
         </section>
       </div>

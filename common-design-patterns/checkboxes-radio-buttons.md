@@ -49,7 +49,7 @@ title: Checkboxes and radio buttons
     </a>
    </li>
    <li>
-    <a href="#latest">
+    <a href="#versions">
      Latest changes
     </a>
    </li>

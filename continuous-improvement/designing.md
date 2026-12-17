@@ -326,7 +326,7 @@ title: Designing content
 
 <ul>
  <li>
-  <a href="https://www.canada.ca/en/government/about/design-system/pattern-library.html">
+  <a href="{{ '/pattern-library.html' | absolute_url }}">
    Template and pattern library
   </a>
  </li>

@@ -58,7 +58,7 @@ title: Download links design pattern
    </h2>
    <ul>
     <li>
-     <a href="https://wet-boew.github.io/GCWeb/components/components-en.html">
+     <a href="https://wet-boew.github.io/GCWeb/components/gc-dwnld/gc-dwnld-en.html">
       Component examples
      </a>
     </li>

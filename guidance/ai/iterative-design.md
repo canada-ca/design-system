@@ -30,7 +30,7 @@ Actively identifying user pain points can also help inform iterative improvement
 
 Involve user experience (UX) researchers early so they can start testing design prototypes with potential end users. Apply best practices for federal institutions deploying a generative AI tool from the Treasury Board of Canada Secretariat's:
 
-- [Guide on the use of generative artificial intelligence](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-use-generative-ai.html)
+- [Guide on the use of generative artificial intelligence](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html)
 
 ### Use evaluation datasets from Canada.ca feedback
 

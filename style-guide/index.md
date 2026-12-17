@@ -1077,7 +1077,7 @@ title: "Canada.ca Content Style Guide"
      >
     </li>
     <li>
-     <a href="https://www.plainlanguage.gov/guidelines"
+     <a href="https://digital.gov/guides/plain-language"
       >PlainLanguage.gov | Plain language guidelines (US government)</a
      >
     </li>

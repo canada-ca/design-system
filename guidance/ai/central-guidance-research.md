@@ -12,7 +12,7 @@ As the Government of Canada, we must follow all applicable laws, policies, direc
 
 Follow the Treasury Board of Canada Secretariat's Guide on the use of generative AI to design AI help applications that are easy to use, ethical, accessible and trustworthy.
 
-- [Guide on the use of generative artificial intelligence](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-use-generative-ai.html)
+- [Guide on the use of generative artificial intelligence](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html)
 
 This guide cites public chatbots as a higher risk use case and includes best practices for the use and deployment of these tools. Remember to follow the "<span class="text-uppercase">faster</span>" principles: fair, accountable, secure, transparent, educated and relevant, that are outlined in the guide.
 
@@ -38,7 +38,7 @@ We have based our AI guidance on our own research as well as best practices from
 
 ### Government of Canada
 
-- [Guide on the use of generative artificial intelligence](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-use-generative-ai.html)
+- [Guide on the use of generative artificial intelligence](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html)
 - [Guide on Departmental AI Responsibilities](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/guide-departmental-ai-responsibilities.html)
 - [AI Strategy for the Federal Public Service 2025-2027](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/gc-ai-strategy-overview.html)
 - [Responsible use of artificial intelligence in government](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai.html)

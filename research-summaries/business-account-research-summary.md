@@ -100,7 +100,7 @@ title: "CRA business registration and account maintenance"
 <p>Tweet using the hashtag #Canadadotca.</p>
 <h2>Explore further </h2>
 <ul>
-  <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/business-registration-online-overview.html">See the updated Business Registration Online pages</a> based on the new designs in this project</li>
+  <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/business-registration/business-number-program-account/how-register/resident.html">See the updated Business Registration Online pages</a> based on the new designs in this project</li>
   <li><a href="https://blog.canada.ca/2019/02/04/business-registration.html">Collaborating to make business registration easier for Canadian business owners</a>, a blog post by our optimization partner <abbr title="Canada Revenue Agency">CRA</abbr></li>
   <li><a href="https://blog.canada.ca/pages/project-overview.html">Read overviews of other projects</a> with our partners</li>
 </ul>
