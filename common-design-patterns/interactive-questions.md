@@ -151,7 +151,7 @@ title: Interactive questions design pattern
    </h2>
    <ul>
     <li>
-     <a href="http://wet-boew.github.io/themes-dist/GCWeb/demos/fieldflow/fieldflow-en.html">
+     <a href="https://wet-boew.github.io/themes-dist/GCWeb/demos/fieldflow/fieldflow-en.html">
       WET: Field flow
      </a>
     </li>
