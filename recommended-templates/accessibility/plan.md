@@ -22,7 +22,7 @@ breadcrumbs: [{
 </ul>
 
 <h2>Give feedback on this plan</h2>
-<p><a href="feedback-form">Provide feedback</a></p>
+<p><a href="feedback-form.html">Provide feedback</a></p>
 
 <h2>Accessibility plans developed by other institutions</h2>
 <p><a href="https://open.canada.ca/en">List of Accessibility plans developed by other institutions</a></p>
