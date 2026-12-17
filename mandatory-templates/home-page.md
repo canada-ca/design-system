@@ -172,7 +172,7 @@ title: 'Home page mandatory template'
            images must be photographic (no illustration or abstract imagery)
           </li>
           <li>
-           choose images that show seasonal details (e.g. snow in winter, flowers in spring)
+           choose images that show seasonal details (for example, snow in winter, flowers in spring)
           </li>
           <li>
            avoid images of people or faces as these are distracting
