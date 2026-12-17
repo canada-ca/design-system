@@ -59,7 +59,7 @@ title: Introduction block
     </ul>
     <p>Limit use of text in images.</p>
     <ul>
-        <li><a href="http://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html">Consult the Canada.ca Style Guide</a> for further guidance on images.</li>
+        <li><a href="https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html">Consult the Canada.ca Style Guide</a> for further guidance on images.</li>
     </ul>
     <h4 id="super-task">Supertask button</h4>
     <p>Only include a supertask button if there’s a specific task that has at least 1/3 of the clickthrough rate from the page.</p>
