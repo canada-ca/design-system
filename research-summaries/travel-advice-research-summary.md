@@ -76,7 +76,7 @@ title: "Travel advice and advisories"
         </thead>
         <tbody>
           <tr>
-            <td>Idonesia + codeine</td>
+            <td>Indonesia + codeine</td>
             <td>17%</td>
             <td>53%</td>
           </tr>
