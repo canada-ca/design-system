@@ -373,7 +373,7 @@ title: "Latest changes to the Canada.ca design"
         </ul>
       <li>the <a href="{{ '/specifications/mandatory-elements.html' | absolute_url }}">mandatory elements</a> specify what departments must do to reflect the trusted digital brand of the Government of Canada</li>
       <li>the <a href="{{ site.urlcanadaca }}/en/government/about/design-system/pattern-library.html">template and design pattern library</a> contains all detailed information about specific templates and patterns</li>
-      <li>a new <a href="{{ site.urlcanadaca }}/en/government/about/design-system/pattern-library/find-right-template-design-pattern-web-content.html">interactive pattern selector</a> makes it easier to find the right template or design pattern</li>
+      <li>a new <a href="{{ '/find-right-template-design-pattern-web-content.html' | absolute_url }}">interactive pattern selector</a> makes it easier to find the right template or design pattern</li>
       <li>the <a href="{{ '/specifications/information-findability/organizing-content.html' | absolute_url }}">organizing content</a> section simplifies the direction on information architecture, user-need categories and the URL model</li>
       <li>the <a href="{{ '/mandatory-templates/topic.html' | absolute_url }}">topic page template</a> is now only mandatory for the first 2 topic layers, although it can be used at lower levels when appropriate</li>
       <li>the home page design reflects the recent changes to the live site</li>
