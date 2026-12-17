@@ -7,7 +7,10 @@ sitemap:
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {%- assign content = site.posts | concat: site.pages -%}
   {%- for item in content -%}
-    {%- if item.language == page.language and item.url contains ".html" -%}
+    {%- assign item_lang = item.language | default: item.lang | default: "en" -%}
+    {%- assign url_end = item.url | slice: -1, 1 -%}
+    {%- if item_lang == "en" -%}
+    {%- if item.url contains ".html" or url_end == "/" -%}
       {%- unless item.sitemap.exclude %}
   <url>
     <loc>{{ item.url | absolute_url }}</loc>
@@ -29,6 +32,7 @@ sitemap:
     {%- endif %}
   </url>
       {%- endunless -%}
+    {%- endif -%}
     {%- endif -%}
   {%- endfor %}
 </urlset>
