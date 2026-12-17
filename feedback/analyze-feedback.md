@@ -156,7 +156,7 @@ A small dataset may only need a few tags to make sense of the feedback. A large 
   <p>Ask others to review your tag choices to make sure that the tags are clear to other people.  This is especially critical if more than one person will be helping to analyze feedback.  Agreeing on a common set of tags in the beginning (and when adjusting tags) avoids feedback being tagged poorly between people.</p>
 
   <h3>Example of some tags used for feedback on vaccine pages</h3>
-  <table class="provisional gc-table table table-striped" id="myTable1">
+  <table class="provisional gc-table table table-striped" id="myTable2">
     <caption class="wb-inv">Example feedback tagging model </caption>
     <thead>
       <tr>

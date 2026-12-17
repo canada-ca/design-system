@@ -92,7 +92,7 @@ A small dataset may only need a few tags to make sense of the comments. A large 
         </tbody>
     </table>
     <p class="mrgn-tp-xl"><strong>Issue-based tags</strong> may be a better strategy when analyzing comments on a single page, single topic, or where a single task dominates your feedback.</p>
-    <table class="provisional gc-table table table-striped" id="myTable1">
+    <table class="provisional gc-table table table-striped" id="myTable2">
         <caption class="wb-inv">Example tagging model by issue </caption>
         <thead>
             <tr>
