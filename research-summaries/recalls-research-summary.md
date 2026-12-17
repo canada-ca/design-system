@@ -36,7 +36,7 @@ title: "Recalls and safety alerts"
   <p>The team recorded the baseline usability testing sessions so we could make observations using clickpaths, screenshots, and compelling quotations taken from the videos. We watched select usability testing videos as a group to understand key issues and user behaviours.</p>
   <p>Issues identified in baseline testing:</p>
   <ul>
-    <li>site was not responsive - people pinched &amp; zoomed (not a mobile-first design)</li>
+    <li>site was not responsive - people pinched and zoomed (not a mobile-first design)</li>
     <li>separate unlinked recalls for the same problem</li>
     <li>people tried to use recalls like shopping pages, they wanted to click the brand name</li>
     <li>the list of affected products was difficult to consult</li>
@@ -53,7 +53,7 @@ title: "Recalls and safety alerts"
     <li>links to brand and to category</li>
     <li>affected products in a filterable, responsive table if there were more than 6 items</li>
     <li>better headings</li>
-    <li>shortened, more scan-able text for mobile</li>
+    <li>shortened, more scannable text for mobile</li>
   </ul>
 </div>
 <div>
@@ -162,7 +162,7 @@ title: "Recalls and safety alerts"
   <li>Provide answers, not information</li>
   <li>Mobile is different: optimize task flow and simplify approach</li>
   <li>Customize search algorithms and add facets to help people find what they need</li>
-  <li>Online is not paper: Canadians expect updated connected recalls &amp; alerts</li>
+  <li>Online is not paper: Canadians expect updated connected recalls and alerts</li>
 </ul>
 <h2>Request the research </h2>
 <p>If you’d like to see the research findings from this project, let us know. Email us at <a href="mailto:{{ site.emails.dto }}">{{ site.emails.dto }}</a>.</p>
