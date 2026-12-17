@@ -5,7 +5,7 @@ dateModified: 2023-12-08
 description: "Partner project: Help develop a prototype for a new procurement website. We focused on the needs of businesses new to government procurement. We tested with small and medium enterprises not currently registered as suppliers to the Government of Canada. Date: Spring/summer 2019"
 title: "Electronic Procurement Solution"
 ---
-<p>Our objective was to make make it easier for Canadian businesses to find and understand government business opportunities and guidance.</p>
+<p>Our objective was to make it easier for Canadian businesses to find and understand government business opportunities and guidance.</p>
 <h2>Date</h2>
 <p>Spring/summer 2019</p>
 <h2>Partner department</h2>

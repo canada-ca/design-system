@@ -53,7 +53,7 @@ title: "Recalls and safety alerts"
     <li>links to brand and to category</li>
     <li>affected products in a filterable, responsive table if there were more than 6 items</li>
     <li>better headings</li>
-    <li>shortened, more scan-able text for mobile</li>
+    <li>shortened, more scannable text for mobile</li>
   </ul>
 </div>
 <div>

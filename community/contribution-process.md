@@ -109,7 +109,7 @@ title: Contribution process
 </h3>
 
 <p>
- As soon as some form of prototype exists, it can be moved from the "to do" column to the the backlog to the "Design and prototyping" column in the
+ As soon as some form of prototype exists, it can be moved from the "to do" column to the backlog to the "Design and prototyping" column in the
  <a href="https://github.com/canada-ca/design-system-systeme-conception/projects/1">
   backlog
  </a>

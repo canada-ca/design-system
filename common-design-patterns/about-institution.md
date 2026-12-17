@@ -205,7 +205,7 @@ title: About the institution
 </section>
 <section>
     <h2 id="research">Research and rationale</h2>
-    <p>Consult resarch findings and policy rationale.</p>
+    <p>Consult research findings and policy rationale.</p>
     <h3>Research findings</h3>
     <p>Research shows that this section isn’t what most people are looking for when they reach an institutional landing page. Therefore, this pattern appears near the bottom of the page so it doesn’t interfere with more important tasks.</p>
     <h3>Policy rationale</h3>

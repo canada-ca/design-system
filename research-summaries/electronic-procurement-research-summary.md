@@ -34,7 +34,7 @@ title: "Electronic Procurement Solution (EPS) portal"
 src="/research-summaries/images/CanadaBuys.png" width="700"> </figure>
 <details>
   <summary>The CanadaBuys prototype</summary>
-  <p>Heading text reads: CanadaBuys. There is a search field entitled "Search active Government of Canada opportunities". Below the search field is a link to "Changes to procurement - what current suplliers need to know".</p>
+  <p>Heading text reads: CanadaBuys. There is a search field entitled "Search active Government of Canada opportunities". Below the search field is a link to "Changes to procurement - what current suppliers need to know".</p>
 </details>
 <p>It then presented a simplified set of facet options for narrowing results.</p>
 <figure> <img class="img-responsive border" alt="A long description can be found after the image."

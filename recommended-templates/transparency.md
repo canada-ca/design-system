@@ -234,7 +234,7 @@ title: Transparency and corporate reporting recommended template
      2020-01-24:
     </strong>
    </date>
-   corrected capitalization of certain items in the template (short form of pulications).
+   corrected capitalization of certain items in the template (short form of publications).
   </p>
  </section>
 

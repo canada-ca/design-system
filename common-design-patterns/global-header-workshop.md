@@ -127,7 +127,7 @@ title: Global header design pattern
   When to use
  </h2>
  <p>
-  The global header should be on all pages from the Goverment of Canada. Some elements are optional in these situations:
+  The global header should be on all pages from the Government of Canada. Some elements are optional in these situations:
  </p>
  <ul>
   <li>
