@@ -92,7 +92,7 @@ title: No longer supported - Carousels
     </li>
     <li>
      For image sizing details, consult the
-     <a href="http://wet-boew.github.io/themes-dist/GCWeb/index-en.html">
+     <a href="https://wet-boew.github.io/themes-dist/GCWeb/index-en.html">
       Canada.ca GitHub page
      </a>
     </li>

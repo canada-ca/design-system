@@ -833,11 +833,11 @@ title: "Canada.ca Content Style Guide"
    <ul>
     <li><a href="https://ahrefs.com/free-seo-tools">Ahrefs Free SEO Tools (no account required)</a></li>
     <li>
-     <a href="http://www.bing.com/toolbox/keywords">Bing Keyword Research (need Microsoft account to access)</a>
+     <a href="https://www.bing.com/toolbox/keywords">Bing Keyword Research (need Microsoft account to access)</a>
     </li>
     <li><a href="https://www.google.ca/trends/explore">Google Trends (no login required)</a></li>
     <li>
-     <a href="http://adwords.google.com/keywordplanner"
+     <a href="https://adwords.google.com/keywordplanner"
       >Google Keyword Planner (need Google AdWords account to access)</a
      >
     </li>
@@ -951,7 +951,7 @@ title: "Canada.ca Content Style Guide"
    <p>Related links</p>
    <ul>
     <li>
-     <a href="http://laws-lois.justice.gc.ca/eng/acts/c-29/FullText.html"><cite>Citizenship Act</cite>, section 5.1</a>
+     <a href="https://laws-lois.justice.gc.ca/eng/acts/c-29/FullText.html"><cite>Citizenship Act</cite>, section 5.1</a>
     </li>
    </ul>
    <p>

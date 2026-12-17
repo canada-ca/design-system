@@ -1207,7 +1207,7 @@ title: 'Contact us pages template'
            </li>
            <li>
             go to the
-            <a href="http://wet-boew.github.io/themes-dist/GCWeb/index-en.html">
+            <a href="https://wet-boew.github.io/themes-dist/GCWeb/index-en.html">
              Canada.ca GitHub page
             </a>
             for image sizing details

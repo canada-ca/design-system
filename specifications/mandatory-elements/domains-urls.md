@@ -83,11 +83,11 @@ breadcrumbs: [{
 <h3>Equivalent unilingual names</h3>
 
 <p>You can implement equivalent unilingual names for each official language. For example, <b>youth.canada.ca</b> for English and <b>jeunesse.canada.ca</b> for French.</p>
-<p>Each unilingual domain name must resolve directly to the website home page in the corresponding language. For example, <a href="http://health.canada.ca">health.canada.ca</a> resolves to the English home page, and <a href="http://sante.canada.ca">sante.canada.ca</a> resolves to the French home page.</p>
+<p>Each unilingual domain name must resolve directly to the website home page in the corresponding language. For example, <a href="https://health.canada.ca">health.canada.ca</a> resolves to the English home page, and <a href="https://sante.canada.ca">sante.canada.ca</a> resolves to the French home page.</p>
 
 <h3>Bilingual monomial names</h3>
 
-<p>You can use a bilingual monomial name (a term understood in both official languages) or a compound term that accurately represents the website’s primary purpose in both official languages. For example, <a href="http://www.agriculture.canada.ca">agriculture.canada.ca</a> or <a href="http://www.tc.canada.ca">tc.canada.ca</a>.</p>
+<p>You can use a bilingual monomial name (a term understood in both official languages) or a compound term that accurately represents the website’s primary purpose in both official languages. For example, <a href="https://www.agriculture.canada.ca">agriculture.canada.ca</a> or <a href="https://www.tc.canada.ca">tc.canada.ca</a>.</p>
 <p>Bilingual monomial names typically resolve to the website’s splash page. <b>If the user’s language preference is known</b>, they instead resolve directly to the corresponding English or French home page. For example, <a href="https://international.canada.ca/">international.canada.ca</a> will resolve to a splash page unless the user’s language preference is known.</p>
 
 <h3 id="du2c">Bilingual binomial names</h3>

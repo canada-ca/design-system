@@ -75,7 +75,7 @@ title: 'News pages mandatory template'
    </h2>
    <p>
     All institutions listed under the schedules of the
-    <a href="http://laws-lois.justice.gc.ca/eng/acts/f-11/">
+    <a href="https://laws-lois.justice.gc.ca/eng/acts/f-11/">
      Financial Administration Act
     </a>
     (FAA) and in scope for Canada.ca  must publish the following items through News:

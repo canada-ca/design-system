@@ -70,7 +70,7 @@ breadcrumbs:
 <p><span class="label label-danger">Mandatory</span></p>
 <ul>
     <li>List the official role(s) of the minister or secretary of State, with links to lead institutional profile and riding information</li>
-    <li>Hyperlink the name of the riding to the appropriate riding page from <a href="http://www.parl.ca/">www.parl.gc.ca</a></li>
+    <li>Hyperlink the name of the riding to the appropriate riding page from <a href="https://www.parl.ca/">www.parl.gc.ca</a></li>
 </ul>
 <h3>Links</h3>
 <p><span class="label label-info">Optional</span></p>

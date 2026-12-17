@@ -203,7 +203,7 @@ title: "Diseases and immunization"
 <h2>Explore further</h2>
 <ul>
   <li><a href="https://www.canada.ca/en/public-health/services/vaccination-children.html">See the updated pages on vaccines for children</a> based on the new designs in this project</li>
-  <li><a href="http://pediatrics.aappublications.org/content/early/2016/08/25/peds.2016-2146">Countering vaccine hesitancy</a> is an academic article on overcoming concerns about getting immunized</li>
+  <li><a href="https://pediatrics.aappublications.org/content/early/2016/08/25/peds.2016-2146">Countering vaccine hesitancy</a> is an academic article on overcoming concerns about getting immunized</li>
   <li><a href="https://canada-ca.github.io/blog-dto/2018/05/10/collab-health-optimize.html">Collaborative work to optimize diseases and immunization content:</a> a blog post by our optimization partner Health Canada</li>
   <li><a href="https://blog.canada.ca/pages/project-overview.html">Read overviews of other projects</a> with our partners</li>
 </ul>

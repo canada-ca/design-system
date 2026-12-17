@@ -48,7 +48,7 @@ title: Disclaimer overlay design pattern
     </li>
     <li>
      Use only
-     <a href="http://wet-boew.github.io/wet-boew/demos/overlay/overlay-en.html">
+     <a href="https://wet-boew.github.io/wet-boew/demos/overlay/overlay-en.html">
       <abbr title="Web Experience Toolkit">
        WET
       </abbr>
