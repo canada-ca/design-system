@@ -103,7 +103,7 @@ title: 'Organizational profile pages mandatory template'
   <ul>
    <li>
     your organization is not listed on the schedules under the
-    <a href="http://laws.justice.gc.ca/eng/acts/F-11/">
+    <a href="https://laws.justice.gc.ca/eng/acts/F-11/">
      Financial Administration Act
     </a>
     (FAA), but is listed in the
@@ -120,7 +120,7 @@ title: 'Organizational profile pages mandatory template'
      </li>
      <li>
       an administrative tribunal under the
-      <a href="http://appointments-nominations.gc.ca/lstOrgs.asp?menu=2&amp;type-typ=3&amp;lang=eng">
+      <a href="https://appointments-nominations.gc.ca/lstOrgs.asp?menu=2&amp;type-typ=3&amp;lang=eng">
        process for Governor in Council appointments
       </a>
      </li>
@@ -1083,7 +1083,7 @@ title: 'Organizational profile pages mandatory template'
           <ul>
            <li>
             this component is conditional: only organizations categorized as administrative tribunals under the
-            <a href="http://www.appointments-nominations.gc.ca/prsnt.asp?menu=2&amp;page=gicIntro&amp;lang=eng">
+            <a href="https://www.appointments-nominations.gc.ca/prsnt.asp?menu=2&amp;page=gicIntro&amp;lang=eng">
              rules for Governor in Council appointments
             </a>
             have the option to display their primary, approved brand identification
@@ -1109,7 +1109,7 @@ title: 'Organizational profile pages mandatory template'
             appears at the top of the page
            </li>
            <li>
-            image must be formatted according to FIP design specifications, where applicable (i.e. for organizations not exempt from FIP)
+            image must be formatted according to FIP design specifications, where applicable (that is, for organizations not exempt from FIP)
            </li>
            <li>
             image must be configured to scale automatically to screen size (SVG is the recommended format), in line with responsive web design
@@ -1145,7 +1145,7 @@ title: 'Organizational profile pages mandatory template'
           <ul>
            <li>
             this component is conditional: only organizations categorized as administrative tribunals under the
-            <a href="http://www.appointments-nominations.gc.ca/prsnt.asp?menu=2&amp;page=gicIntro&amp;lang=eng">
+            <a href="https://www.appointments-nominations.gc.ca/prsnt.asp?menu=2&amp;page=gicIntro&amp;lang=eng">
              rules for Governor in Council appointments
             </a>
             have the option to include the arm’s-length statement
