@@ -30,9 +30,9 @@ By reading GC Task Success Survey comments for the Submit and Employment Insuran
 ## Problem to solve: the reporting link was hard to find
 
 <section class="media">
-    <a class="pull-left" href="#">
+    <div class="pull-left">
         <img src="images/before-ei.png" class="img-responsive" alt="">
-    </a>
+    </div>
     <div class="media-body">
         <p>A common complaint was that the <strong>reporting link was hard to find</strong> on the <a href="https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html">Employment Insurance reporting page</a>.</p>
         <blockquote>“Finding the sign-in homepage link is a challenge”</blockquote>
@@ -63,9 +63,9 @@ As a team, they:
 ## Outcomes
 
 <section class="media">
-    <a class="pull-left" href="#">
+    <div class="pull-left">
         <img src="images/after-ei.png" class="img-responsive" alt="">
-    </a>
+    </div>
     <div class="media-body">
         <h4 class="media-heading">For users</h4>
         <ul>
