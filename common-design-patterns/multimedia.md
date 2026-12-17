@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/multimedia.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "How to use multimedia such as video and audio on Canada.ca pages, and when to avoid it."
 title: Multimedia design pattern
 ---
 
