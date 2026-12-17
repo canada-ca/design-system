@@ -20,6 +20,9 @@ text-align: left !important;
 color: white !important;
 background-color: #318000 !important;
 border-color: #458259 !important;
+height: auto !important;
+max-width: 100%;
+white-space: normal;
 
 }
 
@@ -70,7 +73,7 @@ padding-left: 0 !important;
       *
      </span>
     </label>
-    <input class="required email" id="mce-EMAIL" name="EMAIL" required="" type="email" value=""/>
+    <input class="required email" id="mce-EMAIL" autocomplete="email" name="EMAIL" required="" type="email" value=""/>
     <span class="helper_text" id="mce-EMAIL-HELPERTEXT">
     </span>
    </div>
@@ -78,7 +81,7 @@ padding-left: 0 !important;
     <label for="mce-FNAME">
      Name
     </label>
-    <input class="" id="mce-FNAME" name="FNAME" type="text" value=""/>
+    <input class="" id="mce-FNAME" autocomplete="name" name="FNAME" type="text" value=""/>
     <span class="helper_text" id="mce-FNAME-HELPERTEXT">
     </span>
    </div>
@@ -91,23 +94,23 @@ padding-left: 0 !important;
     </span>
    </div>
    <div class="mc-field-group input-group">
-    <strong>
-     Email Format
-    </strong>
-    <ul>
-     <li>
-      <input id="mce-EMAILTYPE-0" name="EMAILTYPE" type="radio" value="html"/>
-      <label for="mce-EMAILTYPE-0">
-       HTML
-      </label>
-     </li>
-     <li>
-      <input id="mce-EMAILTYPE-1" name="EMAILTYPE" type="radio" value="text"/>
-      <label for="mce-EMAILTYPE-1">
-       plain text (We recommend plain text as your firewall may block HTML)
-      </label>
-     </li>
-    </ul>
+    <fieldset class="chkbxrdio-grp">
+     <legend>Email Format</legend>
+     <ul>
+      <li>
+       <input id="mce-EMAILTYPE-0" name="EMAILTYPE" type="radio" value="html"/>
+       <label for="mce-EMAILTYPE-0">
+        HTML
+       </label>
+      </li>
+      <li>
+       <input id="mce-EMAILTYPE-1" name="EMAILTYPE" type="radio" value="text"/>
+       <label for="mce-EMAILTYPE-1">
+        plain text (We recommend plain text as your firewall may block HTML)
+       </label>
+      </li>
+     </ul>
+    </fieldset>
    </div>
    <div class="clear" id="mce-responses">
     <div class="response" id="mce-error-response" style="display:none">
@@ -119,7 +122,7 @@ padding-left: 0 !important;
     <input name="b_5700d338d6ab413ebca1099f4_07e7a9ed24" tabindex="-1" type="text" value=""/>
    </div>
    <div class="clear">
-    <input class="button" id="mc-embedded-subscribe" name="subscribe" type="submit" value="Subscribe"/>
+    <input class="button" id="mc-embedded-subscribe" name="subscribe" type="submit" value="Subscribe (opens in new window)"/>
    </div>
   </div>
  </form>
