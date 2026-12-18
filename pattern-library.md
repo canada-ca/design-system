@@ -47,7 +47,7 @@ title: "Template and pattern library for Canada.ca"
             </select>
           </div>
           <div class="col-md-12 mrgn-tp-lg">
-            <button type="submit" class="btn btn-primary full-width" aria-controls="dataset-filter"><span class="fas fa-filter mrgn-rght-sm" aria-hidden="true"></span> Filter</button>
+            <button type="submit" class="btn btn-primary full-width" aria-controls="design"><span class="fas fa-filter mrgn-rght-sm" aria-hidden="true"></span> Filter</button>
           </div>
           <div class="col-md-12 mrgn-tp-md"><button type="reset" class="btn btn-default full-width">Reset to defaults</button> </div>
         </div>
