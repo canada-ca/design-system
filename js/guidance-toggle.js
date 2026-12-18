@@ -1,17 +1,24 @@
 $(document).ready(function(){
 
+    var $show = $('#show-guidance-toggle');
+    var $hide = $('#hide-guidance-toggle');
+
+    // guidance is shown on load
+    $show.attr('aria-pressed', 'true');
+    $hide.attr('aria-pressed', 'false');
+
     //show guidance button
-    $("#show-guidance-toggle").click(function(){
-        $('#show-guidance-toggle').addClass("active");
-        $('#hide-guidance-toggle').removeClass("active");
+    $show.click(function(){
+        $show.addClass("active").attr('aria-pressed', 'true');
+        $hide.removeClass("active").attr('aria-pressed', 'false');
         $('.guidance-details').removeClass("hidden");
-    });    
+    });
 
     //hide guidance button
-    $("#hide-guidance-toggle").click(function(){
-        $('#show-guidance-toggle').removeClass("active");
-        $('#hide-guidance-toggle').addClass("active");
+    $hide.click(function(){
+        $show.removeClass("active").attr('aria-pressed', 'false');
+        $hide.addClass("active").attr('aria-pressed', 'true');
         $('.guidance-details').addClass("hidden");
-    });   
+    });
 
 });
