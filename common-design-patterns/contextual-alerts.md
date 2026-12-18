@@ -23,9 +23,9 @@ title: Contextual alerts
  </p>
  <div class="pattern-demo mrgn-bttm-md">
   <section class="provisional alert alert-danger">
-   <h3>
+   <h2 class="h3">
     Alert heading
-   </h3>
+   </h2>
    <p>
     Alert description
    </p>
