@@ -32,9 +32,7 @@
 {%- if page.keywords %}
 		<meta name="keywords" title="gccore" content="{{ page.keywords }}"/>
 {%- endif %}
-{%- if page.date %}
 		<meta name="dcterms.issued" title="W3CDTF" content="{{ page.date }}"/>
-{%- endif %}
 		<meta name="dcterms.modified" title="W3CDTF" content="{%- if page.dateModified -%}{{ page.dateModified }}{% else %}{{ page.date }}{%- endif -%}"/>
 {%- if site.analytics.providers.adobe %}
 		<meta name="dcterms.accessRights" content="{{ page.accessRights | default: '2' }}">
