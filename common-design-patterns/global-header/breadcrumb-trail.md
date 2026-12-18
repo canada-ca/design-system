@@ -58,13 +58,13 @@ Reflect the title of each page in the breadcrumb label, but shorten them where p
 For example, these breadcrumb labels:
 
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> Immigration and citizenship <span class="glyphicon glyphicon-chevron-right small"></span> Canadian citizenship <span class="glyphicon glyphicon-chevron-right small"></span> Apply for Canadian citizenship <span class="glyphicon glyphicon-chevron-right small"></span> Prepare for the Canadian citizenship test and interview</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Immigration and citizenship <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Canadian citizenship <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Apply for Canadian citizenship <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Prepare for the Canadian citizenship test and interview</p>
 </div>
 
 Can be shortened to this:
 
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> Immigration and citizenship <span class="glyphicon glyphicon-chevron-right small"></span> Canadian citizenship <span class="glyphicon glyphicon-chevron-right small"></span> Apply <span class="glyphicon glyphicon-chevron-right small"></span> Prepare for the test and interview</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Immigration and citizenship <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Canadian citizenship <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Apply <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Prepare for the test and interview</p>
 </div>
 
 #### Accessibility
@@ -104,17 +104,17 @@ Here are some examples of breadcrumbs for different locations on Canada.ca:
 
 ##### First-level topic pages
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Parent theme]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Parent theme]</p>
 </div>
 
 ##### Second-level topic pages
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Parent theme] <span class="glyphicon glyphicon-chevron-right small"></span> [Parent topic]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Parent theme] <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Parent topic]</p>
 </div>
 
 ##### Corporate, program or policy content pages
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Institutional landing page]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Institutional landing page]</p>
 </div>
 
 ##### Partnering and collaborative arrangement profile pages
@@ -129,7 +129,7 @@ Here are some examples of breadcrumbs for different locations on Canada.ca:
 
 ##### Advanced search pages
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Basic search]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Basic search]</p>
 </div>
 
 ##### Advertising or promotional campaigns
@@ -138,7 +138,7 @@ Breadcrumbs can lead back to the topic tree, a campaign landing page, the instit
 
 ##### News
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Institutional landing page]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Institutional landing page]</p>
 </div>
 
 ##### Application

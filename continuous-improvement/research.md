@@ -169,14 +169,14 @@ In small studies, do not report success or failure as percentages since the resu
 <div class="row wb-eqht mrgn-tp-lg">
  <section class="col-md-5 col-xs-6">
   <h2 class="mrgn-tp-0 text-success h4">
-   <span class="glyphicon glyphicon-ok-circle"></span>
+   <span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span>
    Correct
   </h2>
   <p>2 / 8 participants were able to complete the task successfully</p>
  </section>
  <section class="col-md-5 brdr-lft col-xs-6">
   <h2 class="mrgn-tp-0 text-danger h4">
-   <span class="glyphicon glyphicon-remove-circle"></span>
+   <span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span>
    Incorrect
   </h2>
   <p>25% of participants were able to complete the task successfully</p>
