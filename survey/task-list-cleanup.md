@@ -54,12 +54,12 @@ This can also help when the task is understood when taken out of survey context 
     <p>Tasks that have not received 100 responses per year may be good candidates to be removed, merged into another task, or have the task label improved.</p>
     <p>You may notice that departmental priorities are not always aligned with what people are coming to the site to do.</p>
     <p>You may need to identify other ways to measure departmental priorities that are not (yet) top tasks to users.</p>
-    <h4>How to do it</h4>
+    <h3 class="h4">How to do it</h3>
     <ol>
         <li>Look up your response rates</li>
         <li>Identify tasks with fewer than 100 responses</li>
     </ol>
-    <h4>Outcomes for this step</h4>
+    <h3 class="h4">Outcomes for this step</h3>
     <ol>
         <li>Have a list of low response tasks</li>
         <li>Have a tentative list of tasks for removal OR decide if you need to gather additional responses to have sufficient data
@@ -78,9 +78,9 @@ This can also help when the task is understood when taken out of survey context 
         <li>there are tasks currently missing from your task list and/or</li>
         <li>people are selecting ‘other’ when task wording is not clear</li>
     </ul>
-    <h4>How to do it</h4>
+    <h3 class="h4">How to do it</h3>
     <p>Use Adobe Analytics or the latest cumulative TSS report to identify where ‘Other’ ranks in your task list.</p>
-    <h4>Outcomes for this step</h4>
+    <h3 class="h4">Outcomes for this step</h3>
     <p>Understand if your task list is working for users with the right top tasks - where ‘Other’ is not one of your top 3 tasks.</p>
     <p>Using the information you’ve gathered in Step 1 and Step 2, you will now know:</p>
     <ul>
@@ -96,14 +96,14 @@ This can also help when the task is understood when taken out of survey context 
         <li>what tasks may be missing from your task list</li>
         <li>why people are selecting ‘other’ (like unclear task wording)</li>
     </ul>
-    <h4>How to do it</h4>
+    <h3 class="h4">How to do it</h3>
     <ul>
         <li>Download task comments from the Feedback Viewer.</li>
         <li>Filter your comments to isolate comments entered as other </li>
         <li>Categorize other comments into tasks or topics.<br>
             A word cloud generator can also help you identify the keywords in your “other” comments to give you a quick idea of what types of tasks people are entering.</li>
     </ul>
-    <h4>Outcomes for this step</h4>
+    <h3 class="h4">Outcomes for this step</h3>
     <ol>
         <li>Identify if there are top task gaps in your task list and draft new tasks to add to the survey </li>
         <li>Identify if existing tasks in your list need clearer wording</li>
@@ -114,10 +114,10 @@ This can also help when the task is understood when taken out of survey context 
 <details>
     <summary><span id="step4" class="h3">Step 4: Validate comments received for survey tasks</span></summary>
     <p>Check that comments align with the selected task. If the comments don't align with the task, this is a good indicator that the task is not clear to users.</p>
-    <h4>How to do it</h4>
+    <h3 class="h4">How to do it</h3>
     <p>Use the survey comments that you downloaded in Step 3 from the Feedback Viewer.</p>
     <p>Smaller departments may be able to review all comments entered for their tasks, but larger departments with a high volume of comments may opt to work with a smaller sample.</p>
-    <h4>Outcomes for this step</h4>
+    <h3 class="h4">Outcomes for this step</h3>
     <ol>
         <li>Identify if users are selecting the wrong task - this can occur when there are similarly worded tasks. </li>
         <li>Revise problematic task labels</li>
@@ -128,7 +128,7 @@ This can also help when the task is understood when taken out of survey context 
     <summary><span id="step5" class="h3">Step 5: Revise your task list based on previous steps</span></summary>
     <p>Tasks work best when they are specific, do not overlap with other tasks, and use plain language. Use your findings from the previous steps to revise your task lists.</p>
     <p><a href="writing-tasks.html">Guidance on choosing and writing tasks</a></p>
-    <h4>Outcomes for this step</h4>
+    <h3 class="h4">Outcomes for this step</h3>
     <p>A finalized list of updated tasks that are ready to be translated and then submitted to Principal Publisher.</p>
 </details>
 

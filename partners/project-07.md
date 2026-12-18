@@ -33,7 +33,7 @@ title: "Travel advice and advisories"
   <div class="col-md-8">
     <div class="panel panel-success">
       <header class="panel-heading">
-        <h4 class="panel-title text-center">Task success</h4>
+        <h3 class="panel-title text-center">Task success</h3>
       </header>
       <table class="table">
         <thead>
@@ -79,7 +79,7 @@ title: "Travel advice and advisories"
     <dt>Footnote 2</dt>
     <dd id="fn2">
       <p><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/180220/dq180220c-eng.htm">https://www150.statcan.gc.ca/n1/daily-quotidien/180220/dq180220c-eng.htm</a></p>
-      <p class="fn-rtn"><a href="#fn2-1-rf"><span class="wb-inv">Return to <span>first</span> footnote</span> 2<span class="wb-inv">referrer</span></a></p>
+      <p class="fn-rtn"><a href="#fn2-rf"><span class="wb-inv">Return to <span>first</span> footnote</span> 2<span class="wb-inv">referrer</span></a></p>
     </dd>
   </dl>
 </aside>

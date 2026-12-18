@@ -54,7 +54,7 @@ There are a number of short, medium, and longer term actions that can be taken t
 
 ## Improve content and navigation
 
-<table class="provisional gc-table table table-striped" id="myTable1">
+<table class="provisional gc-table table table-striped" id="myTable2">
     <caption class="wb-inv">Common issues</caption>
     <thead>
         <tr>

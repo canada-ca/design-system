@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/directives/donnees-structurees.html
 date: null
 dateModified: '2020-03-16'
-description: null
+description: How to add structured data to Canada.ca pages, measure its impact and use schema code examples
 title: Adding structured data on Canada.ca pages
 ---
 
@@ -96,9 +96,7 @@ title: Adding structured data on Canada.ca pages
     </li>
    </ul>
   </details>
-  <p>
-   <br/>
-   <figure>
+   <figure class="mrgn-tp-md">
     <p>
      Structured data needs to be a “true representation” of the page. You can’t add structured data about content that isn't covered in the page.
     </p>
@@ -446,12 +444,14 @@ type="application/ld+json"&gt;
      <p>
       FAQ pages are strongly discouraged on Canada.ca in most cases.
      </p>
+     <ul>
      <li>
       <a href="https://blog.canada.ca/2020/05/25/avoiding-faqs.html">
        Avoiding FAQs, with one exception
       </a>
       (blog post)
      </li>
+     </ul>
      <h4>
       Official guidance
      </h4>
@@ -545,11 +545,9 @@ type="application/ld+json"&gt;
           <summary>
            AEM
           </summary>
-          <ul>
-           <p>
-            Add the code in the Structured data component in the page properties.
-           </p>
-          </ul>
+          <p>
+           Add the code in the Structured data component in the page properties.
+          </p>
           <pre class="prettyprint"><code>{
   "@context":"http://schema.org",
   "@id": "#wb-main",
@@ -973,7 +971,6 @@ type="application/ld+json"&gt;
      </li>
     </ul>
    </figure>
-  </p>
  </section>
 </div>
 

@@ -89,7 +89,7 @@ title: "Canada.ca design"
               </fieldset>
             </div>
             <div class="col-md-12">
-              <button type="submit" class="btn btn-primary full-width" aria-controls="dataset-filter"><span class="fas fa-filter mrgn-rght-sm"></span> Filter</button>
+              <button type="submit" class="btn btn-primary full-width" aria-controls="dataset-filter"><span class="fas fa-filter mrgn-rght-sm" aria-hidden="true"></span> Filter</button>
             </div>
             <div class="col-md-12 mrgn-tp-md">
               <button type="reset" class="btn btn-default full-width">Reset to defaults</button>
@@ -127,7 +127,7 @@ title: "Canada.ca design"
                 <th>Category</th>
                 <th>Type</th>
                 <th>Mandatory</th>
-                <th>Tempalates and patterns</th>
+                <th>Templates and patterns</th>
               </tr>
             </thead>
           </table>

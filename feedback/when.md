@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/retroaction/quand.html
 date: null
 dateModified: 2023-11-07
-description: null
+description: When to use GC Feedback on your pages, what it requires from your team, and when not to use it
 title: When to use GC Feedback
 ---
 
@@ -18,8 +18,8 @@ title: When to use GC Feedback
 
 ## On this page
 
-* [When to use GC Feedback](#when-to-use-the-page-feedback-tool)
-* [Use cases for GC Feedback](#use-cases-for-the-page-feedback-tool)
+* [When to use GC Feedback](#when-to-use-gc-feedback)
+* [Use cases for GC Feedback](#use-cases-for-gc-feedback)
 * [Expectations and commitment](#expectations-and-commitment)
 * [How not to use the tool](#how-not-to-use-the-feedback-tool)
 

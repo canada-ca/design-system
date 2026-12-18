@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/styles/couleurs.html
 date: null
 dateModified: '2018-10-01'
-description: null
+description: "Mandatory colours for Canada.ca pages: background, text and link colours, additional colours, and contrast requirements"
 title: Colours style
 ---
 
@@ -45,6 +45,7 @@ title: Colours style
   </p>
   <p>
    Always use the following colours for links:
+  </p>
    <ul>
     <li>
      default link: #284162
@@ -56,7 +57,6 @@ title: Colours style
      visited link: #7834bc
     </li>
    </ul>
-  </p>
   <h2>
    Additional colours
   </h2>

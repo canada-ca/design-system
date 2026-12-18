@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://conception.canada.ca/guide-redaction"
 date: 2017-10-05
-dateModified:  2026-03-09
+dateModified: 2026-12-03
 description: "The Canada.ca Content Style Guide provides the rules to create web content that can be easily found, understood and used."
 image:
   filename: sg-preview-img.png
@@ -22,8 +22,7 @@ title: "Canada.ca Content Style Guide"
   <div class="col-md-8">
      <h2 class="mrgn-tp-sm">On this page</h2>
      <ul>
-      <li><a href="#toc1">Recent updates</a></li>
-      <li><a href="#toc2">Purpose</a></li>
+      <li><a href="#toc2">Purpose and recent updates</a></li>
       <li><a href="#toc3">Use of the style guide</a></li>
       <li><a href="#toc4">Related policies, standards and procedures</a></li>
       <li><a href="#toc5">1.0 Writing principles for web content</a></li>
@@ -39,23 +38,8 @@ title: "Canada.ca Content Style Guide"
   </div>
  </div>
 </section>
-<section id="toc1">
- <h2>Recent updates</h2>
- <p>We recently updated the following in the guide:</p>
- <ul class="mrgn-tp-lg">
-  <li>subsection <a href="#wp4-1-1">Titles, headings and subheadings</a> to make it clear to not add punctuation at the end of table captions and headers in English
-  </li>
-  <li>section <a href="#wp4-6">4.6 Numbers</a> to provide guidance on when to spell out numbers versus using digits</li>
-  <li>subsection <a href="#wp4-1-5">Hyphens and dashes</a> to allow for the use of en dashes in a span of fiscal or calendar years
-    <ul>
-      <li>we also added a new corresponding subsection, <a lang="fr" href="{{ site.urlconception }}/guide-redaction/#wp4-1-4">Traits d’union et tirets</a>, in French</li>
-    </ul>
-  </li>
- </ul>
- <p>See the <a href="update-history.html">update history for more details</a> (this list begins with changes on May 25, 2023).</p>
-</section>
 <section id="toc2">
- <h2>Purpose</h2>
+ <h2>Purpose and recent updates</h2>
  <p>
   This guide establishes the rules you must use to develop and edit English web content that will be published on a
   Government of Canada website. The rules are different from practices adapted to print to support principles related to
@@ -72,7 +56,8 @@ title: "Canada.ca Content Style Guide"
   writing conventions. If there are conflicts between this guide, <cite>Writing Tips Plus</cite> or any other resource,
   this guide takes priority for content published online.
  </p>
- <p>As web and language trends evolve, we'll update this guide to meet the changing needs of our audiences.</p>
+ <p>As web and language trends evolve, we'll update this guide to meet the changing needs of our audiences. </p>
+ <p><a href="{{ '/style-guide/update-history.html' | absolute_url }}"> Consult the Style Guide’s update history</a> to see the latest changes to the guidance.</p>
 </section>
 <section id="toc3">
  <h2>Use of the style guide</h2>
@@ -1374,6 +1359,7 @@ title: "Canada.ca Content Style Guide"
           <li><a href="#wp4-1-3">Links</a></li>
           <li><a href="#wp4-1-4">Commas</a></li>
           <li><a href="#wp4-1-5">Hyphens and dashes</a></li>
+          <li><a href="#wp4-1-6">Indigenous Peoples</a></li>
          </ul>
         </li>
         <li><a href="#wp4-2">4.2 Underlining, bold and italics</a></li>
@@ -1546,6 +1532,20 @@ title: "Canada.ca Content Style Guide"
       </li>
       <li>use a comma (,) to emphasize or frame an idea instead of an <b>em</b> dash (&mdash;)</li>
       <li>simplify your sentence instead of using <b>em</b> dashes</li>
+     </ul>
+    </section>
+    <section id="wp4-1-6">
+     <h4>Indigenous Peoples</h4>
+     <p>Indigenous Peoples is a collective name for the original peoples of North America and their descendants.</p>
+     <ul>
+      <li>Always capitalize “Indigenous”</li>
+      <li>Capitalize “Peoples” in “Indigenous Peoples” when referring to the proper noun of a people</li>
+      <li>Lowercase “people” in “Indigenous people” when referring to individuals who identify as Indigenous</li>
+     </ul>
+     <h5>Examples of correct use</h5>
+     <ul>
+      <li>The Canadian Constitution recognizes three groups of Indigenous Peoples</li>
+      <li>Many Indigenous people in Canada live in urban areas</li>
      </ul>
     </section>
     <h4>See how rule 4.1 applies in French:</h4>
@@ -1889,6 +1889,16 @@ title: "Canada.ca Content Style Guide"
    </p>
    <p><b>Use:</b> Two metres or 2 m</p>
    <p><b>Instead of:</b> 2 metres or two m</p>
+   <h5>Temperature</h5>
+   <p>
+    Use numbers and the degree symbol (°). Add a non-breaking space between the number and the degree symbol, but not
+    between the degree symbol and the letter "C" or "F". Use a capital "C" for Celsius and a capital "F" for Fahrenheit.
+   </p>
+   <p>Examples:</p>
+   <ul>
+    <li>32&nbsp;°C (not 32°C)</li>
+    <li>50&nbsp;°F (not 50°F)</li>
+   </ul>
    <p>
     For more information, see the
     <a href="https://www.noslangues-ourlanguages.gc.ca/en/writing-tips-plus/numbers-quantities-and-measures"
@@ -3436,6 +3446,7 @@ title: "Canada.ca Content Style Guide"
         </li>
         <li><a href="#wp7-3">7.3 Make sure that links work</a></li>
         <li><a href="#wp7-4">7.4 Linking to internal-to-government content</a></li>
+        <li><a href="#wp7-5">7.5 Links that open in a new window</a></li>
        </ul>
     </div>
    </div>
@@ -3709,6 +3720,46 @@ title: "Canada.ca Content Style Guide"
     <div
      class="wb-share btn btn-default"
      data-wb-share='{"custType": " the rule for internal-to-government content", "title": "7.4 Linking to internal-to-government content", "url": "https://design.canada.ca/style-guide/#wp7-4", "filter": ["email", "facebook", "linkedin", "twitter"], "pnlId": "wp7-4"}'
+    ></div>
+   </div>
+  </section>
+  <section id="wp7-5">
+   <h3>7.5 Links that open in a new window</h3>
+   <p>
+    Only have a link open in a new window when <strong>necessary</strong>, for example, when leaving the page would
+    interrupt a form, application, or task in progress.
+   </p>
+   <p>
+    When a link opens in a new window, tell users before they select it. Include "(opens in new window)" in the link
+    text or use the <a href="https://bootstrapdocs.com/v3.3.1/docs/components/#glyphicons">standard new-window icon</a> with a text alternative that screen readers announce.
+   </p>
+   <p>Examples:</p>
+   <ul>
+    <li id="exmp-nw-1"><a href="#exmp-nw-1">Form instructions (opens in new window)</a></li>
+    <li id="exmp-nw-2">
+     <a href="#exmp-nw-2"
+      >Check your eligibility <span class="glyphicon glyphicon-new-window" aria-hidden="true"></span
+      ><span class="wb-inv"> (opens in new window)</span></a
+     >
+    </li>
+   </ul>
+   <p>See WCAG techniques:</p>
+   <ul>
+    <li><a href="https://www.w3.org/TR/WCAG20-TECHS/G200.html">G200: Opening new windows and tabs from a link only when necessary</a></li>
+    <li><a href="https://www.w3.org/WAI/WCAG21/Techniques/general/G201">G201: Giving users advanced warning when opening a new window</a></li>
+   </ul>
+   <h4>See how this rule applies in French:</h4>
+   <ul>
+    <li>
+     <span lang="fr"
+      ><a href="{{ site.urlconception }}/guide-redaction/#wp7-5">7.5 Liens qui s’ouvrent dans une nouvelle fenêtre</a></span
+     >
+    </li>
+   </ul>
+   <div class="mrgn-tp-lg">
+    <div
+     class="wb-share btn btn-default"
+     data-wb-share='{"custType": " the rule for links that open in a new window", "title": "7.5 Links that open in a new window", "url": "https://design.canada.ca/style-guide/#wp7-5", "filter": ["email", "facebook", "linkedin", "twitter"], "pnlId": "wp7-5"}'
     ></div>
    </div>
   </section>

@@ -89,12 +89,12 @@ title: "Employment insurance maternity and parental benefits"
             <td>Max leave</td>
             <td>5%</td>
             <td>79%</td>
+          </tr>
           <tr>
             <td>Variable best weeks</td>
             <td>32%</td>
             <td>53%</td>
           </tr>
-            </tr>
 
           <tr>
             <td>Change parental benefit</td>

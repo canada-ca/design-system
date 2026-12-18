@@ -47,12 +47,12 @@ The purpose of these recommendations is to make tasks easy to scan and understan
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> What to do</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> What to do</h2>
         <p>Military missions, operations, and deployments</p>
         <p>Local weather forecast</p>
     </section>
     <section class="col-md-5 brdr-lft col-xs-6">
-        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle"></span> Avoid</h2>
+        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span> Avoid</h2>
         <p>Find out where the military is currently deployed on operations around the world</p>
         <p>Learn about your local weather forecast</p>
     </section>
@@ -63,7 +63,7 @@ The purpose of these recommendations is to make tasks easy to scan and understan
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> What to do</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> What to do</h2>
         <p>Join the Cadets</p>
         <p>Write the troops</p>
    </section>
@@ -74,11 +74,11 @@ The purpose of these recommendations is to make tasks easy to scan and understan
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> What to do</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> What to do</h2>
         <p>Search [specific type] of records</p>
     </section>
     <section class="col-md-5 brdr-lft col-xs-6">
-        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle"></span> Avoid</h2>
+        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span> Avoid</h2>
         <p>Search records</p>
     </section>
 </div>
@@ -106,7 +106,7 @@ The purpose of these recommendations is to make tasks easy to scan and understan
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-12 col-xs-12">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> What to do</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> What to do</h2>
         <ul>
             <li>Jobs with [x] / Student jobs with [x]</li>
             <li>Contact [institution name]</li>
@@ -123,12 +123,12 @@ The purpose of these recommendations is to make tasks easy to scan and understan
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> What to do</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> What to do</h2>
         <p>Get my T4 or Check my T4</p>
         <p>Get / Check my Record of Employment</p>
     </section>
     <section class="col-md-5 brdr-lft col-xs-6">
-        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle"></span> Avoid</h2>
+        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span> Avoid</h2>
         <p>See my T4</p>
         <p>View my Record of Employment</p>
     </section>
@@ -140,12 +140,12 @@ The purpose of these recommendations is to make tasks easy to scan and understan
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> What to do</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> What to do</h2>
         <p>Read the [name]</p>
         <p>Sign up for the [program]</p>
     </section>
     <section class="col-md-5 brdr-lft col-xs-6">
-        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle"></span> Avoid</h2>
+        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span> Avoid</h2>
         <p>Consult the [name]</p>
         <p>Enrol in the [program]</p>
     </section>

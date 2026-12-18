@@ -2,13 +2,14 @@
 altLangPage: https://conception.canada.ca/amelioration-continue.html
 date: null
 dateModified: '2021-07-25'
-description: null
+description: Topics related to continuous improvement of web content
 title: Continuous improvement of web content
 ---
 
 
 <p>
  Continuously improving web content is essential to ensure people get what they need from their government.
+</p>
  <section>
   <div class="row">
    <h2 class="wb-inv">
@@ -78,4 +79,3 @@ title: Continuous improvement of web content
    </section>
   </div>
  </section>
-</p>

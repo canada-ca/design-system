@@ -1,5 +1,5 @@
 ---
-altLangPage: "https://conception.canada.ca/partenaires/project-02.html"
+altLangPage: "https://conception.canada.ca/partenaires/project-12.html"
 date: 2024-01-03
 dateModified: 2024-01-03
 description: "Partner project: Make it easier for Canadians to find government jobs on Canada.ca. Date: Summer 2018"
@@ -21,7 +21,7 @@ title: "Find a job"
   <div class="col-md-8">
     <div class="panel panel-success">
       <header class="panel-heading">
-        <h4 class="panel-title text-center">Task success</h4>
+        <h3 class="panel-title text-center">Task success</h3>
       </header>
       <table class="table">
         <thead>

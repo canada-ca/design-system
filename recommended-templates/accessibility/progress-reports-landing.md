@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-recommandes/accessibilite/accueil-rapports-etape.html
 date: null
 dateModified: '2024-12-05'
-description: null
+description: Template for a page that lists an institution's accessibility progress reports by year
 title: Accessibility progress reports at [Institution name]
 section-title: ""
 breadcrumbs: [{
@@ -23,4 +23,4 @@ breadcrumbs: [{
 <ul>
     <li><a href="progress-report.html">2024 Accessibility progress report for [Institution name]</a></li>
     <li><a href="progress-report.html">2023 Accessibility progress report for [Institution name]</a></li>
-<ul>
+</ul>

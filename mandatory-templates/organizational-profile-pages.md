@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-obligatoire/pages-profil-organisationnel.html
 date: null
 dateModified: '2018-09-19'
-description: null
+description: Mandatory template for the Canada.ca landing page of a high-profile organization associated with a Government of Canada institution
 title: 'Organizational profile pages mandatory template'
 ---
 
@@ -1109,7 +1109,7 @@ title: 'Organizational profile pages mandatory template'
             appears at the top of the page
            </li>
            <li>
-            image must be formatted according to FIP design specifications, where applicable (i.e. for organizations not exempt from FIP)
+            image must be formatted according to FIP design specifications, where applicable (that is, for organizations not exempt from FIP)
            </li>
            <li>
             image must be configured to scale automatically to screen size (SVG is the recommended format), in line with responsive web design

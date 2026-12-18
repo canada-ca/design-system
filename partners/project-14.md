@@ -10,7 +10,7 @@ title: "Business account maintenance"
 <p>2018</p>
 <h2>Partner department</h2>
 <ul>
-  <li>Immigration, Refugees and Citizenship Canada (IRCC)</li>
+  <li>Canada Revenue Agency (CRA)</li>
 </ul>
 <h2>Why this work matters</h2>
 <ul>
@@ -21,7 +21,7 @@ title: "Business account maintenance"
   <div class="col-md-8">
     <div class="panel panel-success">
       <header class="panel-heading">
-        <h4 class="panel-title text-center">Task success</h4>
+        <h3 class="panel-title text-center">Task success</h3>
       </header>
       <table class="table">
         <thead>

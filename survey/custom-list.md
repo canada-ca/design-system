@@ -34,13 +34,13 @@ You may consider a custom task list if:
 * your institution requires more data
 * the Canada.ca Task List (default) doesn’t meet your reporting needs
 
-A Custom Task List includes the ability for branching (i.e. creating sub-tasks) to help organize your task list
+A Custom Task List includes the ability for branching (that is, creating sub-tasks) to help organize your task list
 
 ## How to request a custom task list
 
 1.  **Fill out the custom task list template**
     * [Download the custom task list Excel template](https://www.gcpedia.gc.ca/gcwiki/images/8/8f/Custom-Task-List-Template.xlsx) (internal only)
-    * [Read the guidance on completing the custom task list template](#guidance).
+    * [Read the guidance on completing the custom task list template](#guidance-for-completing-the-custom-task-list-template).
 
 2.  **Submit a request through the Principal Publisher Service Desk and attach the completed template**
 
