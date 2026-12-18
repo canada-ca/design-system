@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/utiliser.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "How to use GC Task Success Survey results and comments to improve workflows, processes and content in the short and long term."
 title: How to use survey results and comments
 ---
 

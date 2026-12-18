@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/epurer-taches.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "How to clean up your GC Task Success Survey task list so top tasks make up most of the survey and every task is clearly worded."
 title: Task list clean up
 ---
 

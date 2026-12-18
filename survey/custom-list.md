@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/liste-personnalisee.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "How to request a custom task list for the GC Task Success Survey to collect additional, targeted data on your tasks."
 title: Request a custom task list for the GC Task Success Survey
 ---
 

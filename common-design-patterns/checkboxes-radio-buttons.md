@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/cases-cocher-boutons-radio.html
 date: null
 dateModified: '2021-04-22'
-description: null
+description: "How to use checkboxes and radio buttons on Canada.ca, including large checkboxes for easier selection on mobile devices."
 title: Checkboxes and radio buttons
 ---
 

@@ -3,7 +3,7 @@ altLangPage: https://conception.canada.ca/alertes/alertes-lds.html
 breadcrumbs: []
 date: null
 dateModified: '2019-04-01'
-description: null
+description: "Example of a multi-step service initiation page with a COVID-19 service alert, showing how alerts appear on service pages."
 title: Alerts - Service initiation
 ---
 
