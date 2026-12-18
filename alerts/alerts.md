@@ -10,9 +10,9 @@ title: Alerts
 
 <section>
  <section class="alert alert-warning">
-  <h3>
+  <h2 class="h3">
    Limited service availability
-  </h3>
+  </h2>
   <p>
    This service is affected by the outbreak of coronavirus (COVID-19).
   </p>
@@ -23,9 +23,9 @@ title: Alerts
   </p>
  </section>
  <section class="alert alert-warning">
-  <h3>
+  <h2 class="h3">
    Limited service availability
-  </h3>
+  </h2>
   <p>
    Due to the coronavirus (COVID-19) outbreak, some of our offices may be closed and you may experience longer than normal wait times on our phone lines. If it is possible, use the online self-service options.
   </p>
@@ -36,9 +36,9 @@ title: Alerts
   </p>
  </section>
  <section class="alert alert-warning">
-  <h3>
+  <h2 class="h3">
    Limited service availability
-  </h3>
+  </h2>
   <p>
    Some of our telephone and online service is affected by the outbreak of coronavirus (COVID-19).
   </p>

@@ -11,9 +11,9 @@ title: '[Institution name]'
 <div class="ilp-top-alert">
  <div class="container">
   <section class="alert alert-warning">
-   <h3>
+   <h2 class="h3">
     Limited service availability
-   </h3>
+   </h2>
    <p>
     Some of our telephone and online services are affected by the outbreak of coronavirus (COVID-19).
    </p>

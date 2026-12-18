@@ -48,9 +48,9 @@ title: Alerts - Service initiation
 <div class="row">
  <section class="col-md-12">
   <section class="alert alert-warning">
-   <h3>
+   <h2 class="h3">
     Limited service availability
-   </h3>
+   </h2>
    <p>
     This service is affected by the outbreak of coronavirus (COVID-19).
    </p>
