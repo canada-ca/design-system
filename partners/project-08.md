@@ -22,7 +22,7 @@ title: "Contact the CRA"
   <div class="col-md-8">
     <div class="panel panel-success">
       <header class="panel-heading">
-        <h3 class="panel-title text-center">Task success</h3>
+        <h3 class="panel-title">Task success</h3>
       </header>
       <table class="table">
         <thead>
