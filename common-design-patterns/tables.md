@@ -67,11 +67,11 @@ title: Tables
       <h3 class="h4 hidden-xs hidden-sm">Screen size:</h3>
       <div class="btn-group hidden-xs hidden-sm">
         <button class="btn btn-default" id="resize-div-mobile">
-          <span class="fas fa-mobile-alt"></span>
+          <span class="fas fa-mobile-alt" aria-hidden="true"></span>
           <strong>Mobile</strong>
         </button>
         <button class="btn btn-default" id="resize-div-desktop">
-          <span class="fas fa-desktop"></span>
+          <span class="fas fa-desktop" aria-hidden="true"></span>
           <strong>Desktop</strong>
         </button>
       </div>
