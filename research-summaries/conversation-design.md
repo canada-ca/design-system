@@ -175,11 +175,11 @@ Most participants simply ignored the message (both with the voice or chatbot). T
 This led to some issues. For example, when the user asked “Can I get a number for…”, the agent matched it to the only “intent” that had the word “number” in the training phrases.
 
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip2">
     <source src="/research-summaries/media/Clip2-EN.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Looking for a number</summary>
+  <details id="transcript-clip2">
+    <summary>Video transcript: Looking for a number</summary>
     <p>Screen shows this text:</p>
     <p>“Participant 4. Trying to find different numbers”.</p>
     <p>Screen shows this text:</p>
@@ -223,11 +223,11 @@ For example, for the “Report a scam” task, we initially didn’t include the
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip1">
     <source src="/research-summaries/media/Clip1-EN.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Using a word that isn’t in the training phrases</summary>
+  <details id="transcript-clip1">
+    <summary>Video transcript: Using a word that isn’t in the training phrases</summary>
     <p>Screen shows this text:</p>
     <p>“Participant 15. Looking for the phone number to report a scam.”</p>
     <p><b>Participant:</b></p>
@@ -285,11 +285,11 @@ People don’t like to repeat themselves.
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip3">
     <source src="/research-summaries/media/Clip3-EN.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>A participant who has to repeat something</summary>
+  <details id="transcript-clip3">
+    <summary>Video transcript: A participant who has to repeat something</summary>
     <p>Screen shows this text: </p>
     <p>“Participant 7. Trying to find the phone number for the Canada Child Benefit.”</p>
     <p><b>Participant: </b></p>
@@ -369,11 +369,11 @@ Several factors were at play:
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip4">
     <source src="/research-summaries/media/Clip4-EN.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Using the agent to find proof of income</summary>
+  <details id="transcript-clip4">
+    <summary>Video transcript: Using the agent to find proof of income</summary>
     <p>Screen shows this text:</p>
     <p>“Participant 19. Fails to find the number to request a proof of income from the wizard.”</p>
     <p>Participant clicks on a big green button labelled “Find a phone number”</p>
@@ -433,11 +433,11 @@ Tasks that did not perform well with conversational agents had these characteris
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip5">
     <source src="/research-summaries/media/Clip5-EN.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Using the agent to make a payment arrangement</summary>
+  <details id="transcript-clip5">
+    <summary>Video transcript: Using the agent to make a payment arrangement</summary>
     <p>Screen shows this text:</p>
 	  <p>“Participant 8. Succeeds to find the number to make a payment arrangement for a corporate income tax debt using the wizard”.</p>
 	  <p>Participant clicks on a big green button labelled “Find a phone number” </p>
