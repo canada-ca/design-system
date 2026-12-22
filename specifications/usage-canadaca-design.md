@@ -30,7 +30,7 @@ breadcrumbs: [{
   <li>enterprises and organizations that are not part of the Government of Canada </li>
 </ul>
 <h2>Using the Web Experience Toolkit</h2>
-<p>All institutions are encouraged to use the components in the <a href="https://wet-boew.github.io/wet-boew/index-en.html">Web Experience  Toolkit</a>&nbsp;for  both their internal and external web products. These components are open source and free. They reflect the results of  ongoing usability testing. They make it easier to meet accessibility requirements and  provide responsive design for a variety of devices with a range of screen  sizes.</p>
+<p>All institutions are encouraged to use the components in the <a href="https://wet-boew.github.io/wet-boew/index-en.html">Web Experience Toolkit</a>&nbsp;for  both their internal and external web products. These components are open source and free. They reflect the results of  ongoing usability testing. They make it easier to meet accessibility requirements and  provide responsive design for a variety of devices with a range of screen  sizes.</p>
 <h3>Adapting the Web Experience Toolkit for out-of-scope situations</h3>
 <p>If your website or service is out of scope for the Canada.ca design, but you wish to use the Web Experience Toolkit, you must make the following minimum  modifications.</p>
 <h4>Global header</h4>
