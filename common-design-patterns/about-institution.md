@@ -93,7 +93,7 @@ title: About the institution
                 </li>
             </ul>
         </li>
-        <li>List links:</li>
+        <li>List links:
         <ul>
             <li>
                 Uses standard Canada.ca styles:
@@ -104,6 +104,7 @@ title: About the institution
             </li>
             <li>Line-height of link: 1.65em</li>
         </ul>
+        </li>
         <li>
             The list of links appears in:
             <ul>

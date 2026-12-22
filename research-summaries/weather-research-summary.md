@@ -6,8 +6,8 @@ description: "Make it easier for Canadians to understand notifications about dan
 language: en
 title: "Weather optimization"
 ---
-<p css="post-meta">
-  <time datetime="2018-05-09T00:00:00+00:00" itemprop="datePublished">July 23, 2018</time>
+<p class="post-meta">
+  <time datetime="2018-05-09T00:00:00+00:00">July 23, 2018</time>
 </p>
 <p>The Weather optimization project kicked off in July 2017. Environment and Climate Change Canada’s Weather Office pulled together a collaborative team from E-Communications, and the Meteorological Service of Canada. Combined with the designers and researchers from the Canada.ca Experience Office, we set out to make it easier for Canadians to understand notifications about dangerous weather conditions.</p>
 <h2>Discovery</h2>
@@ -24,7 +24,7 @@ title: "Weather optimization"
   <li><strong>Task:</strong> You are a golf course manager - the sky looks dark. Find out (yes/no) whether you should clear the course because of the potential of lightning in the next 10-20 minutes.</li>
 </ul>
 <p>We used these task scenarios to test the website with people in our target audiences.</p>
-<figure> <img class="img-responsive" alt="Hand-written sticky notes on top of page with design suggestions for improving icons. There are sticker dots on the note." src="/research-summaries/images/design-suggestions.jpg" width="800px" />
+<figure> <img class="img-responsive" alt="Hand-written sticky notes on top of page with design suggestions for improving icons. There are sticker dots on the note." src="/research-summaries/images/design-suggestions.jpg" width="800" />
   <figcaption><small>Design suggestions with voting dots</small></figcaption>
 </figure>
 <div class="col-md-8 row">
@@ -114,7 +114,7 @@ title: "Weather optimization"
             <td>100%</td>
           </tr>
           <tr>
-            <td>2. Understand &amp; find precipitation likelihood</td>
+            <td>2. Understand and find precipitation likelihood</td>
             <td>19%</td>
             <td>94%</td>
           </tr>

@@ -953,7 +953,7 @@ title: Checkboxes and radio buttons
    </li>
   </ul>
   <section>
-   <h2 id="versions">
+   <h2 id="latest">
     Latest changes
    </h2>
    <dl class="dl-horizontal">

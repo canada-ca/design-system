@@ -76,7 +76,7 @@ title: "Travel advice and advisories"
         </thead>
         <tbody>
           <tr>
-            <td>Idonesia + codeine</td>
+            <td>Indonesia + codeine</td>
             <td>17%</td>
             <td>53%</td>
           </tr>
@@ -94,12 +94,12 @@ title: "Travel advice and advisories"
             <td>Cuba + health insurance</td>
             <td>16%</td>
             <td>63%</td>
+          </tr>
           <tr>
             <td>Cayman Islands + hurricanes</td>
             <td>32%</td>
             <td>78%</td>
           </tr>
-            </tr>
 
           <tr>
             <td>Travel checklist</td>

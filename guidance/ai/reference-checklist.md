@@ -40,6 +40,6 @@ title: Reference checklist for AI help applications
     </ul>
   </div>
   <output id="completion-message" class="alert alert-success hidden mrgn-tp-lg" role="status" aria-live="polite">
-    <p>You've reviewed all requirements.</p>
+    <span>You've reviewed all requirements.</span>
   </output>
 </form>

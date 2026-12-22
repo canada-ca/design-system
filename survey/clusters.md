@@ -43,6 +43,7 @@ title: Clustering content test
 <table class="table wb-tables table-striped">
  <caption>
  </caption>
+ <tr>
  <th>
   Date range
  </th>
@@ -53,6 +54,7 @@ title: Clustering content test
    Previous results available on GCPedia
   </p>
  </td>
+ </tr>
  <tr>
   <th>
    Responses
@@ -158,12 +160,14 @@ title: Clustering content test
 </p>
 
 <table class="table wb-tables table-striped">
+ <tr>
  <th>
   Task name
  </th>
  <td>
   Check your application status
  </td>
+ </tr>
  <tr>
   <th>
    Number of comments
@@ -324,12 +328,14 @@ title: Clustering content test
 </p>
 
 <table class="table wb-tables table-striped">
+ <tr>
  <th>
   Task name
  </th>
  <td>
   Check your application status
  </td>
+ </tr>
  <tr>
   <th>
    Number of comments

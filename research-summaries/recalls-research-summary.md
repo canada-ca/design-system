@@ -19,7 +19,12 @@ title: "Recalls and safety alerts"
   <li><b>Avoid buying it</b>: “<b>When I</b> am responsible for people or my health, <b>I want to</b> know ahead of time about risks <b>so I can</b> avoid getting sick - warn others”</li>
 </ul>
 <div>
-  <figure> <img class="img-responsive" alt="Photo of job stories being developed." src="/research-summaries/images/job-stories.jpg" longdes="Flip chart pages have titles for each job story. Project team members have put up coloured sticky notes beneath each title with ideas for possible stories, following the 'When I...I want to...so I can...' format"/> </figure>
+  <figure> <img class="img-responsive" alt="Photo of job stories being developed." src="/research-summaries/images/job-stories.jpg" />
+    <details>
+      <summary>Image description: job stories</summary>
+      <p>Flip chart pages have titles for each job story. Project team members have put up coloured sticky notes beneath each title with ideas for possible stories, following the ‘When I...I want to...so I can...’ format.</p>
+    </details>
+  </figure>
 </div>
 <div class="col-md-8 row">
   <h2>Establishing a baseline</h2>
@@ -36,7 +41,7 @@ title: "Recalls and safety alerts"
   <p>The team recorded the baseline usability testing sessions so we could make observations using clickpaths, screenshots, and compelling quotations taken from the videos. We watched select usability testing videos as a group to understand key issues and user behaviours.</p>
   <p>Issues identified in baseline testing:</p>
   <ul>
-    <li>site was not responsive - people pinched &amp; zoomed (not a mobile-first design)</li>
+    <li>site was not responsive - people pinched and zoomed (not a mobile-first design)</li>
     <li>separate unlinked recalls for the same problem</li>
     <li>people tried to use recalls like shopping pages, they wanted to click the brand name</li>
     <li>the list of affected products was difficult to consult</li>
@@ -162,7 +167,7 @@ title: "Recalls and safety alerts"
   <li>Provide answers, not information</li>
   <li>Mobile is different: optimize task flow and simplify approach</li>
   <li>Customize search algorithms and add facets to help people find what they need</li>
-  <li>Online is not paper: Canadians expect updated connected recalls &amp; alerts</li>
+  <li>Online is not paper: Canadians expect updated connected recalls and alerts</li>
 </ul>
 <h2>Request the research </h2>
 <p>If you’d like to see the research findings from this project, let us know. Email us at <a href="mailto:{{ site.emails.dto }}">{{ site.emails.dto }}</a>.</p>

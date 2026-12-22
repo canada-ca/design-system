@@ -80,7 +80,7 @@ These organizations must apply Canada.ca design requirements for all their publi
         </td>
         <td>
         {% if institution.parent_institution and institution.parent_institution != '' and parent_match != nil %}
-          <acronym title="{{ parent_match.display_name_en }}">{{ institution.parent_institution }}</acronym>
+          <abbr title="{{ parent_match.display_name_en }}">{{ institution.parent_institution }}</abbr>
         {% else %}
           {{ institution.parent_institution }}
         {% endif %}

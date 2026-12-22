@@ -248,7 +248,7 @@ titleH1: 'Partnering and collaborative arrangement profile pages template'
                         <dt><strong>List of Partners</strong></dt>
                         <dd>
                           <ul>
-                            <li>links to a page providing the partnering/collaborative arrangement entity’s partners (i.e. federal/provincial/territorial, international or non-governmental organizations)
+                            <li>links to a page providing the partnering/collaborative arrangement entity’s partners (that is, federal/provincial/territorial, international or non-governmental organizations)
                             </li>
                           </ul>
                         </dd>

@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-obligatoire/page-accueil.html
 date: null
 dateModified: '2018-09-19'
-description: null
+description: Mandatory template for the Canada.ca home page, which surfaces government-wide top tasks and links to all themes and audiences
 title: 'Home page mandatory template'
 ---
 
@@ -172,7 +172,7 @@ title: 'Home page mandatory template'
            images must be photographic (no illustration or abstract imagery)
           </li>
           <li>
-           choose images that show seasonal details (e.g. snow in winter, flowers in spring)
+           choose images that show seasonal details (for example, snow in winter, flowers in spring)
           </li>
           <li>
            avoid images of people or faces as these are distracting

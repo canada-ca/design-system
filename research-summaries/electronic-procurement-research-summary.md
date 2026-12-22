@@ -6,7 +6,7 @@ description: "We focused on the needs of businesses new to government procuremen
 language: en
 title: "Electronic Procurement Solution (EPS) portal"
 ---
-<p class="post-meta">November 20th, 2020</p>
+<p class="post-meta">November 20, 2020</p>
 <p>The Government of Canada purchases upward of $23 billion in goods and services annually. They currently use a procurement process that is labour-intensive for all participants. It is still in large part paper-based.</p>
 <p>Public Services and Procurement Canada (PSPC) is implementing an electronic procurement solution (EPS). This will transform the purchasing process for both government buyers and for the businesses from Canada and around the world who supply goods and services.</p>
 <p>The project is a multi-year initiative. It will see existing processes modernized through the implementation of a single platform based on two commercial solutions (SAP’s Ariba and Fieldglass applications).</p>
@@ -28,7 +28,7 @@ title: "Electronic Procurement Solution (EPS) portal"
 <h2>Designing for success</h2>
 <p>The CanadaBuys prototype was developed in Drupal. This was the first time the DTO team used Drupal instead of Github for prototyping. The advantage of Drupal is its WYSIWIG (what you see is what you get) interface. It allows more non-coders to contribute to content design and iteration.</p>
 <p>We developed the prototype design through a series of intensive collaborative workshops with PSPC procurement experts. This allowed us to have a prototype with several innovations including:</p>
-<h4> Streamlined search interface and tender display </h4>
+<h3 class="h4"> Streamlined search interface and tender display </h3>
 <p>The prototyped search experience used a single search box on its opening page. </p>
 <figure> <img class="img-responsive border" alt="A long description can be found after the image."
 src="/research-summaries/images/CanadaBuys.png" width="700"> </figure>
@@ -51,16 +51,16 @@ src="/research-summaries//images/Category.png" width="500"> </figure>
   <li> When and where would the work need to be done?</li>
   <li> What is the deadline for responding?</li>
 </ul>
-<h4>Scannable opportunity summary display</h4>
+<h3 class="h4">Scannable opportunity summary display</h3>
 <p>In the prototype, tenders were formatted to provide essential details in a single, easy-to-scan format. They used the “on this page” pattern to aid navigation. Again, the focus was on making it easy for suppliers to determine: </p>
 <ul>
   <li> what the buyer is looking for </li>
   <li> what the evaluation criteria will be </li>
   <li> how to find potential partners </li>
 </ul>
-<h4>Long document pattern for RFPs, statements of work</h4>
+<h3 class="h4">Long document pattern for RFPs, statements of work</h3>
 <p>Currently, most RFPs are published in PDF only. Businesses have to download the PDF before they can review or search within the document. The prototype experimented with a navigable HTML format for long documents. It used an interactive table of contents to allow people to easily access key sections like the statement of work.</p>
-<h4>Navigable hierarchy for product and service codes</h4>
+<h3 class="h4">Navigable hierarchy for product and service codes</h3>
 <p>The prototype used a simple keyword search to help businesses identify the UNSPSC or GSIN code for a specific product or service. Results showed the full hierarchy for context, and let users navigate through the tree.</p>
 <figure> <img class="img-responsive border" alt="A long description can be found after the image."
 src="/research-summaries/images/internet-hierarchy.png" width="700"> </figure>
@@ -77,7 +77,7 @@ src="/research-summaries/images/internet-hierarchy.png" width="700"> </figure>
     <li>Internet or intranet client application development services - 81111509</li>
   </ul>
 </details>
-<h4>A wizard to help suppliers identify their best “method of supply”</h4>
+<h3 class="h4">A wizard to help suppliers identify their best “method of supply”</h3>
 <p>Knowing whether there is a supply arrangement that will allow your company to pre-qualify for government opportunities is one of the more complex aspects of learning how procurement works. The prototyped wizard made this easy. It asked simple questions and presented the best options for your good or service.</p>
 <figure> <img class="img-responsive border" alt="A long description can be found after the image."
 src="/research-summaries/images/Find-the-way.png" width="700"> </figure>
@@ -120,12 +120,12 @@ src="/research-summaries/images/Find-the-way.png" width="700"> </figure>
             <td>Tender search (proofreading)</td>
             <td>41%</td>
             <td>89%</td>
+          </tr>
           <tr>
             <td>Remote work</td>
             <td>0%</td>
             <td>95%</td>
           </tr>
-            </tr>
 
           <tr>
             <td>Dates + standing offer</td>

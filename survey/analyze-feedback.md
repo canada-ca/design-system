@@ -92,7 +92,7 @@ A small dataset may only need a few tags to make sense of the comments. A large 
         </tbody>
     </table>
     <p class="mrgn-tp-xl"><strong>Issue-based tags</strong> may be a better strategy when analyzing comments on a single page, single topic, or where a single task dominates your feedback.</p>
-    <table class="provisional gc-table table table-striped" id="myTable1">
+    <table class="provisional gc-table table table-striped" id="myTable2">
         <caption class="wb-inv">Example tagging model by issue </caption>
         <thead>
             <tr>
@@ -132,7 +132,7 @@ A small dataset may only need a few tags to make sense of the comments. A large 
     <summary>Document and test your tagging strategy</summary>
     <p>Document your choice of tags with examples.   This is especially useful if more than one person will share the responsibility for reviewing comments.</p>
     <p>Ask others to review your tag choices to make sure that the tags are clear to other people.  This is especially critical if more than one person will be helping to analyze comments.  Agreeing on a common set of tags in the beginning (and when adjusting tags) avoids comments being tagged poorly between people.</p>
-    <a class="btn btn-primary" href="images/feedback-tagging-template.xlsx" role="button">
+    <a class="btn btn-primary" href="images/feedback-tagging-template.xlsx">
         <span class="fa fa-download" aria-hidden="true"></span> Download a tagging strategy template (Excel, 61KB)
     </a>
 </details>

@@ -65,7 +65,7 @@ title: "Canada Child Benefit"
           </tr>
           <tr>
             <td>Direct deposit change within a month</td>
-            <td>Is it safe to close your old bank account before your June 20th Child Benefit payment? You changed your direct deposit to a new bank account number on June 5th.</td>
+            <td>Is it safe to close your old bank account before your June 20 Child Benefit payment? You changed your direct deposit to a new bank account number on June 5.</td>
           </tr>
         </tbody>
       </table>
@@ -81,7 +81,7 @@ title: "Canada Child Benefit"
   <div class="mrgn-tp-lg mrgn-bttm-md col-md-8">
     <figure class="gc-complex-img" role="group"> <img alt="Screenshot of Canada Child Benefit previous multi-page navigation" src="/research-summaries/images/ccb_overview_en.png" class="img-responsive" />
       <figcaption>
-        <details close="">
+        <details>
           <summary>Image description: Canada Child Benefit previous multi-page navigation</summary>
           <p class="mrgn-tp-lg">The old service initiation template with ordered multi-page navigation had links to other pages listed in individual boxes at the top of the page. The content of the selected page appeared below, which gave the impression that the links were "On this page" links and not links to related pages with further information.</p>
         </details>
@@ -105,7 +105,7 @@ title: "Canada Child Benefit"
   <div class="mrgn-tp-lg mrgn-bttm-md col-md-8">
     <figure class="gc-complex-img" role="group"> <img alt="Screenshot of Canada Child Benefit previous multi-page navigation and new subway navigation" src="/research-summaries/images/ccb_subway_en.png" class="img-responsive" />
       <figcaption>
-        <details close="">
+        <details>
           <summary>Image description: Canada Child Benefit old and new navigation templates</summary>
           <p class="mrgn-tp-lg">(First image) Previous multi-page navigation. (Second image) Subway navigation clearly differentiates the step pages from the “On this page” links. The title of the page “Keep getting your payments” appears below the subway links.</p>
         </details>
@@ -119,7 +119,7 @@ title: "Canada Child Benefit"
   <div class="mrgn-tp-lg mrgn-bttm-md col-md-8">
     <figure class="gc-complex-img" role="group"> <img alt="Screenshot of Canada Child Benefit navigation menu" src="/research-summaries/images/ccb_nav_menu_en.png" class="img-responsive" />
       <figcaption>
-        <details close="">
+        <details>
           <summary>Image description: Canada Child Benefit navigation menu</summary>
           <p class="mrgn-tp-lg">Screenshot of a navigation menu. The heading is Canada Child Benefit: Overview. The navigation options are Overview, Eligibility, Apply, How much can you expect, Payment dates</p>
         </details>
@@ -132,7 +132,7 @@ title: "Canada Child Benefit"
   <div class="mrgn-tp-lg mrgn-bttm-md col-md-8">
     <figure class="gc-complex-img" role="group"> <img alt="Screenshot of Canada Child Benefit subway pattern" src="/research-summaries/images/subway_en.png" class="img-responsive" />
       <figcaption>
-        <details close="">
+        <details>
           <summary>Image description: Canada Child Benefit subway pattern</summary>
           <p class="mrgn-tp-lg">Desktop view of the index page for CCB with each step page listed. The titles for each step page address common call center questions. They include Who can apply, Apply, How much you can get, Payment dates, Keep getting your payments, Contact the CRA. Under each title is a short description describing what users can find on the page.</p>
         </details>
@@ -157,7 +157,7 @@ title: "Canada Child Benefit"
   <div class="mrgn-tp-lg mrgn-bttm-md col-md-8">
     <figure class="gc-complex-img" role="group"> <img alt="Screenshot of previous and new design for Canada Child Benefit with adjusted page titles" src="/research-summaries/images/ccb_eligibility_en.png" class="img-responsive" />
       <figcaption>
-        <details close="">
+        <details>
           <summary>Image description: previous and new design for Canada Child Benefit with adjusted page titles</summary>
           <p class="mrgn-tp-lg">The old design included the following pages: Overview, Eligibility, Apply, How much you can expect and Payment dates. The new design adjusted the page titles to match what people look for: Who can apply, Apply, How much you can get, Payment dates, Keep getting your payments, Contact the CRA</p>
         </details>
@@ -174,7 +174,7 @@ title: "Canada Child Benefit"
   <div class="mrgn-tp-lg mrgn-bttm-md col-md-8">
     <figure class="gc-complex-img" role="group"> <img alt="Screenshot of Canada Child Benefit before and after disclaimer removal" src="/research-summaries/images/calculator_en.png" class="img-responsive" />
       <figcaption>
-        <details close="">
+        <details>
           <summary>Image description: Canada Child Benefit disclaimer removal</summary>
           <p class="mrgn-tp-lg">On the first screenshot, the old design displays the disclaimer first, which takes up the whole screen on mobile and hides the calculator. On the second screenshot, the new design uses a green super task button to draw attention to the calculator. The disclaimer isn't part of this page, so it doesn't get in the way.</p>
         </details>
