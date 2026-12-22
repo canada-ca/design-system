@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/autres-renseignements.html
 date: null
 dateModified: '2018-12-19'
-description: "No longer supported: the \“More information for\” pattern, which linked to government-wide audience pages, is being decommissioned."
+description: "No longer supported: the “More information for” pattern, which linked to government-wide audience pages, is being decommissioned."
 title: More information for design pattern
 ---
 
