@@ -61,7 +61,7 @@ Conversational agents work like this:
 - the agent replies to the user with a pre-designed response for that situation - *“Do you want to call about your personal tax account, or a business tax account?”*
 - the cycle starts again, if the conversation is not over
 
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="A long description can be found after the image." src="/research-summaries/images/chat-cycle-en.jpg" />
 	<figcaption><details>
 			<summary>Chat cycle diagram</summary>
@@ -97,7 +97,7 @@ To test whether a conversational agent could help improve task success, we built
 - **a chatbot** where users opened it on the web page and interacted by typing
 - **a voice assistant** where users interacted with their voice through a Google Home or Google Assistant on a phone
 
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-1.png" />
 	<figcaption><details>
 			<summary>Wizard</summary>
@@ -106,7 +106,7 @@ To test whether a conversational agent could help improve task success, we built
 </figure>
 
 
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-2.png" />
 	<figcaption><details>
 			<summary>Chatbot</summary>
@@ -114,7 +114,7 @@ To test whether a conversational agent could help improve task success, we built
 		</details></figcaption>
 </figure>
 
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-3.png" />
 	<figcaption><details>
 			<summary>Google assistant voice agent</summary>
@@ -130,7 +130,7 @@ In **Part 1**, participants could use any section of the prototyped web pages to
 
 In **Part 2**, we made minor changes to some task scenarios, and asked participants to try to find the right answer using **only the conversational agents**. They tried to complete some tasks using only their voice (with the moderator speaking the part of the voice assistant based on the answers in the chatbot), and others using the chatbot on the prototype.
 
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-4.png" />
 	<figcaption><details>
 			<summary>Conversational agent</summary>
