@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://conception.canada.ca/guide-redaction/historique-modifications.html"
 date: 2023-12-21
-dateModified:  2026-12-07
+dateModified:  2027-01-01
 description: "Update history for the Canada.ca Content Style Guide"
 title: "Update history for the Canada.ca Content Style Guide"
 ---
@@ -13,7 +13,12 @@ title: "Update history for the Canada.ca Content Style Guide"
 </div>
 
 <div id="expand-collapse">
-  <details open="open">
+    <details open="open">
+    <summary><time datetime="2027-01-01">January XX, 2027</time></summary>
+    <p>We added an exception to section <a href="/style-guide/#wp4-2">4.2 Underlining, bold and italics</a> to clarify that italics can be used in headings when referring to the Latin names of species or genera.</p>
+    <p>We also updated section <a href="/style-guide/#wp4-10">4.10 Addresses</a> to provide more detailed guidance about best practices for using capital letters in email addresses.</p>
+  </details>
+  <details>
     <summary><time datetime="2026-12-07">December 7, 2026</time></summary>
     <p>We added the subsection <a href="/style-guide/#wp7-5">7.5 Links that open in a new window</a> to clarify how and when to have a link open in a new window.</p>
     <p>We also added the subsection <a href="/style-guide/#wp4-6">Temperature</a> under section 4.6 Numbers to provide guidance on how to write temperatures in Celsius and Fahrenheit.</p>

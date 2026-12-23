@@ -1582,6 +1582,8 @@ title: "Canada.ca Content Style Guide"
     <li>for long passages of text, such as quotations</li>
     <li>in page titles</li>
    </ul>
+      <h4>Exception</h4>
+      <p>In botanical, zoological and paleontological contexts, the scientific (Latin) names of genera and species should always be italicized, even when appearing in page titles and headings.</p>
    <p>
     Follow
     <cite
@@ -2055,15 +2057,18 @@ title: "Canada.ca Content Style Guide"
      Gatineau QC&nbsp;&nbsp;K1A 0S5
     </p>
    </section>
-   <section id="wp4-10-2">
+    <section id="wp4-10-2">
     <h4>Email addresses</h4>
-    <p>Spell out email addresses instead of embedding them within your text.</p>
+    <ul>
+    <li>Write email addresses in all lower case, except for acronyms, which should be all capital letters to improve readability and accessibility. </li>
+   <li>Write email addresses in full and as active links, instead of embedding them within your text.</li>
+    <li>When setting up new email addresses or inboxes, use periods or dashes to separate words in the email.</li>
+    </ul>
     <p><strong>Write</strong>:</p>
     <ul>
-     <li>Please submit your request by email to <a href="mailto:abcxyz@canada.ca">abcxyz@canada.ca</a>.</li>
-     <li>Please submit your request by email: <a href="mailto:abcxyz@canada.ca">abcxyz@canada.ca</a>.</li>
+     <li>Please submit your request by email to <a href="mailto:help.ABC@canada.ca">help.ABC@canada.ca</a>.</li>
     </ul>
-    <p><strong>Instead of</strong>: <a href="mailto:abcxyz@canada.ca">Email us</a> to submit a request.</p>
+    <p><strong>Instead of</strong>: <a href="mailto:helpabc@canada.ca">Email us</a> to submit a request.</p>
    </section>
    <h4>See how rule 4.10 applies in French:</h4>
    <ul>
