@@ -25,7 +25,7 @@ information:
 layout: "without-h1"
 title: "Canada.ca design"
 ---
-<h1 property="name" id="wb-cont" property="name headline" dir="ltr">Designing for Canada.ca </h1>
+<h1 property="name" id="wb-cont" dir="ltr">Designing for Canada.ca </h1>
 <p>Mandatory elements for Canada.ca, writing principles, how to organize your content to make it easy to find, optimizing web content, evidence for and research on design choices.</p>
 
 <section class="gc-srvinfo">
