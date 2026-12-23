@@ -3,7 +3,7 @@ altLangPage: https://conception.canada.ca/alertes/alertes-pai.html
 breadcrumbs: []
 date: null
 dateModified: '2019-04-01'
-description: "Example of an institutional landing page with a COVID-19 service alert, for testing how alerts appear in the mandatory template."
+description: null
 title: '[Institution name]'
 ---
 

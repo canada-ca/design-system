@@ -9,7 +9,7 @@ breadcrumbs:
   title: GC Task Success Survey
 date: null
 dateModified: '2021-07-25'
-description: "Test page showing how GC Task Success Survey results and automated comment clustering could be presented for a task."
+description: null
 title: Clustering content test
 ---
 

@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-obligatoire/pages-recherche.html
 date: null
 dateModified: '2018-09-19'
-description: "Mandatory requirements for Canada.ca search: the header search box, the search results page and other search features."
+description: null
 title: 'Search page mandatory template'
 ---
 

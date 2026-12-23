@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/commentaires.html
 date: null
 dateModified: 2026-07-08
-description: "How to analyze GC Task Success Survey comments: who should do it, how many comments to read and how to tag them."
+description: null
 title: How to analyze comments
 ---
 

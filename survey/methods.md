@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/methodologie.html
 date: null
 dateModified: 2023-04-05
-description: "Methodology of the GC Task Success Survey, a collaboration between Principal Publisher and the Canada.ca Experience Office."
+description: null
 title: GC Task Success Survey methodology
 ---
 

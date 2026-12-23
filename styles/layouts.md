@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/styles/mises-en-page.html
 date: null
 dateModified: '2018-10-01'
-description: "Mandatory layout guidance for Canada.ca, based on a responsive grid that keeps element placement consistent across screen sizes."
+description: null
 title: Layouts style
 ---
 

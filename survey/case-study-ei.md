@@ -11,7 +11,7 @@ breadcrumbs:
   link: survey/benefits.html
 date: null
 dateModified: 2023-04-05
-description: "Case study: how ESDC used GC Task Success Survey comments to find and fix a hard-to-find Employment Insurance reporting link."
+description: null
 title: "Case study: Improved content design"
 ---
 

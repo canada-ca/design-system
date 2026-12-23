@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/alertes-contextuelles.html
 date: null
 dateModified: '2018-12-19'
-description: "Rationale, research and accessibility considerations behind the contact aside layout."
+description: null
 section-title: Rationale
 title: Contact aside
 ---

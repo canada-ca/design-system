@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/amelioration-continue/concevoir-contenu.html
 date: null
 dateModified: '2020-07-25'
-description: "Principles for designing Canada.ca content that helps people complete tasks: trust, findability, understanding, usability and accessibility."
+description: null
 section-title: Continuous improvement of web content
 title: Designing content
 ---

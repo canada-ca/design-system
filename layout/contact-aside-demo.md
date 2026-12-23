@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/alertes-contextuelles.html
 date: null
 dateModified: '2018-12-19'
-description: "Demo and code for the contact aside layout, which shows links to contact pages or simple contact information beside the main content."
+description: null
 section-title: Demo and code
 title: Contact aside
 ---

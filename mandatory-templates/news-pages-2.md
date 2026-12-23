@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/modeles-obligatoire/pages-nouvelles.html
 date: null
 dateModified: '2018-09-19'
-description: "Mandatory template for Canada.ca news pages, which give a consistent, timely overview of institutions' news products."
+description: null
 title: 'News pages mandatory template'
 ---
 

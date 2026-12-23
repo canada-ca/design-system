@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/modifier-taches.html
 date: null
 dateModified: 2023-04-05
-description: "How to add or edit tasks in the GC Task Success Survey by submitting a request to the Principal Publisher Service Desk."
+description: null
 title: Adding or editing tasks in the GC Task Success Survey
 ---
 

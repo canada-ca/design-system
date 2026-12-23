@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/alertes-contextuelles.html
 date: null
 dateModified: '2018-12-19'
-description: "Demo and code for the service contact layout, which presents contact options and an online sign-in alternative for a service."
+description: null
 section-title: Demo and code
 title: Service contact
 ---

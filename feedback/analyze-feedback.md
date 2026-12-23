@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/retroaction/methodes.html
 date: null
 dateModified: 2026-10-09
-description: "Methods for analyzing GC Feedback page comments: who should analyze them, how much feedback you need and how to tag comments."
+description: null
 title: Methods for analyzing feedback
 ---
 

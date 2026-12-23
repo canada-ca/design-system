@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/carrousels.html
 date: null
 dateModified: '2025-12-17'
-description: "No longer supported: the carousel design pattern is being decommissioned because research showed carousels aren't effective."
+description: null
 title: No longer supported - Carousels
 ---
 <section class="alert alert-info mrgn-tp-md">

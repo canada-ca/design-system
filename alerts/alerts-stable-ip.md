@@ -3,7 +3,7 @@ altLangPage: https://conception.canada.ca/alertes/alertes-profil-inst-stable.htm
 breadcrumbs: []
 date: null
 dateModified: '2019-04-01'
-description: "Example of a stable institutional profile page with COVID-19 service alerts, showing how alerts appear on institutional profiles."
+description: null
 title: Alerts - stable Insitutional profile template
 ---
 
