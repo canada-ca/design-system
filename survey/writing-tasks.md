@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/rediger-taches.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "How to choose and write tasks for the GC Task Success Survey, with best practices for clear, measurable task wording."
 title: Choosing and writing tasks for the GC Task Success Survey
 ---
 

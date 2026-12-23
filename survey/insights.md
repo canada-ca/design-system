@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/partager.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "How to share insights from feedback and survey data, including building a narrative with data and outlining a summary."
 title: Sharing insights from feedback
 ---
 

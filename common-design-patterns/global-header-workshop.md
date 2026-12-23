@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/configurations-conception-communes/en-tete-general.html
 date: null
 dateModified: '2020-06-25'
-description: null
+description: "Workshop version of the global header design pattern, with guidance on configuring header elements for standard and transactional pages."
 title: Global header design pattern
 ---
 

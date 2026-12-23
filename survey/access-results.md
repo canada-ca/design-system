@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/sondage/acceder-resultats.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "How to download raw GC Task Success Survey data and find quarterly results and annual survey reports."
 title: How to access survey results and reports
 ---
 

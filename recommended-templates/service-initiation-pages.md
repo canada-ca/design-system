@@ -1,7 +1,7 @@
 ---
 altLangPage: https://conception.canada.ca/modeles-recommandes/pages-lancement-service.html
 dateModified: '2025-12-15'
-description: null
+description: "No longer supported: the service initiation page template is being decommissioned; consider the subway navigation pattern instead."
 title: "No longer supported: Service initiation pages template"
 ---
 <section class="alert alert-info mrgn-tp-md">

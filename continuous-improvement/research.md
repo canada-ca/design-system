@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/amelioration-continue/recherche.html
 date: null
 dateModified: '2021-07-21'
-description: null
+description: "How to research and prototype improvements to Canada.ca content, from discovery and baseline testing to comparison testing and launch."
 section-title: Continuous improvement of web content
 title: Research and prototyping
 ---

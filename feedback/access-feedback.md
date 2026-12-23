@@ -2,7 +2,7 @@
 altLangPage: https://conception.canada.ca/retroaction/acces.html
 date: null
 dateModified: 2026-10-09
-description: null
+description: "Where GC Feedback page comments are stored, how institutions can access them and how long feedback is kept."
 title: How to access page feedback
 ---
 <div class="gc-stp-stp">
