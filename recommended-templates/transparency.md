@@ -8,7 +8,7 @@ title: Transparency and corporate reporting recommended template
 
 
 <section>
- 
+
  <section>
   <p>
    A corporate reporting page provides proactive disclosure of information offered by that institution.
@@ -234,7 +234,7 @@ title: Transparency and corporate reporting recommended template
      2020-01-24:
     </strong>
    </date>
-   corrected capitalization of certain items in the template (short form of pulications).
+   corrected capitalization of certain items in the template (short form of publications).
   </p>
  </section>
 

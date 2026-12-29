@@ -152,7 +152,7 @@ title: Privacy disclaimer
 </h2>
 
 <section>
- <dl class="dl-ho&lt;!-- rizontal">
+ <dl class="dl-horizontal">
   <dt>
    <time class="link-muted" datetime="2021-01-20">
     2021-01-20

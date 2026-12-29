@@ -4,7 +4,7 @@ breadcrumbs: []
 date: null
 dateModified: '2019-04-01'
 description: "Example of a stable institutional profile page with COVID-19 service alerts, showing how alerts appear on institutional profiles."
-title: Alerts - stable Insitutional profile template
+title: Alerts - stable Institutional profile template
 ---
 
 

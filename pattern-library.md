@@ -92,7 +92,7 @@ title: "Template and pattern library for Canada.ca"
               <th class="col-md-02">Category</th>
               <th class="col-md-02">Type</th>
               <th>Mandatory</th>
-              <th>Tempalates and patterns</th>
+              <th>Templates and patterns</th>
             </tr>
           </thead>
         </table>

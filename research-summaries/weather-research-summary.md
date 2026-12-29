@@ -13,7 +13,7 @@ title: "Weather optimization"
 <h2>Discovery</h2>
 <p>We started with a discovery phase to understand the current situation, people's needs related to the current content, and problems they may be having. Sources included reviewing previous usability studies, analyzing website traffic patterns and search behaviours, and reviewing phone and support requests. This provided enough insight to determine target audiences, which we then used to talk to people affected by the current content. We also researched weather applications and how they are used.</p>
 <p>We also found tt most people were accessing the content using mobile devices. People were checking daily weather forecasts, long-term forecasts, or extreme weather warnings on their smartphones.</p>
-<p>From these disvery insights, the team generated 7 task scenarios:</p>
+<p>From these discovery insights, the team generated 7 task scenarios:</p>
 <ul>
   <li><strong>Task:</strong> What will the weather be like in your area for the rest of the day?</li>
   <li><strong>Task:</strong> You rode your bike to work. Is there more than a 50/50 chance (yes/no) you will get wet cycling home at 5:00?</li>

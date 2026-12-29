@@ -137,7 +137,7 @@ To ensure that your AI help application does not create any unintended consequen
 
 - [Gender-based Analysis Plus (GBA Plus)](https://www.canada.ca/en/women-gender-equality/gender-based-analysis-plus.html)
 - [Introduction to GBA Plus](https://women-gender-equality.canada.ca/gbaplus-course-cours-acsplus/eng/mod00/mod00_01_01.html)
-- [GBA Plus Resource Centre (GCxhange link, only available on the Government of Canada network)](https://gcxgce.sharepoint.com/:u:/r/teams/10001323/SitePages/Home.aspx?csf=1&web=1&e=JEhGG8)
+- [GBA Plus Resource Centre (GCXchange link, only available on the Government of Canada network)](https://gcxgce.sharepoint.com/:u:/r/teams/10001323/SitePages/Home.aspx?csf=1&web=1&e=JEhGG8)
 
 ## Safeguards against harmful or biased outputs {#safeguards}
 

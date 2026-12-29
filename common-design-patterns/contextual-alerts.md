@@ -245,7 +245,7 @@ title: Contextual alerts
     </p>
     <p>
      <a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/impaired-driving-cannabis-penalties-affect-immigration-status.html">
-      New penalties and how you could be afected
+      New penalties and how you could be affected
      </a>
     </p>
    </section>
@@ -257,7 +257,7 @@ title: Contextual alerts
    <pre><code>&lt;section class="alert alert-warning"&gt;
  &lt;h3&gt;Changes to impaired driving and cannabis-related crime laws&lt;/h3&gt;
  &lt;p&gt;New penalties for impaired driving and cannabis-related crimes may affect your immigration status in Canada. If you commit one of these crimes, you may not be able to come to or stay in Canada.&lt;/p&gt;
- &lt;p&gt;&lt;a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/impaired-driving-cannabis-penalties-affect-immigration-status.html"&gt;New penalties and how you could be afected&lt;/a&gt;&lt;/p&gt;
+ &lt;p&gt;&lt;a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/impaired-driving-cannabis-penalties-affect-immigration-status.html"&gt;New penalties and how you could be affected&lt;/a&gt;&lt;/p&gt;
 &lt;/section&gt;</code></pre>
   </details>
   <br/>

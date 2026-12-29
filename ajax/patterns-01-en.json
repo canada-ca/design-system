@@ -166,7 +166,7 @@
   }, {
     "NAME": "<a href=\"{{ site.urlblogca }}/2018/03/29/visit-canada-optimization.html\">Travel documents</a>",
     "SOURCE": "Research summary",
-    "DESCRIPTION": "Content about rules can be complex. Focus on guiding people to the answers they need for their situation. Simplify navigation to reduce cognitve load, use a wizard to guide people through the task, and reduce links that take people away from their ideal path.",
+    "DESCRIPTION": "Content about rules can be complex. Focus on guiding people to the answers they need for their situation. Simplify navigation to reduce cognitive load, use a wizard to guide people through the task, and reduce links that take people away from their ideal path.",
     "WHENTOUSE": "",
     "CATEGORY": "",
     "TYPE": "",
@@ -418,8 +418,8 @@
   }, {
     "NAME": "<a href=\"{{ site.urlblogca }}/2017/12/11/top-100-for-gc.html\">How we identify top tasks for Canada.ca</a>",
     "SOURCE": "Blog post",
-    "DESCRIPTION": "How we identiy top tasks to help prioritize work",
-    "WHENTOUSE": "How we identiy top tasks to help prioritize work",
+    "DESCRIPTION": "How we identify top tasks to help prioritize work",
+    "WHENTOUSE": "How we identify top tasks to help prioritize work",
     "CATEGORY": "",
     "TYPE": "",
     "MANDATORY": "",
