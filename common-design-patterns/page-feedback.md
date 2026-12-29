@@ -205,7 +205,7 @@ title: "GC Feedback"
         <ul>
           <li><a href="https://wet-boew.github.io/GCWeb/sites/feedback/feedback-docs-en.html#variations">Feedback area - Documentation</a></li>
         </ul>
-      
+
         <h4><span class="label label-primary">Recommended</span> Add a "theme" hidden value in the feedback code</h4>
         <p>This is useful when you want to download feedback for an entire theme of pages at the same time.</p>
         <p>In most cases, you should include the Canada.ca theme for your content (full list below).</p>

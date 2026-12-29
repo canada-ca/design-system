@@ -8,7 +8,7 @@ title: 'Home page mandatory template'
 
 
 <div>
- 
+
  <section>
   <p>
    <span class="label label-danger">

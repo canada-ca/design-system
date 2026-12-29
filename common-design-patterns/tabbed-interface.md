@@ -8,7 +8,7 @@ title: Tabbed interface design pattern
 
 
 <div>
- 
+
  <section>
   <p>
    The tabbed interface pattern separates related content into different panes that are viewable one at a time when the respective tab is clicked.

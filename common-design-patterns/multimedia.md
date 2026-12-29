@@ -8,7 +8,7 @@ title: Multimedia design pattern
 
 
 <div>
- 
+
  <section>
   <p>
    Multimedia is time-based media of a visual or auditory nature that complements or enhances text, including video clips and audio recordings.

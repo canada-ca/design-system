@@ -11,7 +11,7 @@ title: More information for design pattern
 </section>
 
 <div>
- 
+
  <section>
   <section>
    <h2>

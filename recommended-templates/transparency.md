@@ -8,7 +8,7 @@ title: Transparency and corporate reporting recommended template
 
 
 <section>
- 
+
  <section>
   <p>
    A corporate reporting page provides proactive disclosure of information offered by that institution.

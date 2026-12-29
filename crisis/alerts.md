@@ -38,7 +38,7 @@ title: Canada.ca alerts for urgent and evolving situations
 <li>A change to the content of the page on which the alert appears</li>
 <li>A change that has been made elsewhere, such as new information being published</li>
 </ul>
-<p>In cases where you can’t update web content at the same time as when a news product is published, add a temporary alert that links to the news release. This lets you intercept people on a content page where they naturally look for the most recent information. From there, you can direct them to “breaking news” content.</p> 
+<p>In cases where you can’t update web content at the same time as when a news product is published, add a temporary alert that links to the news release. This lets you intercept people on a content page where they naturally look for the most recent information. From there, you can direct them to “breaking news” content.</p>
 
 <p>This is a stop-gap measure that can buy you some time to complete detailed updates on the content page. You should still plan to incorporate the new information into the content page as soon as possible and then remove the alert.</p>
 
@@ -69,7 +69,7 @@ title: Canada.ca alerts for urgent and evolving situations
 </ul>
 <h3>Which alert to use</h3>
 
-<p>Follow the implementation guidance for contextual alerts to choose the appropriate type of alert for your content:</p> 
+<p>Follow the implementation guidance for contextual alerts to choose the appropriate type of alert for your content:</p>
 <ul>
 <li><a href="https://design.canada.ca/common-design-patterns/contextual-alerts.html#how">Contextual alerts - Canada.ca</a></li>
 </ul>

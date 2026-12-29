@@ -8,7 +8,7 @@ title: 'Index pages template'
 
 
 <div>
- 
+
  <section>
   <p>
    Index pages are navigation pages that provide a consolidated list of hyperlinked titles that link to other pages or documents.
