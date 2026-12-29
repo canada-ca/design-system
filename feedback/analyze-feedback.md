@@ -63,6 +63,7 @@ Common research questions:
 * What types of issues were the most common (findability, comprehension, technical)?
 
 ## AI-assisted feedback analysis
+
 Approved AI tools such as Microsoft Copilot can help identify patterns, group comments into themes, summarize findings, and support qualitative analysis of GC Feedback and Task Success Survey comments.
 
 AI-assisted analysis can reduce the time required to review large volumes of feedback. However, AI tools do not replace human judgment. Analysts remain responsible for validating outputs, reviewing theme groupings, verifying counts, and ensuring findings are appropriate before sharing.

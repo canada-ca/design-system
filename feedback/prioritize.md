@@ -20,6 +20,7 @@ title: Deciding what to improve
 You won’t be able to improve everything. Some tasks are much more important to your users – and to your mandate – than others.
 
 ## On this page
+
 * [Identify problematic tasks](#identify-problematic-tasks)
 * [Research problems affecting these tasks](#research-problems-affecting-these-tasks)
 * [Prioritize problems to solve](#prioritize-problems-to-solve)

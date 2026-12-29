@@ -47,6 +47,7 @@ It is important to commit to reading, considering, and taking action based on wh
 In certain cases, people will leave feedback with their opinions of a certain program or policy. Addressing a policy issue is beyond the scope of web teams, so it's important to share these comments with program and policy colleagues.
 
 ### Recognizing and handling threats
+
 Before you implement GC Feedback on your pages, make sure your organization has a process in place to deal with threatening feedback. A similar process may already be documented for threats received through email, social media and/or call centres.
 
 Though the likelihood of receiving threatening feedback is low, there is still a risk given the open textbox. So it’s important to be prepared.

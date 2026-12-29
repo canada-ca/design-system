@@ -14,6 +14,7 @@ The layered theme page works as a series of pages performing the role of the pri
 <div class="pattern-demo mrgn-tp-lg mrgn-bttm-xl"><img src="../images/layered-theme-page-crop.png" class="img-responsive" alt=""></div>
 
 ## On this page
+
 - [When to use](#when-to-use)
 - [What to avoid](#what-to-avoid)
 - [Content and design](#content-and-design)

@@ -16,6 +16,7 @@ The breadcrumb trail is a horizontal series of links that gives people a sense o
 </div>
 
 ## On this page
+
 - [When to use](#when-to-use)
 - [What to avoid](#what-to-avoid)
 - [Content and design](#content-and-design)
@@ -98,36 +99,43 @@ Code breadcrumbs as an ordered list.
 Here are some examples of breadcrumbs for different locations on Canada.ca:
 
 ##### Theme pages, institutional and organizational pages
+
 <div class="container">
   <p class="breadcrumb">Canada.ca</p>
 </div>
 
 ##### First-level topic pages
+
 <div class="container">
   <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Parent theme]</p>
 </div>
 
 ##### Second-level topic pages
+
 <div class="container">
   <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Parent theme] <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Parent topic]</p>
 </div>
 
 ##### Corporate, program or policy content pages
+
 <div class="container">
   <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Institutional landing page]</p>
 </div>
 
 ##### Partnering and collaborative arrangement profile pages
+
 <div class="container">
   <p class="breadcrumb">Canada.ca</p>
 </div>
 
 ##### Basic search pages
+
 <div class="container">
   <p class="breadcrumb">Canada.ca</p>
 </div>
 
 ##### Advanced search pages
+
 <div class="container">
   <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Basic search]</p>
 </div>
@@ -137,11 +145,13 @@ Here are some examples of breadcrumbs for different locations on Canada.ca:
 Breadcrumbs can lead back to the topic tree, a campaign landing page, the institutional landing page, or just to the Canada.ca home page.
 
 ##### News
+
 <div class="container">
   <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Institutional landing page]</p>
 </div>
 
 ##### Application
+
 <div class="container">
   <p class="breadcrumb">Home</p>
 </div>
@@ -154,6 +164,7 @@ For an error page, such as a 404 error (page not found) page, do not include a b
 - error pages should have another path back to the home page, such as a link
 
 ### Visual examples
+
 <div class="pattern-demo mrgn-tp-lg">
   <figure>
     <figcaption><b>Global header with breadcrumb trail - large screen</b></figcaption>

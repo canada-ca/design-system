@@ -18,6 +18,7 @@ title: Sharing insights from feedback
 </div>
 
 ## On this page
+
 * [Building a narrative with data](#building-a-narrative-with-data)
 * [Outline for a text only summary](#outline-for-a-text-only-summary)
 * [Templates for slides and charts](#templates-for-slides-and-charts)

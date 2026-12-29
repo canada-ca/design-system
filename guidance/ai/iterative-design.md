@@ -9,6 +9,7 @@ title: Iterative design for AI help applications
 Learning and feedback are crucial for successful agile service development. With the rapid pace of generative AI development, you must experiment and learn quickly. Testing should be an ongoing activity that spans the entire service design lifecycle. It should include not only functionality checks but also a wide range of factors including user experience, features of the tool, accessibility, official language adherence, inclusivity, unintended biases, etc.
 
 ## On this page
+
 - [Monitor and iterate](#monitor-and-iterate)
 - [Measure outcomes using feedback mechanisms and a post-use survey](#measure-outcomes-using-feedback-mechanisms-and-a-post-use-survey)
 - [Task Success Survey](#task-success-survey)
