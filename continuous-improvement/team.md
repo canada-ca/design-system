@@ -556,8 +556,3 @@ title: Organizing and preparing your team
   </li>
  </ul>
 </nav>
-
-
-
-
-

@@ -174,7 +174,3 @@ title: Interactive questions design pattern
   </div>
  </section>
 </div>
-
-
-
-

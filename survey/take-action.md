@@ -153,9 +153,3 @@ title: Making evidence-based decisions
   </li>
  </ul>
 </nav>
-
-
-
-
-
-

@@ -96,7 +96,3 @@ title: Charts and graphs design pattern
   </section>
  </section>
 </div>
-
-
-
-

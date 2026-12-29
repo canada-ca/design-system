@@ -142,5 +142,3 @@ title: Design system community
   Community backlog
  </a>
 </section>
-
-

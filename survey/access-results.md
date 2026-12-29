@@ -39,7 +39,6 @@ The Feedback Viewer is password protected.
 Password instructions can be found on [GCXchange (internal only)](https://gcxgce.sharepoint.com/teams/10001402/SitePages/Government-of-Canada-Task-Success-Survey.aspx).
 {: .alert .alert-info}
 
-
 ## Survey reports
 
 Download annual and quarterly results from the GC Task Success Survey

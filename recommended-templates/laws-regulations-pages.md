@@ -1081,5 +1081,3 @@ title: 'Laws and regulations pages template'
   </figure>
  </section>
 </div>
-
-

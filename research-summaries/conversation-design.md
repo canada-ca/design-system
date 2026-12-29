@@ -105,7 +105,6 @@ To test whether a conversational agent could help improve task success, we built
 		</details></figcaption>
 </figure>
 
-
 <figure class="gc-complex-img" role="group">
 	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-2.png" />
 	<figcaption><details>
@@ -200,7 +199,6 @@ This led to some issues. For example, when the user asked “Can I get a number 
     <p>“The training phrases were chosen assuming users would listen to the welcome message and understand that they didn't need to say "give me the number for...".</p>
   </details>
 </figure>
-
 
 Training phrases and fallback options have to anticipate how users may not fully grasp what the agent can actually do.
 

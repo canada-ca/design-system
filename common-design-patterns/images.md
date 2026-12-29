@@ -103,4 +103,3 @@ Do not use icons:
 </dt>
 <dd>Updated the images guidance to include information about the appropriate use of icons.</dd>
 </dl>
-

@@ -104,7 +104,6 @@ Research showing that people navigating on the site use breadcrumb links nearly 
 The layered theme page is a mandatory template under the Canada.ca Specifications.
 - [Mandatory elements of the design system](https://design.canada.ca/specifications/mandatory-elements.html)
 
-
 ## Latest changes {#latest-changes}
 
 <dl class="dl-horizontal">

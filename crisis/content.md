@@ -372,5 +372,3 @@ title: Crisis communications content design checklist
   </ul>
  </section>
 </div>
-
-

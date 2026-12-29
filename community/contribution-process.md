@@ -216,6 +216,3 @@ title: Contribution process
 <p>
  But it doesn't mean that it's now perfect. If this improvement hasn’t solved all the issues, or if new issues arise, the component, pattern or template can be added back to the backlog and be the subject of another design round.
 </p>
-
-
-

@@ -84,7 +84,3 @@ title: More information for design pattern
   </section>
  </section>
 </div>
-
-
-
-

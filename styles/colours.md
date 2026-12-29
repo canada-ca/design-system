@@ -83,5 +83,3 @@ title: Colours style
   </p>
  </section>
 </div>
-
-

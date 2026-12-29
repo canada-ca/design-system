@@ -973,5 +973,3 @@ type="application/ld+json"&gt;
    </figure>
  </section>
 </div>
-
-

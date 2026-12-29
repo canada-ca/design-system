@@ -115,7 +115,6 @@ Share small and big wins with your results.
 * Analytics visits, specific page actions, click overlays
 * Supporting data from other channels or data sources
 
-
 <nav role="navigation" class="mrgn-bttm-lg">
     <ul class="pager">
       <li class="next"><a href="prioritize.html" rel="next">Next: Deciding what to improve</a></li>

@@ -106,7 +106,3 @@ title: Ordered multi-page navigation design pattern
   </section>
  </section>
 </div>
-
-
-
-

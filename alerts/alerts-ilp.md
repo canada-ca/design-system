@@ -428,7 +428,6 @@ title: '[Institution name]'
  </div>
 </div>
 
-
 <div class="container">
  <div class="row">
   <section class="col-md-4 wb-feeds limit-3 gc-nws">

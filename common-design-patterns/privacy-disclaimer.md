@@ -146,7 +146,6 @@ title: Privacy disclaimer
  While working on the ArriveCAN content, we noticed that a long privacy statement at the top of the page created a barrier for some screen reader users.
 </p>
 
-
 <h2 id="latest">
  Latest changes
 </h2>
@@ -163,10 +162,3 @@ title: Privacy disclaimer
   </dd>
  </dl>
 </section>
-
-
-
-
-
-
-

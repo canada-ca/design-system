@@ -86,8 +86,3 @@ title: Promotional feature banner design pattern
   </div>
  </section>
 </section>
-
-
-
-
-

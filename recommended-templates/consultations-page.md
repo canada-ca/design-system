@@ -546,5 +546,3 @@ title: 'Consultation profile pages  template'
   </figure>
  </section>
 </div>
-
-

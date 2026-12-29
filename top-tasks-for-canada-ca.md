@@ -13,7 +13,6 @@ title: "Top tasks for Canada.ca"
 <p>People come to our digital channels to get specific things done. This inventory identifies the 50 most in-demand tasks and helps focus improvements on the information and services people use most, making it easier for them to find what they need and complete their tasks successfully.
 </p>
 
-
 <h2>Inventory of top 50 tasks</h2>
 <table class="wb-tables table table-striped" data-wb-tables="{ &quot;paging&quot;: false }">
   <caption><strong>Time period:</strong> April 1, 2025 - March 31, 2026</caption>

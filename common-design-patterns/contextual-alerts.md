@@ -402,8 +402,3 @@ title: Contextual alerts
   </dl>
  </section>
 </section>
-
-
-
-
-

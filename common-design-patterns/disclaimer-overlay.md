@@ -89,7 +89,3 @@ title: Disclaimer overlay design pattern
   </section>
  </section>
 </div>
-
-
-
-

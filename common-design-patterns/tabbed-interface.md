@@ -88,7 +88,3 @@ title: Tabbed interface design pattern
   </section>
  </section>
 </div>
-
-
-
-

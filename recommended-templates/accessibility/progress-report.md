@@ -28,4 +28,3 @@ breadcrumbs: [{
 <h2 id="accessibility-progress-reports-developed-by-other-institutions">Accessibility progress reports developed by other institutions</h2>
 
 <p><a href="https://search.open.canada.ca/opendata/?collection=accessibiliy_plans&amp;page=1&amp;sort=metadata_modified+desc">List of accessibility progress reports developed by other institutions</a></p>
-

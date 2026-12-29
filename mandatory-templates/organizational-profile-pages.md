@@ -1205,8 +1205,3 @@ title: 'Organizational profile pages mandatory template'
   </section>
  </section>
 </div>
-
-
-
-
-

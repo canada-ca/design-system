@@ -50,7 +50,6 @@ When identifying issues, don’t rely on volume of feedback alone to prioritize 
 
 You can seek confirmation of feedback insights using other data sources such as: web analytics, call volumes, social media trends, and GC Task Success Survey results.
 
-
 ## Research questions shape analysis
 
 Start by thinking in terms of research questions and who you will be sharing your findings with. Doing this in advance can help clarify how to group feedback when doing manual analysis.
@@ -197,8 +196,6 @@ A small dataset may only need a few tags to make sense of the feedback. A large 
   <p>The purpose of tagging is to help you identify user priorities and group feedback into smaller datasets to analyze. A “good enough” approach to defining and assigning tags will do.</p>
   <p>If you have more feedback than you can manage to review, classify and analyze, adjust your strategy: choose a specific task or time frame to focus on.</p>
 </details>
-
-
 
 ## Include other supporting data sources
 

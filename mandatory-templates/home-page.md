@@ -577,8 +577,3 @@ title: 'Home page mandatory template'
   </ul>
  </section>
 </div>
-
-
-
-
-

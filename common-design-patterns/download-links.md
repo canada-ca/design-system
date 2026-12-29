@@ -83,8 +83,3 @@ title: Download links design pattern
   </section>
  </section>
 </div>
-
-
-
-
-

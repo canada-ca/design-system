@@ -153,5 +153,3 @@ title: No longer supported - Carousels
         <dd>clarified when to use carousels and when not to use them</dd>
     </dl>
  </section>
-
-

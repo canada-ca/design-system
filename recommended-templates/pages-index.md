@@ -1295,5 +1295,3 @@ title: 'Index pages template'
   </section>
  </section>
 </div>
-
-

@@ -10,7 +10,6 @@ title: Designing content for Canada.ca
  When you design content for Canada.ca, you design for people. The goal is to help people get what they need from the government.
 </p>
 
-
 <section>
  <h2>
   On this page
@@ -350,9 +349,3 @@ title: Designing content for Canada.ca
   </li>
  </ul>
 </section>
-
-
-
-
-
-

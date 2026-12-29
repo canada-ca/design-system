@@ -34,7 +34,6 @@ white-space: normal;
 		font-size:16px !important;
 	}
 
-
 .button:visited {
 
 color: white !important;
@@ -128,11 +127,5 @@ padding-left: 0 !important;
  </form>
 </div>
 
-
-
-
 <div id="def-preFooter">
 </div>
-
-
-

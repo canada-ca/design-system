@@ -1296,5 +1296,3 @@ title: 'News pages mandatory template'
   </section>
  </section>
 </div>
-
-

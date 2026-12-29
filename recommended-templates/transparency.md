@@ -237,4 +237,3 @@ title: Transparency and corporate reporting recommended template
    corrected capitalization of certain items in the template (short form of pulications).
   </p>
  </section>
-

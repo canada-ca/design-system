@@ -488,9 +488,5 @@ title: Alerts - stable Insitutional profile template
  </div>
 </section>
 
-
 <div id="def-preFooter">
 </div>
-
-
-

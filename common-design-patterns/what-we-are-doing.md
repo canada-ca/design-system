@@ -10,7 +10,6 @@ title: What we are doing design pattern
   <p>We are decommissioning the <b>what we are doing</b> pattern. We do not recommend adding this pattern to your pages.</p>
 </section>
 
-
 <div>
 
  <section>
@@ -202,7 +201,3 @@ title: What we are doing design pattern
   </section>
  </section>
 </div>
-
-
-
-

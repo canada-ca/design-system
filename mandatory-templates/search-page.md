@@ -615,7 +615,3 @@ title: 'Search page mandatory template'
   </figure>
  </section>
 </div>
-
-
-
-

@@ -22,7 +22,6 @@ title: How GC Feedback works
 * [Feedback tool design](#feedback-tool-design)
 * [Protecting personal information](#protecting-personal-information)
 
-
 ## Why collect user feedback
 
 The primary purpose of collecting feedback is to use it as a **research tool** to improve content.

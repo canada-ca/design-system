@@ -185,8 +185,3 @@ title: Multimedia design pattern
   </section>
  </section>
 </div>
-
-
-
-
-
