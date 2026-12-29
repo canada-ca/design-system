@@ -39,7 +39,6 @@
         "h6",
         "header",
         "hr",
-        "i", //should be replaced with em
         "iframe",
         "img",
         "input",
