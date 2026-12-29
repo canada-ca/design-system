@@ -13,11 +13,11 @@ title: "Find the right template and design patterns for your web content"
       <form method="get">
         <!-- Wizard Q1 -->
         <div id="question-1" class="wb-fieldflow" data-wb-fieldflow="{
-							&quot;renderas&quot;:&quot;radio&quot;,
-							&quot;noForm&quot;: true,
-							&quot;base&quot;: { &quot;live&quot;: true },
-											&quot;default&quot;: { &quot;action&quot;: &quot;addClass&quot;, &quot;source&quot;:&quot;#result1,#result2,#result3,#result4,#result5,#result6,#result7,#result8,#result9,#result10,#result11,#result12,#result13,#result14,#result15,#result16,#result17,#result18,#result19,#result20,#result21,#result22,#result23,#result24,#result25,#result26,#result27,#result28,#result29,#result30,#result31,#result32,#result33,#result34,#result35&quot;, &quot;class&quot;: &quot;hidden&quot; }
-					}">
+              &quot;renderas&quot;:&quot;radio&quot;,
+              &quot;noForm&quot;: true,
+              &quot;base&quot;: { &quot;live&quot;: true },
+              &quot;default&quot;: { &quot;action&quot;: &quot;addClass&quot;, &quot;source&quot;:&quot;#result1,#result2,#result3,#result4,#result5,#result6,#result7,#result8,#result9,#result10,#result11,#result12,#result13,#result14,#result15,#result16,#result17,#result18,#result19,#result20,#result21,#result22,#result23,#result24,#result25,#result26,#result27,#result28,#result29,#result30,#result31,#result32,#result33,#result34,#result35&quot;, &quot;class&quot;: &quot;hidden&quot; }
+            }">
           <p>What type of content?</p>
           <ul>
             <li data-wb-fieldflow="{&quot;action&quot;: &quot;append&quot;, &quot;source&quot;: &quot;#question-2&quot;}">Information about programs and services</li>

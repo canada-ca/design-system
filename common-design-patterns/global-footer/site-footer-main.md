@@ -92,7 +92,7 @@ title: "Global footer: Main band"
   <figure class="mrgn-bttm-lg">
     <figcaption><b>Main band – large screen</b></figcaption>
     <img src="../../images/footer-main.jpg" class="img-responsive"
-				alt="Diagram of main band for large screens. Text version below:">
+        alt="Diagram of main band for large screens. Text version below:">
     <details>
       <summary class="wb-toggle" data-toggle="{&quot;print&quot;:&quot;on&quot;}">Text version</summary>
       <p>On large screens the main band is arranged in 3 columns and contains links to “All contacts,” “Departments and agencies,” and “About government.” There is a small decorative line as a break before continuing with links to all themes and audiences.</p>
@@ -103,7 +103,7 @@ title: "Global footer: Main band"
   <figure class="mrgn-bttm-lg">
     <figcaption><b>Main band – small screen</b></figcaption>
     <img src="../../images/footer-main-mobile.jpg" class="img-responsive"
-				alt="Diagram of main band for small screens. Text version below:">
+        alt="Diagram of main band for small screens. Text version below:">
     <details>
       <summary class="wb-toggle" data-toggle="{&quot;print&quot;:&quot;on&quot;}">Text version</summary>
       <p>On small screens the main band is arranged in a single column and contains links to “All contacts,” “Departments and agencies,” and “About government.” There is a small decorative line as a break before continuing with links to all themes and audiences.</p>

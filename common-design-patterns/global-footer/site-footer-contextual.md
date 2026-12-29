@@ -15,7 +15,7 @@ title: "Global footer: Contextual band"
   <p><strong>2022 design update</strong>: We’ve recently updated this pattern as part of a new navigation strategy coming
     out of the Wayfinding research project. To find out more about this project, visit the <a href="#research">Research and rationale</a> section on this page.</p>
   <div class="pattern-demo mrgn-tp-lg"> <img src="../../images/footer-contextual.jpg" class="img-responsive"
-				alt="Diagram of contextual band for large screens. Text version below:"> </div>
+        alt="Diagram of contextual band for large screens. Text version below:"> </div>
   <h2>On this page</h2>
   <ul>
     <li><a href="#use">When to use</a></li>

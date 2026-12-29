@@ -27,12 +27,12 @@ white-space: normal;
 }
 
 #mc_embed_signup form {
-	padding: 0!important;
+padding: 0!important;
 }
 
 .indicates-required {
-		font-size:16px !important;
-	}
+font-size:16px !important;
+}
 
 .button:visited {
 
@@ -41,7 +41,7 @@ background-color: #318000 !important;
 
 }
 
- .button:hover {
+.button:hover {
 
 color: white !important;
 background-color: #122a01 !important;
@@ -53,8 +53,8 @@ background-color: #122a01 !important;
 padding-left: 0 !important;
 
 }
-	/* Add your own Mailchimp form style overrides in your site stylesheet or in this style block.
-	   We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. */
+/* Add your own Mailchimp form style overrides in your site stylesheet or in this style block.
+   We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. */
 </style>
 <div id="mc_embed_signup">
  <form action="https://canada.us15.list-manage.com/subscribe?u=729a207773f7324e217a1d945&id=398e6d0f29" class="validate" id="mc-embedded-subscribe-form" method="post" name="mc-embedded-subscribe-form" novalidate="" target="_blank">

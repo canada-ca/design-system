@@ -1,7 +1,6 @@
 {
   "config": {
     "default": true,
-    "MD010": false,
     "MD013": false,
     "MD024": false,
     "MD026": false,

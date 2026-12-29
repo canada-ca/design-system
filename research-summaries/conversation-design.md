@@ -62,11 +62,11 @@ Conversational agents work like this:
 - the cycle starts again, if the conversation is not over
 
 <figure class="gc-complex-img" role="group">
-	<img alt="A long description can be found after the image." src="/research-summaries/images/chat-cycle-en.jpg" />
-	<figcaption><details>
-			<summary>Chat cycle diagram</summary>
-			<p>A visual example of how a conversation agent works. The user says something. Natural language processing tries to match it to an intent, in context. Then, the agent replies something. If the conversation is not over, the cycle repeats.</p>
-		</details></figcaption>
+  <img alt="A long description can be found after the image." src="/research-summaries/images/chat-cycle-en.jpg" />
+  <figcaption><details>
+    <summary>Chat cycle diagram</summary>
+    <p>A visual example of how a conversation agent works. The user says something. Natural language processing tries to match it to an intent, in context. Then, the agent replies something. If the conversation is not over, the cycle repeats.</p>
+  </details></figcaption>
 </figure>
 
 The “magic” in conversational agents is Natural Language Processing - a form of Artificial Intelligence. The agent uses Natural Language Processing to parse both the syntax and semantics of the conversation based on deep learning from a huge dataset of conversational language. So if a user says “I’d like”, the agent can understand that to match an intent that says “I would like ..” and an intent that says “I want”.
@@ -98,27 +98,27 @@ To test whether a conversational agent could help improve task success, we built
 - **a voice assistant** where users interacted with their voice through a Google Home or Google Assistant on a phone
 
 <figure class="gc-complex-img" role="group">
-	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-1.png" />
-	<figcaption><details>
-			<summary>Wizard</summary>
-			<p>The &quot;Find the right CRA contact or telephone number&quot; wizard displays questions about your call to help guide you to the answer you need.</p>
-		</details></figcaption>
+  <img alt="A long description can be found after the image." src="/research-summaries/images/conversation-1.png" />
+  <figcaption><details>
+    <summary>Wizard</summary>
+    <p>The &quot;Find the right CRA contact or telephone number&quot; wizard displays questions about your call to help guide you to the answer you need.</p>
+  </details></figcaption>
 </figure>
 
 <figure class="gc-complex-img" role="group">
-	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-2.png" />
-	<figcaption><details>
-			<summary>Chatbot</summary>
-			<p>The CRA chatbot that appears at the bottom of your screen. It displays the text &quot;Hi, let's try to find the right CRA phone number for you. What do you want want to call about?&quot; People then type in their answer to get a response.</p>
-		</details></figcaption>
+  <img alt="A long description can be found after the image." src="/research-summaries/images/conversation-2.png" />
+  <figcaption><details>
+    <summary>Chatbot</summary>
+    <p>The CRA chatbot that appears at the bottom of your screen. It displays the text &quot;Hi, let's try to find the right CRA phone number for you. What do you want want to call about?&quot; People then type in their answer to get a response.</p>
+  </details></figcaption>
 </figure>
 
 <figure class="gc-complex-img" role="group">
-	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-3.png" />
-	<figcaption><details>
-			<summary>Google assistant voice agent</summary>
-			<p>The CRA phone number finder Google voice assistant. It displays the text &quot;Welcome to the CRA phone number finder. What do you want to call about?&quot; The response is &quot;a proof of income statement&quot;.</p>
-		</details></figcaption>
+ <img alt="A long description can be found after the image." src="/research-summaries/images/conversation-3.png" />
+ <figcaption><details>
+    <summary>Google assistant voice agent</summary>
+    <p>The CRA phone number finder Google voice assistant. It displays the text &quot;Welcome to the CRA phone number finder. What do you want to call about?&quot; The response is &quot;a proof of income statement&quot;.</p>
+  </details></figcaption>
 </figure>
 
 ### How we tested the design
@@ -130,11 +130,11 @@ In **Part 1**, participants could use any section of the prototyped web pages to
 In **Part 2**, we made minor changes to some task scenarios, and asked participants to try to find the right answer using **only the conversational agents**. They tried to complete some tasks using only their voice (with the moderator speaking the part of the voice assistant based on the answers in the chatbot), and others using the chatbot on the prototype.
 
 <figure class="gc-complex-img" role="group">
-	<img alt="A long description can be found after the image." src="/research-summaries/images/conversation-4.png" />
-	<figcaption><details>
-			<summary>Conversational agent</summary>
-			<p>To test the voice interaction, the participant spoke to the facilitator as if speaking to a Google Home device. The  facilitator typed into the chatbot and spoke for the voice agent. The behaviour and wording of the chatbot was the same as it would be on a Google Home.</p>
-		</details></figcaption>
+ <img alt="A long description can be found after the image." src="/research-summaries/images/conversation-4.png" />
+ <figcaption><details>
+   <summary>Conversational agent</summary>
+   <p>To test the voice interaction, the participant spoke to the facilitator as if speaking to a Google Home device. The  facilitator typed into the chatbot and spoke for the voice agent. The behaviour and wording of the chatbot was the same as it would be on a Google Home.</p>
+  </details></figcaption>
 </figure>
 
 ## Results
@@ -385,12 +385,12 @@ Several factors were at play:
     </ul>
     <p>The participant selects “Personal taxes and benefits”</p>
     <p>The 2nd question is:</p>
-	  <p>“What do you want to call about?”</p>
-	  <p>The options are: </p>
-  	<ul>
-	    <li> Issues with signing in to My Account</li>
+    <p>“What do you want to call about?”</p>
+    <p>The options are: </p>
+    <ul>
+     <li> Issues with signing in to My Account</li>
       <li>Change personal information, like your address, your name or your direct deposit/bank information</li>
- 	    <li>Get a copy of your notice of assessment</li>
+      <li>Get a copy of your notice of assessment</li>
       <li>Get an official proof of income (option C printout)</li>
       <li>Information about your refund</li>
       <li>Information about benefits</li>
@@ -400,20 +400,20 @@ Several factors were at play:
       <li>Use the automated line to get other answers</li>
       <li>Other information</li>
     </ul>
-	  <p>The participant scrolls down.</p>
-	  <p>The participant clicks on “Contact the Canada Revenue Agency”, and gets back to the main Contact CRA page.</p>
-	  <p>Screen shows this text: </p>
-  	<p>“Participant doesn't seem to see the options in the list, and leaves the wizard by clicking on the link to the main contact page.” </p>
-  	<p>Screen shows this text: </p>
-	  <p>“Participant 8. Succeeds in finding the number to request a proof of income with voice.”</p>
-	  <p><b>Agent: </b></p>
-	  <p>“I can help you find the right CRA number to call. What kind of problem do you need to call about?”</p>
-	  <p><b>Participant:  </b></p>
-  	<p>“Proof of income”</p>
-  	<p><b>Agent: </b></p>
-  	<p>“To get an official proof of income, sign in to My Account, or call our automated line, available 24/7...”</p>
-  	<p>Screen shows this text:</p>
-  	<p>“Using their voice, the participant simply has to say what they want to call about, and get the answer immediately.”</p>
+    <p>The participant scrolls down.</p>
+    <p>The participant clicks on “Contact the Canada Revenue Agency”, and gets back to the main Contact CRA page.</p>
+    <p>Screen shows this text: </p>
+    <p>“Participant doesn't seem to see the options in the list, and leaves the wizard by clicking on the link to the main contact page.” </p>
+    <p>Screen shows this text: </p>
+    <p>“Participant 8. Succeeds in finding the number to request a proof of income with voice.”</p>
+    <p><b>Agent: </b></p>
+    <p>“I can help you find the right CRA number to call. What kind of problem do you need to call about?”</p>
+    <p><b>Participant:  </b></p>
+    <p>“Proof of income”</p>
+    <p><b>Agent: </b></p>
+    <p>“To get an official proof of income, sign in to My Account, or call our automated line, available 24/7...”</p>
+    <p>Screen shows this text:</p>
+    <p>“Using their voice, the participant simply has to say what they want to call about, and get the answer immediately.”</p>
   </details>
 </figure>
 {:/}
@@ -437,24 +437,24 @@ Tasks that did not perform well with conversational agents had these characteris
   <details>
     <summary>Using the agent to make a payment arrangement</summary>
     <p>Screen shows this text:</p>
-	  <p>“Participant 8. Succeeds to find the number to make a payment arrangement for a corporate income tax debt using the wizard”.</p>
-	  <p>Participant clicks on a big green button labelled “Find a phone number” </p>
-	  <p>The text below the title is “Answer a few questions to find the telephone number or contact you need”. </p>
-  	<p>The first question is “What do you want to call about?” </p>
-  	<p>The options are: </p>
-  	<ul>
-	    <li>Personal taxes and benefits</li>
+    <p>“Participant 8. Succeeds to find the number to make a payment arrangement for a corporate income tax debt using the wizard”.</p>
+    <p>Participant clicks on a big green button labelled “Find a phone number” </p>
+    <p>The text below the title is “Answer a few questions to find the telephone number or contact you need”. </p>
+    <p>The first question is “What do you want to call about?” </p>
+    <p>The options are: </p>
+    <ul>
+      <li>Personal taxes and benefits</li>
       <li>Business and self-employed</li>
       <li>Charity</li>
       <li>Trusts and estates</li>
     </ul>
-	  <p>The participant selects “Business and self-employed”.</p>
-	  <p>The 2nd question is: </p>
-	  <p>“What do you want to call about?”</p>
-	  <p>The options are: </p>
-	  <ul>
-	    <li>Issues with signing in to My Business Account</li>
-	    <li>Change information about your business</li>
+    <p>The participant selects “Business and self-employed”.</p>
+    <p>The 2nd question is: </p>
+    <p>“What do you want to call about?”</p>
+    <p>The options are: </p>
+    <ul>
+      <li>Issues with signing in to My Business Account</li>
+      <li>Change information about your business</li>
       <li>Get a business number </li>
       <li>Make a payment arrangement </li>
       <li>Fix a misallocated payment </li>
@@ -462,43 +462,43 @@ Tasks that did not perform well with conversational agents had these characteris
       <li>Report a scam call </li>
       <li>Other information about your business </li>
     </ul>
-	  <p>The participant selects “Make a payment arrangement”.</p>
+    <p>The participant selects “Make a payment arrangement”.</p>
     <p>The 3rd question is:</p>
-	  <p>“For which type of debt do you want to take an arrangement?”</p>
-	  <p>The options are:</p>
-	  <ul>
-	    <li>Corporate income tax </li>
+    <p>“For which type of debt do you want to take an arrangement?”</p>
+    <p>The options are:</p>
+    <ul>
+      <li>Corporate income tax </li>
       <li>Payroll debt </li>
       <li>GST/HST debt </li>
     </ul>
-	  <p>Participant selects “Corporate income tax”.</p>
-	  <p>Participant gets the answer.</p>
-	  <p>Screen shows this text:</p>
-	  <p>“The options offered at each step helped the participant get to the answer very quickly”.</p>
-  	<p>Screen shows this text:</p>
-	  <p>“Participant 6. Fails to find the number to make a payment arrangement for a payroll tax debt using the chabot”.</p>
-	  <p>The screen shows a chatbot window, with these words: </p>
-	  <p>“To make sure you get the right phone number for CRA, tell me what you need help with.”</p>
-	  <p><b>Participant types: </b></p>
-	  <p>“Payoff payroll deductions”</p>
-	  <p><b>Chabot replies on screen: </b></p>
-  	<p>“Sorry, I didn’t catch that. Can you tell me more about what you want to call about?” </p>
-  	<p><b>Participant says: </b></p>
-  	<p>“Ok… (laughs) hum…”</p>
-	  <p><b>Participant types: </b></p>
-  	<p>“Payroll deductions” </p>
-  	<p><b>Chabot replies on screen: </b></p>
-  	<p>“Ok, you want to call about your business. What is the reason of your call?”.</p>
-	  <p><b>Participant says: </b></p>
-	  <p>“Ok… call about your business… reason of your call.. Hum…” </p>
-	  <p><b>Participant types: </b></p>
-	  <p>“payoff payroll deductions”</p>
-	  <p><b>Chabot replies on screen: </b></p>
-	  <p>“I’m having trouble understanding. What do you want to call the CRA about?”</p>
-	  <p><b>Participant says: </b></p>
-	  <p>“Ok… it’s having trouble understanding what I’m trying to say...! ” </p>
-	  <p>Screen shows this text: </p>
-	  <p>“In the end, the participant wasn't able to frame the question in a way that the chatbot understands”.</p>
+    <p>Participant selects “Corporate income tax”.</p>
+    <p>Participant gets the answer.</p>
+    <p>Screen shows this text:</p>
+    <p>“The options offered at each step helped the participant get to the answer very quickly”.</p>
+    <p>Screen shows this text:</p>
+    <p>“Participant 6. Fails to find the number to make a payment arrangement for a payroll tax debt using the chabot”.</p>
+    <p>The screen shows a chatbot window, with these words: </p>
+    <p>“To make sure you get the right phone number for CRA, tell me what you need help with.”</p>
+    <p><b>Participant types: </b></p>
+    <p>“Payoff payroll deductions”</p>
+    <p><b>Chabot replies on screen: </b></p>
+    <p>“Sorry, I didn’t catch that. Can you tell me more about what you want to call about?” </p>
+    <p><b>Participant says: </b></p>
+    <p>“Ok… (laughs) hum…”</p>
+    <p><b>Participant types: </b></p>
+    <p>“Payroll deductions” </p>
+    <p><b>Chabot replies on screen: </b></p>
+    <p>“Ok, you want to call about your business. What is the reason of your call?”.</p>
+    <p><b>Participant says: </b></p>
+    <p>“Ok… call about your business… reason of your call.. Hum…” </p>
+    <p><b>Participant types: </b></p>
+    <p>“payoff payroll deductions”</p>
+    <p><b>Chabot replies on screen: </b></p>
+    <p>“I’m having trouble understanding. What do you want to call the CRA about?”</p>
+    <p><b>Participant says: </b></p>
+    <p>“Ok… it’s having trouble understanding what I’m trying to say...! ” </p>
+    <p>Screen shows this text: </p>
+    <p>“In the end, the participant wasn't able to frame the question in a way that the chatbot understands”.</p>
   </details>
 </figure>
 {:/}

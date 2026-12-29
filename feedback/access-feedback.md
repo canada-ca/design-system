@@ -56,38 +56,38 @@ The Feedback Viewer only stores up to six months of comments from GC Feedback.
 Comments are deleted in the first week of each quarter.
 
 <table class="provisional gc-table table">
-	<caption>Comment deletion schedule</caption>
-	<thead>
-		<tr>
-			<th>Quarter</th>
-			<th>Date of deletion</th>
-			<th>Comments to be deleted</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td data-label="Quarter">Quarter 1</td>
-			<td data-label="Date of deletion">First week of July</td>
-			<td data-label="Comments to be deleted">Comments from January 1 - March 31</td>
-		</tr>
-		<tr>
-			<td data-label="Quarter">Quarter 2</td>
-			<td data-label="Date of deletion">First week of October</td>
-			<td data-label="Comments to be deleted">Comments from April 1 - June 30</td>
-		</tr>
-	</tbody>
-	<tbody>
-		<tr>
-			<td data-label="Quarter">Quarter 3</td>
-			<td data-label="Date of deletion">First week of January</td>
-			<td data-label="Comments to be deleted">Comments from July 1 - September 30</td>
-		</tr>
-		<tr>
-			<td data-label="Quarter">Quarter 4</td>
-			<td data-label="Date of deletion">First week of April</td>
-			<td data-label="Comments to be deleted">Comments from October 1 - December 31</td>
-		</tr>
-	</tbody>
+  <caption>Comment deletion schedule</caption>
+  <thead>
+    <tr>
+      <th>Quarter</th>
+      <th>Date of deletion</th>
+      <th>Comments to be deleted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td data-label="Quarter">Quarter 1</td>
+      <td data-label="Date of deletion">First week of July</td>
+      <td data-label="Comments to be deleted">Comments from January 1 - March 31</td>
+    </tr>
+    <tr>
+      <td data-label="Quarter">Quarter 2</td>
+      <td data-label="Date of deletion">First week of October</td>
+      <td data-label="Comments to be deleted">Comments from April 1 - June 30</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td data-label="Quarter">Quarter 3</td>
+      <td data-label="Date of deletion">First week of January</td>
+      <td data-label="Comments to be deleted">Comments from July 1 - September 30</td>
+    </tr>
+    <tr>
+      <td data-label="Quarter">Quarter 4</td>
+      <td data-label="Date of deletion">First week of April</td>
+      <td data-label="Comments to be deleted">Comments from October 1 - December 31</td>
+    </tr>
+  </tbody>
 </table>
 
 <nav role="navigation" class="mrgn-bttm-lg">

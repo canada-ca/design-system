@@ -161,21 +161,21 @@ title: Checkboxes and radio buttons
       HTML
      </summary>
      <pre><code>&lt;fieldset class="gc-chckbxrdio"&gt;
-	&lt;legend&gt;Choose your condiments:&lt;/legend&gt;
-	&lt;ul class="list-unstyled lst-spcd-2"&gt;
-		&lt;li class="checkbox"&gt;
-			&lt;input type="checkbox" id="cond1"&gt;
-			&lt;label for="cond1"&gt;Ketchup&lt;/label&gt;
-		&lt;/li&gt;
-		&lt;li class="checkbox"&gt;
-			&lt;input type="checkbox" id="cond2"&gt;
-			&lt;label for="cond2"&gt;Relish&lt;/label&gt;
-		&lt;/li&gt;
-		&lt;li class="checkbox"&gt;
-			&lt;input type="checkbox" id="cond3"&gt;
-			&lt;label for="cond3"&gt;Mustard&lt;/label&gt;
-		&lt;/li&gt;
-	&lt;/ul&gt;
+ &lt;legend&gt;Choose your condiments:&lt;/legend&gt;
+ &lt;ul class="list-unstyled lst-spcd-2"&gt;
+  &lt;li class="checkbox"&gt;
+   &lt;input type="checkbox" id="cond1"&gt;
+   &lt;label for="cond1"&gt;Ketchup&lt;/label&gt;
+  &lt;/li&gt;
+  &lt;li class="checkbox"&gt;
+   &lt;input type="checkbox" id="cond2"&gt;
+   &lt;label for="cond2"&gt;Relish&lt;/label&gt;
+  &lt;/li&gt;
+  &lt;li class="checkbox"&gt;
+   &lt;input type="checkbox" id="cond3"&gt;
+   &lt;label for="cond3"&gt;Mustard&lt;/label&gt;
+  &lt;/li&gt;
+ &lt;/ul&gt;
 &lt;/fieldset&gt;</code></pre>
     </details>
     <details>
@@ -321,21 +321,21 @@ title: Checkboxes and radio buttons
       HTML
      </summary>
      <pre><code>&lt;fieldset class="gc-chckbxrdio"&gt;
-	&lt;legend&gt;Choose your condiments:;&lt;/legend&gt;
-	&lt;ul class="list-unstyled lst-spcd-2"&gt;
-		&lt;li class="checkbox"&gt;
-			&lt;input type="checkbox" id="cond4" disabled&gt;
-			&lt;label for="cond1"&gt;Ketchup&lt;/label&gt;
-		&lt;/li&gt;
-		&lt;li class="checkbox"&gt;
-			&lt;input type="checkbox" id="cond5"&gt;
-			&lt;label for="cond2"&gt;Relish&lt;/label&gt;
-		&lt;/li&gt;
-		&lt;li class="checkbox"&gt;
-			&lt;input type="checkbox" id="cond6" disabled&gt;
-			&lt;label for="cond3"&gt;Mustard&lt;/label&gt;
-		&lt;/li&gt;
-	&lt;/ul&gt;
+ &lt;legend&gt;Choose your condiments:;&lt;/legend&gt;
+ &lt;ul class="list-unstyled lst-spcd-2"&gt;
+  &lt;li class="checkbox"&gt;
+   &lt;input type="checkbox" id="cond4" disabled&gt;
+   &lt;label for="cond1"&gt;Ketchup&lt;/label&gt;
+  &lt;/li&gt;
+  &lt;li class="checkbox"&gt;
+   &lt;input type="checkbox" id="cond5"&gt;
+   &lt;label for="cond2"&gt;Relish&lt;/label&gt;
+  &lt;/li&gt;
+  &lt;li class="checkbox"&gt;
+   &lt;input type="checkbox" id="cond6" disabled&gt;
+   &lt;label for="cond3"&gt;Mustard&lt;/label&gt;
+  &lt;/li&gt;
+ &lt;/ul&gt;
 &lt;/fieldset&gt;</code></pre>
     </details>
     <details>
@@ -512,19 +512,19 @@ title: Checkboxes and radio buttons
       HTML
      </summary>
      <pre class="mrgn-tp-md"><code>&lt;form class="form-inline" method="get" action="#"&gt;
-	&lt;div class="form-group"&gt;
-		&lt;label class="wb-inv" for="exampleInputEmail2"&gt;Email address&lt;/label&gt;
-		&lt;input type="email" class="form-control" id="exampleInputEmail2" placeholder="Enter email" /&gt;
-	&lt;/div&gt;
-	&lt;div class="form-group"&gt;
-		&lt;label class="wb-inv" for="exampleInputPassword2"&gt;Password&lt;/label&gt;
-		&lt;input type="password" class="form-control" id="exampleInputPassword2" placeholder="Password" /&gt;
-	&lt;/div&gt;
-	&lt;div class="checkbox gc-chckbxrdio"&gt;
-		&lt;input id="remember2" type="checkbox" /&gt;
-		&lt;label for="remember2"&gt;Remember me&lt;/label&gt;
-	&lt;/div&gt;
-	&lt;button type="submit" class="btn btn-default"&gt;Sign in&lt;/button&gt;
+ &lt;div class="form-group"&gt;
+  &lt;label class="wb-inv" for="exampleInputEmail2"&gt;Email address&lt;/label&gt;
+  &lt;input type="email" class="form-control" id="exampleInputEmail2" placeholder="Enter email" /&gt;
+ &lt;/div&gt;
+ &lt;div class="form-group"&gt;
+  &lt;label class="wb-inv" for="exampleInputPassword2"&gt;Password&lt;/label&gt;
+  &lt;input type="password" class="form-control" id="exampleInputPassword2" placeholder="Password" /&gt;
+ &lt;/div&gt;
+ &lt;div class="checkbox gc-chckbxrdio"&gt;
+  &lt;input id="remember2" type="checkbox" /&gt;
+  &lt;label for="remember2"&gt;Remember me&lt;/label&gt;
+ &lt;/div&gt;
+ &lt;button type="submit" class="btn btn-default"&gt;Sign in&lt;/button&gt;
 &lt;/form&gt;</code></pre>
     </details>
     <details>
@@ -688,21 +688,21 @@ title: Checkboxes and radio buttons
       HTML
      </summary>
      <pre><code>&lt;fieldset class="gc-chckbxrdio"&gt;
-	&lt;legend&gt;Which is your favorite pet?&lt;/legend&gt;
-	&lt;ul class="list-unstyled lst-spcd-2"&gt;
-		&lt;li class="radio"&gt;
-			&lt;input type="radio" name="animal" id="animal-1"&gt;
-			&lt;label for="animal-1"&gt;Dog&lt;/label&gt;
-		&lt;/li&gt;
-		&lt;li class="radio"&gt;
-			&lt;input type="radio" name="animal" id="animal-2"&gt;
-			&lt;label for="animal-2"&gt;Cat&lt;/label&gt;
-		&lt;/li&gt;
-		&lt;li class="radio"&gt;
-			&lt;input type="radio" name="animal" id="animal-3"&gt;
-			&lt;label for="animal-3"&gt;Rat&lt;/label&gt;
-		&lt;/li&gt;
-	&lt;/ul&gt;
+ &lt;legend&gt;Which is your favorite pet?&lt;/legend&gt;
+ &lt;ul class="list-unstyled lst-spcd-2"&gt;
+  &lt;li class="radio"&gt;
+   &lt;input type="radio" name="animal" id="animal-1"&gt;
+   &lt;label for="animal-1"&gt;Dog&lt;/label&gt;
+  &lt;/li&gt;
+  &lt;li class="radio"&gt;
+   &lt;input type="radio" name="animal" id="animal-2"&gt;
+   &lt;label for="animal-2"&gt;Cat&lt;/label&gt;
+  &lt;/li&gt;
+  &lt;li class="radio"&gt;
+   &lt;input type="radio" name="animal" id="animal-3"&gt;
+   &lt;label for="animal-3"&gt;Rat&lt;/label&gt;
+  &lt;/li&gt;
+ &lt;/ul&gt;
 &lt;/fieldset&gt;</code></pre>
     </details>
     <details>
@@ -753,19 +753,19 @@ title: Checkboxes and radio buttons
       HTML
      </summary>
      <pre><code>&lt;fieldset class="gc-chckbxrdio form-inline"&gt;
-	&lt;legend&gt;Choose an option&lt;/legend&gt;
-	&lt;div class="label-inline"&gt;
-		&lt;input id="inlineRadio1" type="radio" name="optradio"&gt;
-		&lt;label for="inlineRadio1"&gt;Option 1&lt;/label&gt;
-	&lt;/div&gt;
-	&lt;div class="label-inline"&gt;
-		&lt;input id="inlineRadio2" type="radio" name="optradio"&gt;
-		&lt;label for="inlineRadio2"&gt;Option 2&lt;/label&gt;
-	&lt;/div&gt;
-	&lt;div class="label-inline"&gt;
-		&lt;input id="inlineRadio3" type="radio" name="optradio"&gt;
-		&lt;label for="inlineRadio3"&gt;Option 3&lt;/label&gt;
-	&lt;/div&gt;
+ &lt;legend&gt;Choose an option&lt;/legend&gt;
+ &lt;div class="label-inline"&gt;
+  &lt;input id="inlineRadio1" type="radio" name="optradio"&gt;
+  &lt;label for="inlineRadio1"&gt;Option 1&lt;/label&gt;
+ &lt;/div&gt;
+ &lt;div class="label-inline"&gt;
+  &lt;input id="inlineRadio2" type="radio" name="optradio"&gt;
+  &lt;label for="inlineRadio2"&gt;Option 2&lt;/label&gt;
+ &lt;/div&gt;
+ &lt;div class="label-inline"&gt;
+  &lt;input id="inlineRadio3" type="radio" name="optradio"&gt;
+  &lt;label for="inlineRadio3"&gt;Option 3&lt;/label&gt;
+ &lt;/div&gt;
 &lt;/fieldset&gt;</code></pre>
     </details>
     <details>
@@ -773,68 +773,68 @@ title: Checkboxes and radio buttons
       CSS
      </summary>
      <pre><code>.provisional.gc-chckbxrdio label {
-	cursor: pointer;
-	display: block;
-	font-size: 20px;
+ cursor: pointer;
+ display: block;
+ font-size: 20px;
 }
 .provisional.gc-chckbxrdio legend {
-	float: none;
-	font-size: 22px;
-	font-weight: 700;
-	margin-bottom: 15px;
-	margin-top: 0;
+ float: none;
+ font-size: 22px;
+ font-weight: 700;
+ margin-bottom: 15px;
+ margin-top: 0;
 }
 .provisional.gc-chckbxrdio input[type="radio"] {
-	border: 0;
-	clip: rect(0 0 0 0);
-	height: 1px;
-	margin: -1px;
-	overflow: hidden;
-	padding: 0;
-	position: absolute;
-	width: 1px;
+ border: 0;
+ clip: rect(0 0 0 0);
+ height: 1px;
+ margin: -1px;
+ overflow: hidden;
+ padding: 0;
+ position: absolute;
+ width: 1px;
 }
 .provisional.gc-chckbxrdio input[type="radio"][disabled] + label {
-	cursor: not-allowed;
-	opacity: .5;
+ cursor: not-allowed;
+ opacity: .5;
 }
 .provisional.gc-chckbxrdio input[type="radio"] + label {
-	display: inline-block;
-	line-height: 2;
-	margin-left: 36px;
-	width: auto;
+ display: inline-block;
+ line-height: 2;
+ margin-left: 36px;
+ width: auto;
 }
 .provisional.gc-chckbxrdio input[type="radio"] + label::before {
-	border: 4px solid #fff;
-	-webkit-box-shadow: 0 0 0 2px #000;
-	box-shadow: 0 0 0 2px #000;
-	content: "";
-	display: inline-block;
-	height: 36px;
-	left: 0;
-	position: absolute;
-	top: 2px;
-	width: 36px;
+ border: 4px solid #fff;
+ -webkit-box-shadow: 0 0 0 2px #000;
+ box-shadow: 0 0 0 2px #000;
+ content: "";
+ display: inline-block;
+ height: 36px;
+ left: 0;
+ position: absolute;
+ top: 2px;
+ width: 36px;
 }
 .provisional.gc-chckbxrdio input[type="radio"] + label:hover::before {
-	background-image: -webkit-gradient(linear, left top, left bottom, from(#e6e5e5), color-stop(50%, white));
-	background-image: linear-gradient(to bottom, #e6e5e5, white 50%);
+ background-image: -webkit-gradient(linear, left top, left bottom, from(#e6e5e5), color-stop(50%, white));
+ background-image: linear-gradient(to bottom, #e6e5e5, white 50%);
 }
 .provisional.gc-chckbxrdio input[type="radio"]:focus + label::before {
-	-webkit-box-shadow: 0 0 0 2px #000, 0 0 8px 4px #3b99fc;
-	box-shadow: 0 0 0 2px #000, 0 0 8px 4px #3b99fc;
+ -webkit-box-shadow: 0 0 0 2px #000, 0 0 8px 4px #3b99fc;
+ box-shadow: 0 0 0 2px #000, 0 0 8px 4px #3b99fc;
 }
 .provisional.gc-chckbxrdio input[type="radio"] + label::before {
-	border-radius: 50%;
+ border-radius: 50%;
 }
 .provisional.gc-chckbxrdio input[type="radio"]:checked + label::before {
-	background: #444;
+ background: #444;
 }
 .provisional.gc-chckbxrdio.form-inline .label-inline {
-	padding-right: 20px;
+ padding-right: 20px;
 }
 .provisional.gc-chckbxrdio.form-inline .label-inline label {
-	padding-left: 10px;
+ padding-left: 10px;
 }</code></pre>
     </details>
    </details>

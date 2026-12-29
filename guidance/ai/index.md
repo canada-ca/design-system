@@ -39,13 +39,13 @@ Thousands visit Canada.ca daily, but feedback indicates that some struggle to fi
 In most cases, teams should be able to meet their users’ needs by using AI Answers. This service helps people get answers from information already published on Canada.ca and other Government of Canada websites and is expected to launch in FY 2026-27. However, in some cases, specific topics may still require a separate AI help application. As you build public-facing AI help applications, use this guidance. It will evolve as we test and refine applications with various departments. Be sure to also follow the central guidance, including the Digital Standards Playbook and the Guide on the Use of Generative AI.
 
 <section class="gc-srvinfo">
-	<h2 class="wb-inv">Services and information</h2>
-	<div class="row wb-eqht-grd">
-		{%- for info in page.information -%}
-		<div class="col-lg-4 col-md-6">
-			<h3><a href="{{ site.url }}{{ info.link }}">{{ info.title }}</a></h3>
+  <h2 class="wb-inv">Services and information</h2>
+  <div class="row wb-eqht-grd">
+    {%- for info in page.information -%}
+    <div class="col-lg-4 col-md-6">
+      <h3><a href="{{ site.url }}{{ info.link }}">{{ info.title }}</a></h3>
       <p>{{ info.description }}</p>
-		</div>
-		{%- endfor -%}
-	</div>
+    </div>
+    {%- endfor -%}
+  </div>
 </section>

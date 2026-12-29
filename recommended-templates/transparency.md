@@ -112,7 +112,7 @@ title: Transparency and corporate reporting recommended template
    <span id="code">
    </span>
    <pre class="prettyprint">
-							<code>
+      <code>
 &lt;h1 property="name" id="wb-cont"&gt;Transparency: [Institution]&lt;/h1&gt;
 &lt;p class="pagetag"&gt;Proactive disclosure of information, made public so that Canadians and Parliament are better able to hold the Government and public sector officials to account.&lt;/p&gt;
 &lt;section&gt;
@@ -208,8 +208,8 @@ title: Transparency and corporate reporting recommended template
     &lt;/div&gt;
   &lt;/div&gt;
 &lt;/section&gt;
-							</code>
-						</pre>
+      </code>
+    </pre>
   </details>
  </section>
  <section>

@@ -53,18 +53,18 @@ title: Canada.ca alerts for urgent and evolving situations
 <li>be easy to understand</li>
 <li>be short (long alerts push content down for mobile users)</li>
 <li>describe the impact on the user</li>
-<li>include the dates (if known) when the changes will take place</li>  
-<li>use the appropriate verb tense to reflect when the change is taking place</li>  
+<li>include the dates (if known) when the changes will take place</li>
+<li>use the appropriate verb tense to reflect when the change is taking place</li>
 <li>use links sparingly - if a link is needed, only include one</li>
 </ul>
 <h3>Limit use of alerts</h3>
 
 <p>Be aware that alert fatigue reduces the effectiveness of the alert over time. The more people see alerts and warning messages the less receptive they are to them. To avoid this, follow these guidelines:</p>
 <ul>
-<li>Only use alerts on a temporary basis (for the time it takes to integrate the information or resolve the situation)</li>  
+<li>Only use alerts on a temporary basis (for the time it takes to integrate the information or resolve the situation)</li>
 <li>Place alerts in context, not just at the top</li>
-<li>Limit the number of alerts on each page</li>  
-<li>Avoid using alerts just for styling regular content (for emphasis or highlighting)</li>  
+<li>Limit the number of alerts on each page</li>
+<li>Avoid using alerts just for styling regular content (for emphasis or highlighting)</li>
 <li>Remove alerts as soon as you’ve updated the program or service content to reflect what was announced</li>
 </ul>
 <h3>Which alert to use</h3>
@@ -81,16 +81,16 @@ title: Canada.ca alerts for urgent and evolving situations
 
 <p>The central page will:</p>
 <ul>
-<li>summarize the change in plain language</li>  
-<li>explain the impact on the users of affected services</li>  
+<li>summarize the change in plain language</li>
+<li>explain the impact on the users of affected services</li>
 <li>be updated as soon as new information arises</li>
 </ul>
 <p>The breadcrumb for this central page should lead to the Government of Canada's main response page for the crisis.</p>
 
 <h3>How this helps</h3>
 <ul>
-<li>Prevents scattered crisis and service disruption pages</li>  
-<li>Encourages a coordinated approach within each department and across the Government of Canada</li>  
+<li>Prevents scattered crisis and service disruption pages</li>
+<li>Encourages a coordinated approach within each department and across the Government of Canada</li>
 <li>Reduces the work required to maintain various alerts and related updates</li>
 </ul>
 </section>
@@ -114,14 +114,14 @@ title: Canada.ca alerts for urgent and evolving situations
 
 <div class="mrgn-tp-lg col-md-8">
 <figure class="gc-complex-img">
-	<img class="img-responsive" alt="A long description can be found after the image." src="../images/alerts-img3.png">
-	<figcaption><details>
-			<summary>What not to do: Critical date was missing and verbs are in present tense, so it made it seem like the rules were in effect already, (released February 15, rules were not changing until February 28)</summary>
-			<p>Example of alert text that is too vague and caused misunderstanding by using the wrong verb tense:</p>
+  <img class="img-responsive" alt="A long description can be found after the image." src="../images/alerts-img3.png">
+  <figcaption><details>
+    <summary>What not to do: Critical date was missing and verbs are in present tense, so it made it seem like the rules were in effect already, (released February 15, rules were not changing until February 28)</summary>
+    <p>Example of alert text that is too vague and caused misunderstanding by using the wrong verb tense:</p>
     <p><b>Adjustments to border measures</b></p>
     <p>The Government of Canada lightens border measures as part of the transition of the pandemic response.</p>
     <p>News release</p>
-		</details></figcaption>
+  </details></figcaption>
 </figure>
 </div>
 </div>
