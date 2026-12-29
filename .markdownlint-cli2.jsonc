@@ -19,7 +19,6 @@
         "cite",
         "code",
         "colgroup",
-        "date", //should be replaced with time
         "dd",
         "details",
         "div",

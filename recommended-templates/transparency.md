@@ -217,11 +217,9 @@ title: Transparency and corporate reporting recommended template
    Latest changes
   </h2>
   <p>
-   <date>
-    <strong>
+   <time>
      2020-02-03:
-    </strong>
-   </date>
+   </time>
    changed the wording in the Access to Information and Privacy
    <abbr title="Access to Information and Privacy">
     ATIP
@@ -229,11 +227,9 @@ title: Transparency and corporate reporting recommended template
    section to spell out the acronym the first it's used
   </p>
   <p>
-   <date>
-    <strong>
+   <time>
      2020-01-24:
-    </strong>
-   </date>
+   </time>
    corrected capitalization of certain items in the template (short form of pulications).
   </p>
  </section>
