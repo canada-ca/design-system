@@ -159,6 +159,7 @@ Breadcrumbs can lead back to the topic tree, a campaign landing page, the instit
 ##### Error pages
 
 For an error page, such as a 404 error (page not found) page, do not include a breadcrumb trail since:
+
 - error pages are not normally navigated to and are not intended to be a part of the site’s navigation model
 - these pages are system pages (could be considered transactional)
 - error pages should have another path back to the home page, such as a link

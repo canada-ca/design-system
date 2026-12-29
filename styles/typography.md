@@ -100,9 +100,11 @@ CSS for the language tag
 ```
 
 Developers will need to make the Noto Sans language set available, for this example it would be:
+
 - [Noto Sans Simplified Chinese](https://fonts.google.com/noto/specimen/Noto+Sans+SC)
 
 Implementation resources:
+
 - [Noto Sans: font families for additional characters](https://fonts.google.com/noto/fonts)
 - [List of ISO 639 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes)
 
