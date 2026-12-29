@@ -16,7 +16,7 @@ If this is your first time contributing on GitHub, don't worry! Let us know if y
 
 ______________________
 
-([English](#how-to-contribe))
+([English](#how-to-contribute))
 
 ## Comment contribuer
 

@@ -11,7 +11,6 @@ title: How to access survey results and reports
     <ul class="toc lst-spcd col-md-12">
       <li class="col-md-4 col-sm-6"><a class="list-group-item active" href="access-results.html">Survey results and reports</a></li>
       <li class="col-md-4 col-sm-6"><a class="list-group-item" href="analyze-feedback.html">How to analyze feedback</a></li>
-  
       <li class="col-md-4 col-sm-6"><a class="list-group-item" href="insights.html">Sharing feedback insights</a></li>
       <li class="col-md-4 col-sm-6"><a class="list-group-item" href="prioritize.html">Deciding what to improve</a></li>
     </ul>
@@ -21,8 +20,7 @@ title: How to access survey results and reports
 ## On this page
 
 * [Download raw survey data](#download-raw-survey-data)
-* [Current quarterly results](#current-quarterly-results)
-* [Annual survey reports](#survey-reports)
+* [Survey reports](#survey-reports)
 
 ## Download raw survey data
 
