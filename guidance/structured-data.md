@@ -69,7 +69,7 @@ title: Adding structured data on Canada.ca pages
    Example of a rich snippet
   </h3>
   <figure>
-   <img alt="A long description can be found after the image." class="img-responsive border" src="../images/rich-snippet.png" title="Exampel of a rich snippet" width="700">
+   <img alt="A long description can be found after the image." class="img-responsive border" src="../images/rich-snippet.png" title="Example of a rich snippet" width="700">
   </figure>
   <details>
    <summary>
