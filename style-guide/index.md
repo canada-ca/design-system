@@ -2065,7 +2065,7 @@ title: "Canada.ca Content Style Guide"
     <li>**Exception:** Acronyms should be capitalized to improve readability. </li>
     </ul>
    <li>Write email addresses in full and as active links, instead of embedding them within your text.</li>
-    <li>When setting up new email addresses or inboxes, use periods or dashes to separate words in the email.</li>
+    <li>When setting up new email addresses or inboxes, use periods or hyphens to separate words in the email.</li>
     </ul>
     <p><strong>Write</strong>:</p>
     <ul>
