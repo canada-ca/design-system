@@ -2062,15 +2062,12 @@ title: "Canada.ca Content Style Guide"
     <ul>
     <li>Write email addresses in all lowercase.</li> 
     <ul>
-    <li>**Exception:** Acronyms should be capitalized to improve readability. </li>
+    <li><strong>Exception:</strong> Acronyms should be capitalized to improve readability. </li>
     </ul>
    <li>Write email addresses in full and as active links, instead of embedding them within your text.</li>
     <li>When setting up new email addresses or inboxes, use periods or hyphens to separate words in the email.</li>
     </ul>
-    <p><strong>Write</strong>:</p>
-    <ul>
-     <li>Please submit your request by email to <a href="mailto:help.ABC@canada.ca">help.ABC@canada.ca</a>.</li>
-    </ul>
+    <p><strong>Write</strong>: Please submit your request by email to <a href="mailto:help.ABC@canada.ca">help.ABC@canada.ca</a>.</p>
     <p><strong>Instead of</strong>: <a href="mailto:helpabc@canada.ca">Email us</a> to submit a request.</p>
    </section>
    <h4>See how rule 4.10 applies in French:</h4>
