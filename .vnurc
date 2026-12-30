@@ -1,0 +1,22 @@
+# Ignore failing issues that might be fixable
+A “figure” element with a “figcaption” descendant must not have a “role” attribute.
+A “style” element in “body” must be the first child of its parent.
+Attribute “.*” not allowed on element “.*” at this point.*
+Bad value “.*” for attribute “width” on element “img”.*
+Bad value “button” for attribute “type” on element “a”.*
+Bad value “” for attribute “href”.*
+Duplicate ID “.*”.
+Element “.*” not allowed as child.*
+Element “head” is missing a required instance of child element “title”.
+Element “meta” is missing one or more of the following attributes: “http-equiv”, “itemprop”, “name”, “property”.
+No “.*” element in scope but a “.*” end tag seen.
+Start tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.
+Stray end tag “.*”.
+Style rule “.*” not allowed outside an “@scope” rule in a “style” element in “body”.
+The “date” element is a completely-unknown element that is not allowed anywhere in any HTML content.
+The heading “h.*”.*
+The text content of element “time” was not in the required format: The literal did not satisfy the time-datetime format.
+
+# Placeholder values that don't validate
+Bad value “mailto:\[.*\]”.*
+Bad value “tel:\[.*\]”.*

@@ -168,29 +168,29 @@ titleH1: 'Partnering and collaborative arrangement profile pages template'
             </ul>
           </section>
           <section>
-            <h3>6: Contact information<h3>
-            <p>Provides access to entity-specific contact information<p>
+            <h3>6: Contact information</h3>
+            <p>Provides access to entity-specific contact information</p>
             <ul class="list-unstyled">
               <li id="element11">
                 <details class="mrgn-bttm-sm">
                   <summary class="wb-toggle" data-toggle='{"print":"on"}'><strong>Content</strong></summary>
                   <ul>
-                    <li>go to <a href="../common-design-patterns/contact-information.html">Contact information<a>, use either the contact address pattern or contact links pattern as appropriate<li>
+                    <li>go to <a href="../common-design-patterns/contact-information.html">Contact information</a>, use either the contact address pattern or contact links pattern as appropriate</li>
                   </ul>
                 </details>
               </li>
             </ul>
           </section>
           <section>
-            <h3>7: Most requested<h3>
-            <p>Features organization-specific top tasks<p>
+            <h3>7: Most requested</h3>
+            <p>Features organization-specific top tasks</p>
             <ul class="list-unstyled">
               <li id="element12">
                 <details class="mrgn-bttm-sm">
                   <summary class="wb-toggle" data-toggle='{"print":"on"}'><strong>Content</strong></summary>
                   <ul>
-                    <li>use this  component to provide shortcuts to the top tasks of the partnering/collaborative  arrangement. However, it should not be used if all of the top tasks are already included as direct links under Services and information<li>
-                    <li>use the <a href="../common-design-patterns/most-requested.html">Most requested</a> pattern<li>
+                    <li>use this  component to provide shortcuts to the top tasks of the partnering/collaborative  arrangement. However, it should not be used if all of the top tasks are already included as direct links under Services and information</li>
+                    <li>use the <a href="../common-design-patterns/most-requested.html">Most requested</a> pattern</li>
                   </ul>
                 </details>
               </li>
@@ -206,8 +206,8 @@ titleH1: 'Partnering and collaborative arrangement profile pages template'
             </ul>
           </section>
           <section>
-            <h3>8: More information for<h3>
-            <p>Links to related audience information<p>
+            <h3>8: More information for</h3>
+            <p>Links to related audience information</p>
             <ul class="list-unstyled">
               <li id="element14">
                 <details class="mrgn-bttm-sm">
