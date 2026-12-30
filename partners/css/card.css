@@ -1,22 +1,41 @@
 @charset "utf-8";
-/* CSS Document */
+/* Partner project cards. The title link covers the whole card, like the GC Design System card. */
 .card {
+  position: relative;
   /* Add shadows to create the "card" effect */
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
   transition: 0.3s;
 }
-.card a {
-  color: #333 !important;
-  text-decoration: none !important; /* no underline */
-}
 .card h3 {
-  text-align: center;
-  text-decoration: underline !important; /* underline card heading */
+  text-align: left;
   margin-bottom: 50px;
+}
+.card h3 a {
+  color: #333 !important;
+  text-decoration: underline !important;
+}
+/* Stretch the title link over the card so the whole card is clickable */
+.card h3 a::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+/* Keep the card details selectable, above the link overlay */
+.card-container p {
+  position: relative;
+  z-index: 1;
 }
 /* On mouse-over, add a deeper shadow */
 .card:hover {
   box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
+}
+/* Show focus on the whole card */
+.card:focus-within {
+  outline: 3px solid #0535d2;
+  outline-offset: 2px;
 }
 /* Add rounded corners to the top left and the top right corner of the image */
 .card img {
@@ -24,5 +43,5 @@
 }
 /* Add some padding inside the card container */
 .card-container {
-  padding: 10px 20px 20px; 
+  padding: 10px 20px 20px;
 }
