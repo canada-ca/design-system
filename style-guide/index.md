@@ -1582,7 +1582,7 @@ title: "Canada.ca Content Style Guide"
     <li>for long passages of text, such as quotations</li>
     <li>in page titles</li>
    </ul>
-      <h4>Exception</h4>
+      <h5>Exception</h5>
       <p>In botanical, zoological and paleontological contexts, the scientific (Latin) names of genera and species should always be italicized, even when appearing in page titles and headings.</p>
    <p>
     Follow
