@@ -14,7 +14,7 @@ title: "Update history for the Canada.ca Content Style Guide"
 
 <div id="expand-collapse">
     <details open="open">
-    <summary><time datetime="2027-01-01">December 30, 2026</time></summary>
+    <summary><time datetime="2026-12-30">December 30, 2026</time></summary>
     <p>We added an exception to section <a href="/style-guide/#wp4-2">4.2 Underlining, bold and italics</a> to clarify that italics can be used in headings when referring to the Latin names of species or genera.</p>
     <p>We also updated section <a href="/style-guide/#wp4-10">4.10 Addresses</a> to provide more detailed guidance about best practices for writing out email addresses.</p>
   </details>
