@@ -2060,7 +2060,10 @@ title: "Canada.ca Content Style Guide"
     <section id="wp4-10-2">
     <h4>Email addresses</h4>
     <ul>
-    <li>Write email addresses in all lower case, except for acronyms, which should be all capital letters to improve readability and accessibility. </li>
+    <li>Write email addresses in all lowercase.</li> 
+    <ul>
+    <li>**Exception:** Acronyms should be capitalized to improve readability. </li>
+    </ul>
    <li>Write email addresses in full and as active links, instead of embedding them within your text.</li>
     <li>When setting up new email addresses or inboxes, use periods or dashes to separate words in the email.</li>
     </ul>
