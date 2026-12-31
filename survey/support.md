@@ -13,7 +13,6 @@ title: Contact and support for the GC Task Success Survey
 
 The survey is a collaboration between Principal Publisher and the Canada.ca Experience Office.
 
-
 ## When to contact the Canada.ca Experience Office
 
 Contact the Canada.ca Experience Office for questions related to:

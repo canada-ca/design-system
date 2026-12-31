@@ -8,7 +8,7 @@ title: Disclaimer overlay design pattern
 
 
 <div>
- 
+
  <section>
   <p>
    The disclaimer overlay pattern ensures that terms of use, privacy statements and similar forms of disclaimer are available where required, but do not obstruct access to the main content of the page. It consists of a trigger link that activates a dismissible overlay where the disclaimer text appears.
@@ -89,7 +89,3 @@ title: Disclaimer overlay design pattern
   </section>
  </section>
 </div>
-
-
-
-

@@ -8,7 +8,7 @@ title: 'Consultation profile pages  template'
 
 
 <div>
- 
+
  <section>
   <p>
    Consultation profile pages provide access to Government of Canada consultations and engagement activities.
@@ -546,5 +546,3 @@ title: 'Consultation profile pages  template'
   </figure>
  </section>
 </div>
-
-

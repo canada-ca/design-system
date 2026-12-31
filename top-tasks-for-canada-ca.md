@@ -13,19 +13,18 @@ title: "Top tasks for Canada.ca"
 <p>People come to our digital channels to get specific things done. This inventory identifies the 50 most in-demand tasks and helps focus improvements on the information and services people use most, making it easier for them to find what they need and complete their tasks successfully.
 </p>
 
-
 <h2>Inventory of top 50 tasks</h2>
 <table class="wb-tables table table-striped" data-wb-tables="{ &quot;paging&quot;: false }">
   <caption><strong>Time period:</strong> April 1, 2025 - March 31, 2026</caption>
-	<thead>
+  <thead>
     <tr>
       <th scope="col">Rank</th>
       <th scope="col">Task</th>
       <th scope="col">Institution(s)</th>
       <th scope="col">GC Task Success Survey responses</th>
     </tr>
-	</thead>
-	<tbody>
+  </thead>
+  <tbody>
     <tr>
         <th scope="row">1</th>
         <td>Access a CRA Account (My Account, My Business Account, Represent a Client)</td>
@@ -376,5 +375,5 @@ title: "Top tasks for Canada.ca"
         <td>2,690</td>
     </tr>
 
-	</tbody>
+  </tbody>
 </table>

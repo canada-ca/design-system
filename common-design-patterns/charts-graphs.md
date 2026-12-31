@@ -8,7 +8,7 @@ title: Charts and graphs design pattern
 
 
 <div>
- 
+
  <section>
   <p>
    Charts and graphs are visualization techniques for communicating data or statistics.
@@ -96,7 +96,3 @@ title: Charts and graphs design pattern
   </section>
  </section>
 </div>
-
-
-
-

@@ -8,7 +8,7 @@ title: 'Laws and regulations pages template'
 
 
 <div>
- 
+
  <section>
   <p>
    The laws and regulations collection provides access to Government of Canada acts and regulations through their individual profiles.
@@ -1081,5 +1081,3 @@ title: 'Laws and regulations pages template'
   </figure>
  </section>
 </div>
-
-

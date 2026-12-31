@@ -8,7 +8,7 @@ title: 'Search page mandatory template'
 
 
 <div>
- 
+
  <p>
   <span class="label label-danger">
    Mandatory
@@ -615,7 +615,3 @@ title: 'Search page mandatory template'
   </figure>
  </section>
 </div>
-
-
-
-

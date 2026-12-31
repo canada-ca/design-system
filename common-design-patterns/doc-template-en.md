@@ -249,9 +249,3 @@ title: '[Pattern name]'
   </a>
  </p>
 </section>
-
-
-
-
-
-

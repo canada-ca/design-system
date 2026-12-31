@@ -44,56 +44,56 @@ title: "Find a job"
 <img class="img-responsive hidden-sm hidden-xs" alt="See table that follows for data." src="/research-summaries/images/jobs-task-success-chart.png"/>
 <div class="row col-md-9">
   <details>
-	<summary> Task completion success rates – table </summary>
-	<p>Baseline measurement at start of project, validation on prototype redesigned by project team.</p>
-	<div class="table-bravo">
-  	<table class="table table-bordered">
-    	<thead>
-      	<tr>
-        	<th scope="col">Task</th>
-        	<th scope="col">Baseline</th>
-        	<th scope="col">Validation</th>
-      	</tr>
-    	</thead>
-    	<tbody>
-      	<tr>
+ <summary> Task completion success rates – table </summary>
+ <p>Baseline measurement at start of project, validation on prototype redesigned by project team.</p>
+ <div class="table-bravo">
+   <table class="table table-bordered">
+     <thead>
+       <tr>
+         <th scope="col">Task</th>
+         <th scope="col">Baseline</th>
+         <th scope="col">Validation</th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr>
             <td>1. Office admin - GC Jobs</td>
             <td  >63%</td>
             <td>61%</td>
-      	</tr>
-      	<tr>
+       </tr>
+       <tr>
             <td>2. Vet in New Brunswick - GC Jobs</td>
             <td>69%</td>
             <td>100%</td>
-      	</tr>
-      	<tr>
+       </tr>
+       <tr>
             <td>3. Forces Soldier - NatSecurity</td>
             <td  >69%</td>
             <td>89%</td>
-      	</tr>
-      	<tr>
+       </tr>
+       <tr>
             <td>4. Border Officer - NatSecurity</td>
             <td  >69%</td>
             <td>78%</td>
-      	</tr>
-      	<tr>
+       </tr>
+       <tr>
             <td>5. Student - <abbr title="Federal Student Work Experience">FSWEP</abbr></td>
             <td  >56%</td>
             <td>94%</td>
-      	</tr>
-      	<tr>
+       </tr>
+       <tr>
             <td>6. Legal Assistant - Job Bank </td>
             <td  >0%</td>
             <td>94%</td>
-      	</tr>
-      	<tr>
+       </tr>
+       <tr>
             <td>7. Civilian Carpenter - GC Jobs </td>
             <td  >80%</td>
             <td>76%</td>
-      	</tr>
-    	</tbody>
-  	</table>
-	</div>
+       </tr>
+     </tbody>
+   </table>
+ </div>
   </details>
 </div>
 <h3>Overall</h3>

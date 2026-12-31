@@ -16,7 +16,7 @@ title: Alerts - stable Insitutional profile template
    </h3>
    <p>
     Due to the coronavirus (COVID-19) outbreak, you may experience longer than normal wait times on our phone lines.
-					The automated phone lines are available. If possible, use the online self-service options.
+    The automated phone lines are available. If possible, use the online self-service options.
    </p>
    <p>
     <a href="#">
@@ -28,7 +28,7 @@ title: Alerts - stable Insitutional profile template
  <div class="col-sm-7 pull-left">
   <p>
    The Canadian Food Inspection Agency is dedicated to safeguarding food, animals and plants, which enhances the
-				health and well-being of Canada's people, environment and economy.
+   health and well-being of Canada's people, environment and economy.
   </p>
  </div>
  <div class="col-xs-12 col-sm-5 pull-right">
@@ -141,13 +141,13 @@ title: Alerts - stable Insitutional profile template
     <li>
      <a href="https://www.inspection.gc.ca//animal-health/terrestrial-animals/imports/import-policies/live-animals/pet-imports/dogs/eng/1331876172009/1331876307796">
       Travelling
-							with dogs
+      with dogs
      </a>
     </li>
     <li>
      <a href="https://www.inspection.gc.ca/importing-food-plants-or-animals/food-imports/airs/eng/1300127512994/1326599324773">
       Import
-							requirements (AIRS)
+      requirements (AIRS)
      </a>
     </li>
     <li>
@@ -163,13 +163,13 @@ title: Alerts - stable Insitutional profile template
     <li>
      <a href="https://www.inspection.gc.ca/about-the-cfia/newsroom/prosecution-bulletins/eng/1298575869119/1299852705293">
       Prosecution
-							bulletins
+      bulletins
      </a>
     </li>
     <li>
      <a href="https://www.inspection.gc.ca/food-safety-for-industry/toolkit-for-food-businesses/eng/1427299500843/1427299800380">
       Toolkit
-							for food businesses
+      for food businesses
      </a>
     </li>
    </ul>
@@ -197,7 +197,7 @@ title: Alerts - stable Insitutional profile template
      <h3>
       <a href="https://www.inspection.gc.ca/travelling-with-pets-food-or-plants/eng/1573770102207/1573770205327">
        Travelling with pets,
-								food or plants
+       food or plants
       </a>
      </h3>
      <p>
@@ -210,7 +210,7 @@ title: Alerts - stable Insitutional profile template
      <h3>
       <a href="https://www.inspection.gc.ca/importing-food-plants-or-animals/eng/1573836795867/1573836899201">
        Importing food, plants or
-								animals
+       animals
       </a>
      </h3>
      <p>
@@ -223,7 +223,7 @@ title: Alerts - stable Insitutional profile template
      <h3>
       <a href="https://www.inspection.gc.ca/exporting-food-plants-or-animals/eng/1574084250421/1574084285748">
        Exporting food, plants or
-								animals
+       animals
       </a>
      </h3>
      <p>
@@ -288,7 +288,7 @@ title: Alerts - stable Insitutional profile template
      </h3>
      <p>
       Plant pests and invasive species, fertilizer, soil, grains and field crops, seeds, cannabis, forestry,
-							and horticulture.
+      and horticulture.
      </p>
     </div>
    </div>
@@ -313,7 +313,7 @@ title: Alerts - stable Insitutional profile template
      </h3>
      <p>
       How to register, registered and cancelled varieties, Plant Breeders' Rights, plants with novel traits,
-							potato varieties.
+      potato varieties.
      </p>
     </div>
    </div>
@@ -352,7 +352,7 @@ title: Alerts - stable Insitutional profile template
     <li>
      <a href="https://www.inspection.gc.ca/about-the-cfia/contact-us/eng/1546627816321/1546627838025">
       Phone, email, addresses, contact
-							form
+      form
      </a>
     </li>
    </ul>
@@ -378,7 +378,7 @@ title: Alerts - stable Insitutional profile template
     <li>
      <a href="https://www.inspection.gc.ca/about-the-cfia/organizational-structure/eng/1323224617636/1323224814073">
       Organizational
-							structure
+      structure
      </a>
     </li>
     <li>
@@ -488,9 +488,5 @@ title: Alerts - stable Insitutional profile template
  </div>
 </section>
 
-
 <div id="def-preFooter">
 </div>
-
-
-

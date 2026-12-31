@@ -359,7 +359,6 @@ title: Clustering content test
  </tr>
 </table>
 
-
 <h3>
  Examples of comments
 </h3>
@@ -416,10 +415,3 @@ title: Clustering content test
  </span>
  Download CSV of all comments
 </a>
-
-
-
-
-
-
-

@@ -37,15 +37,15 @@ When visitors arrive on a webpage, a pop-up invites visitors at random to comple
 
 ### Survey questions
 
-1.  **Have you finished your visit?**
+1. **Have you finished your visit?**
     * Yes
     * No
 
-2.  **First, pick the category that best describes the main reason for your visit today**
+2. **First, pick the category that best describes the main reason for your visit today**
 
-    [Read the full list of categories and tasks on GCXchange (internal only)](https://gcxgce.sharepoint.com/:u:/t/10001402/EUBm7N0ddyxLhulyoBd2EbMBW346iw-4q9LCpK2YpMzPWw?e=Nb0qeQ) 
+    [Read the full list of categories and tasks on GCXchange (internal only)](https://gcxgce.sharepoint.com/:u:/t/10001402/EUBm7N0ddyxLhulyoBd2EbMBW346iw-4q9LCpK2YpMzPWw?e=Nb0qeQ)
 
-3.  **How satisfied were you with your experience on the website?**
+3. **How satisfied were you with your experience on the website?**
 
     * Very dissatisfied
     * Dissatisfied
@@ -53,7 +53,7 @@ When visitors arrive on a webpage, a pop-up invites visitors at random to comple
     * Satisfied
     * Very satisfied
 
-4.  **How easy or difficult was it to use the website?**
+4. **How easy or difficult was it to use the website?**
 
     * Very difficult
     * Difficult
@@ -61,15 +61,15 @@ When visitors arrive on a webpage, a pop-up invites visitors at random to comple
     * Easy
     * Very easy
 
-5.  **Were you able to complete what you came to do?**
+5. **Were you able to complete what you came to do?**
 
     * Yes, I think so (go to question 6)
     * No, I don't think so (go to question 7)
     * I started this survey before I finished my visit (end of survey)
 
-6.  If yes, open text question - **How could we have created a better experience for you?** (optional)
+6. If yes, open text question - **How could we have created a better experience for you?** (optional)
 
-7.  If no, open text question - **Why weren’t you able to complete what you came to do?**
+7. If no, open text question - **Why weren’t you able to complete what you came to do?**
 
 <nav role="navigation" class="mrgn-bttm-lg">
     <ul class="pager">

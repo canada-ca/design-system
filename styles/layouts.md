@@ -34,5 +34,3 @@ title: Layouts style
   </p>
  </section>
 </div>
-
-

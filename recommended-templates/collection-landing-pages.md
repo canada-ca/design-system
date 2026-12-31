@@ -510,5 +510,3 @@ title: 'Collection landing pages template'
   </figure>
  </section>
 </div>
-
-

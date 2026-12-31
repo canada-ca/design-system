@@ -330,7 +330,7 @@ An emailed report is an ignored report!
 * Project team members and stakeholders have watched all videos for at least 1 task
 * You know exactly how many people did what in each case
 * You have a list of issues that need to be addressed
- * All project stakeholders understand the issues and **want to get them fixed**
+* All project stakeholders understand the issues and **want to get them fixed**
 
 ## Prototype ideas to improve success
 

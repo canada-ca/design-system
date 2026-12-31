@@ -8,7 +8,7 @@ title: Download links design pattern
 
 
 <div>
- 
+
  <section>
   <p>
    Download links are used for referencing and linking to non-HTML files on Canada.ca web pages.
@@ -83,8 +83,3 @@ title: Download links design pattern
   </section>
  </section>
 </div>
-
-
-
-
-

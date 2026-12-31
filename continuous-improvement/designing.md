@@ -456,8 +456,3 @@ title: Designing content
   </li>
  </ul>
 </nav>
-
-
-
-
-

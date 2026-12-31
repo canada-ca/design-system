@@ -18,6 +18,7 @@ title: Sharing insights from feedback
 </div>
 
 ## On this page
+
 * [Building a narrative with data](#building-a-narrative-with-data)
 * [Outline for a text only summary](#outline-for-a-text-only-summary)
 * [Templates for slides and charts](#templates-for-slides-and-charts)
@@ -114,7 +115,6 @@ Share small and big wins with your results.
 * Screenshots
 * Analytics visits, specific page actions, click overlays
 * Supporting data from other channels or data sources
-
 
 <nav role="navigation" class="mrgn-bttm-lg">
     <ul class="pager">

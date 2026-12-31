@@ -6,7 +6,7 @@ description: Mandatory templates for Canada.ca news pages, which present institu
 title: 'News pages mandatory template'
 ---
 
-<div> 
+<div>
  <section>
   <p>
    <span class="label label-danger">
@@ -1287,8 +1287,3 @@ title: 'News pages mandatory template'
   </section>
  </section>
 </div>
-
-
-
-
-

@@ -4,6 +4,8 @@
   "description": "Canada.ca design library - evidence-based patterns &amp; templates",
   "main": "index.js",
   "scripts": {
+    "lint:md": "markdownlint-cli2 \"**/*.md\"",
+    "fix:md": "markdownlint-cli2 --fix \"**/*.md\"",
     "test": "java -Xss4m -jar node_modules/vnu-jar/build/dist/vnu.jar --errors-only --skip-non-html --filterfile .vnurc --no-langdetect ."
   },
   "repository": {
@@ -18,6 +20,7 @@
   },
   "homepage": "https://github.com/canada-ca/design-system#readme",
   "devDependencies": {
+    "markdownlint-cli2": "^0.25.0",
     "vnu-jar": "^26.12.9"
   }
 }

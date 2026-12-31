@@ -516,7 +516,7 @@ type="application/ld+json"&gt;
 
      &lt;p&gt;&lt;a href='https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html?utm_source=google&amp;utm_medium=organic&amp;utm_campaign=faq-data&amp;utm_content=ccbhowmuch-en-q1-002#math'&gt;See the math behind CCB payments&lt;/a&gt;&lt;/p&gt;"
      }
-	  },
+    },
  {
    "@type": "Question",
    "name": "Shared custody and your payments",
@@ -569,7 +569,7 @@ type="application/ld+json"&gt;
     "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
     "text": "&lt;p&gt;Use the child and family benefits calculator to help plan your budget.&lt;/p&gt;&lt;p&gt;&lt;a href='https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-family-benefits-calculator.html?utm_source=google&amp;utm_medium=organic&amp;utm_campaign=faq-data&amp;utm_content=ccbhowmuch-en-q1-001'&gt;  Calculate how much you can get&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href='https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html?utm_source=google&amp;utm_medium=organic&amp;utm_campaign=faq-data&amp;utm_content=ccbhowmuch-en-q1-002#math'&gt;See the math behind CCB payments&lt;/a&gt;&lt;/p&gt;"
      }
-	  },
+    },
  {
    "@type": "Question",
    "name": "Shared custody and your payments",
@@ -789,7 +789,7 @@ type="application/ld+json"&gt;
   &lt;meta property="name" content="Publisher name" /&gt;
  &lt;/div&gt;
  &lt;main property="mainContentOfPage" typeof="WebPageElement" resource="#wb-main"&gt;
-  &lt;p class="speakable1	"&gt;The maximum Canada child benefit you could get is $6,639 per year for children under 6, and $5,602 per year for children aged 6 to 17.&lt;/p&gt;
+  &lt;p class="speakable1"&gt;The maximum Canada child benefit you could get is $6,639 per year for children under 6, and $5,602 per year for children aged 6 to 17.&lt;/p&gt;
  &lt;/main&gt;
 &lt;/body&gt;</code></pre>
          </details>
@@ -871,7 +871,7 @@ type="application/ld+json"&gt;
   "@context": "http://schema.org",
   "@type": "Event",
   "name": "Great event under the sun",
-	"@id": "#wb-main",
+  "@id": "#wb-main",
   "startDate": "2020-07-15",
   "location": {
    "@type": "Place",
@@ -965,7 +965,7 @@ type="application/ld+json"&gt;
       </a>
      </li>
      <li>
-      <a href="	https://www.schemaapp.com/newsletter/measuring-results-schema-org-markup/">
+      <a href="https://www.schemaapp.com/newsletter/measuring-results-schema-org-markup/">
        Measuring results from Schema.org markup JSON-LD
       </a>
      </li>
@@ -973,5 +973,3 @@ type="application/ld+json"&gt;
    </figure>
  </section>
 </div>
-
-

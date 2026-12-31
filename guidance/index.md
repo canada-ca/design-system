@@ -31,13 +31,13 @@ title: Canada.ca design guidance
 Use this guidance to create and manage web content.
 
 <section class="gc-srvinfo">
-	<h2 class="wb-inv">Services and information</h2>
-	<div class="row wb-eqht-grd">
-		{%- for info in page.information -%}
-		<div class="col-lg-4 col-md-6">
-			<h3><a href="{{ info.link | absolute_url }}">{{ info.title }}</a></h3>
+  <h2 class="wb-inv">Services and information</h2>
+  <div class="row wb-eqht-grd">
+    {%- for info in page.information -%}
+    <div class="col-lg-4 col-md-6">
+      <h3><a href="{{ info.link | absolute_url }}">{{ info.title }}</a></h3>
       <p>{{ info.description }}</p>
-		</div>
-		{%- endfor -%}
-	</div>
+    </div>
+    {%- endfor -%}
+  </div>
 </section>

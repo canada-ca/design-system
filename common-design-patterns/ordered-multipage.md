@@ -8,7 +8,7 @@ title: Ordered multi-page navigation design pattern
 
 
 <div>
- 
+
  <section>
   <p>
    The ordered multi-page navigation pattern:
@@ -106,7 +106,3 @@ title: Ordered multi-page navigation design pattern
   </section>
  </section>
 </div>
-
-
-
-

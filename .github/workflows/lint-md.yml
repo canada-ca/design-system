@@ -1,0 +1,36 @@
+name: Lint Markdown files
+
+on:
+  push:
+    paths:
+      - ".github/workflows/lint-md.yml"
+      - ".markdownlint-cli2.jsonc"
+      - "**/.md"
+      - "package*.json"
+    branches-ignore:
+      - "dependabot/**"
+  pull_request:
+    paths:
+      - ".github/workflows/lint-md.yml"
+      - ".markdownlint-cli2.jsonc"
+      - "**/.md"
+      - "package*.json"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Main repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Use Node.js
+        uses: actions/setup-node@v7
+        with:
+          cache: npm
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Run Node tests
+        run: npm run lint:md

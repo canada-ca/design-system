@@ -14,6 +14,7 @@ The layered theme page works as a series of pages performing the role of the pri
 <div class="pattern-demo mrgn-tp-lg mrgn-bttm-xl"><img src="../images/layered-theme-page-crop.png" class="img-responsive" alt=""></div>
 
 ## On this page
+
 - [When to use](#when-to-use)
 - [What to avoid](#what-to-avoid)
 - [Content and design](#content-and-design)
@@ -34,6 +35,7 @@ Do not put any links to social media channels. Instead, put these on topic pages
 ## Content and design {#content-and-design}
 
 The theme title must be a unique H1 and the first component on the page.
+
 - If your theme page is built in AEM, use the introduction block component to populate the H1. Do not enable any other elements within the introduction block.
 
 Include the Most requested band below the theme title to feature top tasks. Use the [most requested band pattern](https://design.canada.ca/common-design-patterns/most-requested.html).
@@ -102,8 +104,8 @@ Research showing that people navigating on the site use breadcrumb links nearly 
 ### Policy rationale
 
 The layered theme page is a mandatory template under the Canada.ca Specifications.
-- [Mandatory elements of the design system](https://design.canada.ca/specifications/mandatory-elements.html)
 
+- [Mandatory elements of the design system](https://design.canada.ca/specifications/mandatory-elements.html)
 
 ## Latest changes {#latest-changes}
 

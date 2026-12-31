@@ -170,7 +170,7 @@ title: "Global footer"
       <figure class="mrgn-tp-md mrgn-bttm-lg">
         <figcaption><b>Global footer – large screen</b></figcaption>
         <img src="../images/footer-en.png" class="img-responsive"
-				alt="Diagram of global footer for large screens. Text version below:">
+        alt="Diagram of global footer for large screens. Text version below:">
         <details>
           <summary class="wb-toggle" data-toggle="{&quot;print&quot;:&quot;on&quot;}">Text version</summary>
           <p>On large screens the global footer includes 3 distinct bands of links. The first is the
@@ -186,7 +186,7 @@ title: "Global footer"
       <figure class="mrgn-tp-md mrgn-bttm-lg">
         <figcaption><b>Global footer – small screen</b></figcaption>
         <img src="../images/footer-mobile-en.png" class="img-responsive"
-				alt="Diagram of global footer for small screens. Text version below:">
+        alt="Diagram of global footer for small screens. Text version below:">
         <details>
           <summary class="wb-toggle" data-toggle="{&quot;print&quot;:&quot;on&quot;}">Text version</summary>
           <p>On small screens the global footer includes 3 distinct bands of links. The first is
@@ -204,7 +204,7 @@ title: "Global footer"
       <figure class="mrgn-tp-md mrgn-bttm-lg">
         <figcaption><b>Minimum global footer – large screen</b></figcaption>
         <img src="../images/footer-min-en.png" class="img-responsive"
-					alt="Diagram of minimum global footer for large screens. Text version below:">
+          alt="Diagram of minimum global footer for large screens. Text version below:">
         <details>
           <summary class="wb-toggle" data-toggle="{&quot;print&quot;:&quot;on&quot;}">Text version</summary>
           <p>On large screens, the minimum global footer for transactional and campaign pages includes only the sub-footer band with links
@@ -217,7 +217,7 @@ title: "Global footer"
       <figure class="mrgn-tp-md mrgn-bttm-lg">
         <figcaption><b>Minimum global footer – small screen</b></figcaption>
         <img src="../images/footer-min-mobile-en.png" class="img-responsive"
-					alt="Diagram of minimum global footer for small screens. Text version below:">
+          alt="Diagram of minimum global footer for small screens. Text version below:">
         <details>
           <summary class="wb-toggle" data-toggle="{&quot;print&quot;:&quot;on&quot;}">Text version</summary>
           <p>On small screens, the minimum global footer for transactional and campaign pages includes only the sub-footer band, with

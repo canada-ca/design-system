@@ -264,7 +264,6 @@ titleH1: 'Partnering and collaborative arrangement profile pages template'
                 </details>
               </li>
 
-
               <li id="element17">
                 <details class="mrgn-bttm-sm">
                   <summary class="wb-toggle" data-toggle='{"print":"on"}'><strong>Presentation</strong></summary>

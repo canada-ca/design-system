@@ -31,7 +31,7 @@ title: Colours style
   </p>
   <p>
    While you may use another background colour for specific portions of the page, ensure that the majority of the page has a white background.
-					When you use other background colours, ensure sufficient contrast with text to meet
+   When you use other background colours, ensure sufficient contrast with text to meet
    <a href="https://www.w3.org/TR/2008/REC-WCAG20-20081211/#visual-audio-contrast7">
     WCAG success criterion 1.4.6: Contrast (Enhanced) (Level AAA)
    </a>
@@ -83,5 +83,3 @@ title: Colours style
   </p>
  </section>
 </div>
-
-
